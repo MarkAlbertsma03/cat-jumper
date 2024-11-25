@@ -2,15 +2,41 @@ using UnityEngine;
 
 public class PlayerMovement : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    public Rigidbody rb;
+    public float walkingForce = 500f;
+    public float jumpingForce = 4000f;
+    
     void Start()
     {
-        Debug.Log("hello")
+        Debug.Log("PlayerMovement Initialisation");
     }
 
     // Update is called once per frame
     void Update()
     {
+        if (Input.GetKey("w"))
+        {
+            rb.AddForce(0, 0, walkingForce * Time.deltaTime);
+        }
         
+        if (Input.GetKey("a"))
+        {
+            rb.AddForce(-walkingForce * Time.deltaTime, 0, 0);
+        }
+        
+        if (Input.GetKey("s"))
+        {
+            rb.AddForce(0, 0, -walkingForce * Time.deltaTime);
+        }
+        
+        if (Input.GetKey("d"))
+        {
+            rb.AddForce(walkingForce * Time.deltaTime, 0, 0);
+        }
+
+        if (Input.GetKey("space"))
+        {
+            rb.AddForce(0, jumpingForce * Time.deltaTime, 0);
+        }
     }
 }
