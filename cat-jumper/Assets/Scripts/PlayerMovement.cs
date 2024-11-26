@@ -5,8 +5,8 @@ using UnityEngine;
 public class PlayerMovement : MonoBehaviour
 {
     public Rigidbody rb;
-    public float walkingForce = 500f;
-    public float jumpingForce = 4000f;
+    public float walkingForce;
+    public float jumpingForce;
     
     void Start()
     {
@@ -24,22 +24,22 @@ public class PlayerMovement : MonoBehaviour
     {
         if (Input.GetKey("w"))
         {
-            rb.AddForce(0, 0, walkingForce * Time.deltaTime);
+            rb.AddForce(0, 0, walkingForce * Time.deltaTime, ForceMode.VelocityChange);
         }
         
         if (Input.GetKey("a"))
         {
-            rb.AddForce(-walkingForce * Time.deltaTime, 0, 0);
+            rb.AddForce(-walkingForce * Time.deltaTime, 0, 0, ForceMode.VelocityChange);
         }
         
         if (Input.GetKey("s"))
         {
-            rb.AddForce(0, 0, -walkingForce * Time.deltaTime);
+            rb.AddForce(0, 0, -walkingForce * Time.deltaTime, ForceMode.VelocityChange);
         }
         
         if (Input.GetKey("d"))
         {
-            rb.AddForce(walkingForce * Time.deltaTime, 0, 0);
+            rb.AddForce(walkingForce * Time.deltaTime, 0, 0, ForceMode.VelocityChange);
         }
 
         if (Input.GetKey("space"))
