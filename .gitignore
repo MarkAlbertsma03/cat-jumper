@@ -8,6 +8,8 @@
 .idea/**/usage.statistics.xml
 .idea/**/dictionaries
 .idea/**/shelf
+.idea/**/indexLayout.xml
+.idea/**/vcs.xml
 
 # AWS User-specific
 .idea/**/aws.xml
@@ -76,6 +78,25 @@ fabric.properties
 
 # Android studio 3.1+ serialized cache file
 .idea/caches/build_file_checksums.ser
+
+
+# Rider.gitignore
+# Default ignored files
+.idea/**/shelf/
+.idea/**/workspace.xml
+
+# Rider ignored files
+.idea/**/modules.xml
+.idea/**/.idea.Gameontwikkelproject.iml
+.idea/**/projectSettingsUpdater.xml
+.idea/**/contentModel.xml
+
+# Editor-based HTTP Client requests
+.idea/**/httpRequests/
+# Datasource local storage ignored files
+
+.idea/**/dataSources/
+.idea/**/dataSources.local.xml
 
 
 # Unity.gitignore
