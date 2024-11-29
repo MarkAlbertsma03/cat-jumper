@@ -28,6 +28,7 @@ public class Switch2D3D : MonoBehaviour
     public RaycastHit RaycastHitObject;
     //reference to the ground layer
     public LayerMask groundLayer;
+    
     /*Idea: 
     when switching from 3D to 2D, stretch the objects so that the player cannot move in front or 
     behind the obstacles in 2D
@@ -36,6 +37,8 @@ public class Switch2D3D : MonoBehaviour
     so sometimes the player can still move in front or behind an obstacle in 2D
     - if it scales from both sides the objects exceeds the camera so it becomes invisible
     I don't know to fix that*/
+    
+    // Initialisaion
     void Start()
     {
         //Array of the obstacles
@@ -60,7 +63,7 @@ public class Switch2D3D : MonoBehaviour
     {
         //switch dimensions using e
         if (Input.GetKeyDown(KeyCode.E))
-        {   
+        {
             //check if we are in 2D
             if (isView2D)
             {
@@ -76,24 +79,24 @@ public class Switch2D3D : MonoBehaviour
                     /*physics.raycast casts a ray from an object (in this the player) and gives info the object it hits
                     if the player is on a platform in 2D and we switch to 3D, we want the player to stay on the platform
                     and not fall off. the following if statement does just that*/
-
+                    
                     //returns true if player stands on an object
                     if(Physics.Raycast(Player.transform.position, new Vector3(0, -1, 0), out RaycastHitObject, 1f))
                     {
                         /*Get the parent the object that is hit because i constructed the objects in a weird way
                         in the hierarchy window in the unity editor*/
                         GameObject hitParent;
-
+                        
                         if (RaycastHitObject.collider.transform.parent != null)
                         {
                             hitParent = RaycastHitObject.transform.parent.gameObject;
                         }
                         else
-                        {   
+                        {
                             //if the object that is hit has no parent, return the object itself
                             hitParent = RaycastHitObject.collider.gameObject;
                         }
-                    
+                        
                         //sanity check: should show "height" when standing on obstacle    
                         Debug.Log("Raycast hit: " + hitParent.name);
                         /*if the parent is an "obstacle" teleport the player to the original position of
@@ -108,13 +111,11 @@ public class Switch2D3D : MonoBehaviour
                             //enable charactercontroller again
                             cc.enabled = true;
                         }
-                        
                     }
                     //move obstacles tto their original positions
                     obstacles[i].transform.position = originalPositions[i];
                     obstacles[i].transform.localScale = originalScales[i];
                 }
-
             }
             else
             {
@@ -133,11 +134,9 @@ public class Switch2D3D : MonoBehaviour
                     obstacle.transform.position = new Vector3(pos.x, pos.y, Reference.transform.position.z);
                     obstacle.transform.localScale = new Vector3(scale.x, scale.y, 20f);
                 }
-               
             }
             //when we switch dimensions, the boolean should be inverted
             isView2D = !isView2D;
         }
-        
     }
 }

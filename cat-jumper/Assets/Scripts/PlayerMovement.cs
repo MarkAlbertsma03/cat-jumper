@@ -1,6 +1,7 @@
 using Unity.Mathematics;
 using UnityEditor.Experimental.GraphView;
 using UnityEngine;
+using Unity.Cinemachine;
 
 public class PlayerMovement : MonoBehaviour
 {
@@ -16,6 +17,9 @@ public class PlayerMovement : MonoBehaviour
     public float groundDistance;
     public LayerMask groundMask;
     bool isGrounded;
+    
+    public CinemachineCamera Camera2D;
+    public CinemachineCamera Camera3D;
     
     // Initialisation
     void Start()
@@ -38,7 +42,17 @@ public class PlayerMovement : MonoBehaviour
             transform.rotation = Quaternion.Euler(0f, angle, 0f);
             
             Vector3 moveDir = Quaternion.Euler(0f, targetAngle, 0f) * Vector3.forward;
-            controller.Move(moveDir.normalized * Speed * Time.deltaTime);
+            
+            // Project move direction on x axis when in 2D mode
+            if (Camera2D.Priority == 1)
+            {
+                Vector3 xUnit = new Vector3(1, 0, 0);
+                controller.Move(Vector3.Project(moveDir, xUnit).normalized * Speed * Time.deltaTime);
+            }
+            else
+            {
+                controller.Move(moveDir.normalized * Speed * Time.deltaTime);                
+            }
         }
         
         if (Input.GetButtonDown("Jump") && isGrounded)
@@ -56,7 +70,6 @@ public class PlayerMovement : MonoBehaviour
         {
             velocity.y = -2f;
         }
-        
         
         velocity.y += gravity * Time.deltaTime;
         controller.Move(velocity * Time.deltaTime);
