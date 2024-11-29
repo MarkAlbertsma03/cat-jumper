@@ -4,20 +4,31 @@ using System.Collections.Generic;
 
 public class Switch2D3D : MonoBehaviour
 {
+    //reference to the main camera
     public Camera CameraMain;
+    //reference to the cinemachine 2D camera
     public CinemachineCamera Camera2D;
+    //reference to the cinemachine 3D camera
     public CinemachineCamera Camera3D;
+    //boolean to check in which dimension we are. Default is true, because we always start in 2D
     bool isView2D = true;
+    //list containing the positions of the obstacles tagged with "Height"
     private List<Vector3> originalPositions = new List<Vector3>();
+    //list containing the positions of the obstacles tagged with "Height"
     private List<Vector3> originalScales = new List<Vector3>();
+    //referene to a block where the obstacles should move to when switching from 3D to 2D
     public Transform Reference;
+    //reference to the player
     public GameObject Player;
+    //reference to the object that is hit with the raycast function
     public RaycastHit RaycastHitObject;
+    //reference to the ground
     public LayerMask groundLayer;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+        //
         GameObject[] obstacles = GameObject.FindGameObjectsWithTag("Obstacle");
         foreach (GameObject obstacle in obstacles)
         {
