@@ -1077,7 +1077,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 842056098}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3ac5846b05439a143b8ffd15bba0d9d4, type: 3}
+  m_Script: {fileID: 11500000, guid: afc6c3b18751cca488f2528b58389e5b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   controller: {fileID: 842056101}
@@ -1085,7 +1085,7 @@ MonoBehaviour:
   turnSmoothTime: 0.1
   cam: {fileID: 330585546}
   gravity: -29.43
-  jumpHeight: 3
+  jumpHeight: 2.2
   groundCheck: {fileID: 1193705960}
   groundDistance: 0.4
   groundMask:
