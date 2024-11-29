@@ -6,11 +6,12 @@ TagManager:
   tags:
   - Death
   - Floor
+  - Obstacle
   layers:
   - Default
   - TransparentFX
   - Ignore Raycast
-  - 
+  - Ground
   - Water
   - UI
   - 
