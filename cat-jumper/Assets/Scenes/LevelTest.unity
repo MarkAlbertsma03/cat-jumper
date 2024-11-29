@@ -1091,6 +1091,8 @@ MonoBehaviour:
   groundMask:
     serializedVersion: 2
     m_Bits: 8
+  Camera2D: {fileID: 970345058}
+  Camera3D: {fileID: 1166609806}
 --- !u!143 &842056101
 CharacterController:
   m_ObjectHideFlags: 0
@@ -1344,7 +1346,7 @@ GameObject:
   - component: {fileID: 970345058}
   - component: {fileID: 970345057}
   m_Layer: 0
-  m_Name: 2DCamera
+  m_Name: 2D Camera
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1489,7 +1491,7 @@ GameObject:
   - component: {fileID: 1166609803}
   - component: {fileID: 1166609802}
   m_Layer: 0
-  m_Name: 3DCamera
+  m_Name: 3D Camera
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2259,7 +2261,7 @@ GameObject:
   - component: {fileID: 1722257766}
   - component: {fileID: 1722257765}
   m_Layer: 0
-  m_Name: cameraManager
+  m_Name: Camera Manager
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2946,6 +2948,7 @@ SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
   - {fileID: 330585546}
+  - {fileID: 1722257766}
   - {fileID: 1166609807}
   - {fileID: 970345059}
   - {fileID: 410087041}
@@ -2955,5 +2958,4 @@ SceneRoots:
   - {fileID: 1755146223}
   - {fileID: 1062758185}
   - {fileID: 842056099}
-  - {fileID: 1722257766}
   - {fileID: 1401430114}
