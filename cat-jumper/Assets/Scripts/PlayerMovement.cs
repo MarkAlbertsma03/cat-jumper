@@ -7,6 +7,7 @@ public class PlayerMovement : MonoBehaviour
 {
     public CharacterController controller;
     public float Speed = 10f;
+    public float Speed = 5f;
     public float turnSmoothTime = 0.1f;
     float turnSmoothVelocity;
     public Transform cam;
@@ -37,6 +38,7 @@ public class PlayerMovement : MonoBehaviour
             float targetAngle = Mathf.Atan2(direction.x, direction.z) * Mathf.Rad2Deg + cam.eulerAngles.y;
             float angle = Mathf.SmoothDampAngle(transform.eulerAngles.y, targetAngle, ref turnSmoothVelocity,
                 turnSmoothTime);
+            float angle = Mathf.SmoothDampAngle(transform.eulerAngles.y, targetAngle, ref turnSmoothVelocity, turnSmoothTime);
             transform.rotation = Quaternion.Euler(0f, angle, 0f);
             
             Vector3 moveDir = Quaternion.Euler(0f, targetAngle, 0f) * Vector3.forward;
@@ -44,6 +46,7 @@ public class PlayerMovement : MonoBehaviour
             // Project move direction on x axis when in 2D mode
             if (Camera2D.Priority == 1)
             {
+                // When in 2D, prevent player from walking forwards or backwards
                 Vector3 xUnit = new Vector3(1, 0, 0);
                 controller.Move(Vector3.Project(moveDir, xUnit).normalized * Speed * Time.deltaTime);
             }
