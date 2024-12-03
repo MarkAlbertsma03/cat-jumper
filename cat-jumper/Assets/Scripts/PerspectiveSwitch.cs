@@ -83,25 +83,13 @@ public class Switch2D3D : MonoBehaviour
                     //returns true if player stands on an object
                     if(Physics.Raycast(Player.transform.position, new Vector3(0, -1, 0), out RaycastHitObject, 1f))
                     {
-                        /*Get the parent the object that is hit because i constructed the objects in a weird way
-                        in the hierarchy window in the unity editor*/
-                        GameObject hitParent;
-                        
-                        if (RaycastHitObject.collider.transform.parent != null)
-                        {
-                            hitParent = RaycastHitObject.transform.parent.gameObject;
-                        }
-                        else
-                        {
-                            //if the object that is hit has no parent, return the object itself
-                            hitParent = RaycastHitObject.collider.gameObject;
-                        }
-                        
-                        //sanity check: should show "height" when standing on obstacle    
-                        Debug.Log("Raycast hit: " + hitParent.name);
+                        //Return the object that is hit 
+                        GameObject hitObject = RaycastHitObject.collider.gameObject;
+                        //sanity check: should show the collider when standing on obstacle    
+                        Debug.Log("Raycast hit: " + hitObject.name);
                         /*if the parent is an "obstacle" teleport the player to the original position of
                         the obstacles*/
-                        if(hitParent == obstacles[i])
+                        if(hitObject == obstacles[i])
                         {
                             CharacterController cc = Player.GetComponent<CharacterController>();
                             //disable the character controller component otherwise the teleport doesn't work apparently

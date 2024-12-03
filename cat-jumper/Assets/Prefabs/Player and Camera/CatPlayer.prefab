@@ -73,11 +73,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   controller: {fileID: 6242176217995574485}
-  Speed: 6
+  Speed: 5
   turnSmoothTime: 0.1
   cam: {fileID: 0}
   gravity: -29.43
-  jumpHeight: 3
+  jumpHeight: 2.2
   groundCheck: {fileID: 2206006309159926472}
   groundDistance: 0.2
   groundMask:
@@ -181,7 +181,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1873739845487360777, guid: 24ffa7a6089840141beaa9c156ef9cf3, type: 3}
       propertyPath: m_Enabled
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2135275057640304313, guid: 24ffa7a6089840141beaa9c156ef9cf3, type: 3}
       propertyPath: m_Name
