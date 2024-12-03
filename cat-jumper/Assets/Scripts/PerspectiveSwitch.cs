@@ -19,9 +19,6 @@ public class Switch2D3D : MonoBehaviour
     /*list to store the original scales of the gameobjects tagged "Obstacle" 
     when switching from 3D to 2D*/
     private List<Vector3> originalScales = new List<Vector3>();
-    /*reference to a gameobject block to which the obstacles move when
-    switching from 3D to 2D*/
-    public Transform Reference;
     //Reference to the player object
     public GameObject Player;
     //reference to the object hit by the Physics.raycast function
@@ -51,8 +48,6 @@ public class Switch2D3D : MonoBehaviour
             
             Vector3 pos = obstacle.transform.position;
             Vector3 scale = obstacle.transform.localScale;
-            //move obstacles to the reference block (in this case the front of the level)
-            obstacle.transform.position = new Vector3(pos.x, pos.y, Reference.transform.position.z);
             //stretch objects in one direction only so that it doesn't exceed the camera
             obstacle.transform.localScale = new Vector3(scale.x, scale.y, 20f);
         }
@@ -119,7 +114,6 @@ public class Switch2D3D : MonoBehaviour
                     //same as in start function
                     Vector3 pos = obstacle.transform.position;
                     Vector3 scale = obstacle.transform.localScale;
-                    obstacle.transform.position = new Vector3(pos.x, pos.y, Reference.transform.position.z);
                     obstacle.transform.localScale = new Vector3(scale.x, scale.y, 20f);
                 }
             }
