@@ -17,9 +17,7 @@ public class PlayerMovement : MonoBehaviour
     public float groundDistance;
     public LayerMask groundMask;
     bool isGrounded;
-    
     public CinemachineCamera Camera2D;
-    public CinemachineCamera Camera3D;
     
     // Initialisation
     void Start()
