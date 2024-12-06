@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class Paused : MonoBehaviour
 {
@@ -33,6 +34,12 @@ public class Paused : MonoBehaviour
         PausedState.SetActive(false);
         PauseMenu.SetActive(false);
         ControlsMenu.SetActive(false);
+    }
+    public void RestartLevel()
+    {
+        Time.timeScale = 1;
+        int currentScene = SceneManager.GetActiveScene().buildIndex;
+        SceneManager.LoadScene(currentScene);
     }
     public void OpenControles()
     {
