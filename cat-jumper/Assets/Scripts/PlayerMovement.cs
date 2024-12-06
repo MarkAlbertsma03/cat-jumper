@@ -25,6 +25,14 @@ public class PlayerMovement : MonoBehaviour
     Vector3 velocity;
     bool isGrounded;
     
+    public float spikeDistance = 0.77f;
+    public LayerMask spikeMask;
+    bool isSpiked;
+
+    public float waitTime = 1f;
+    public Vector3 startPos;
+
+
     // Initialisation
     void Start()
     {
@@ -66,6 +74,17 @@ public class PlayerMovement : MonoBehaviour
         {
             StartCoroutine(Squished());
         }
+		
+        isSpiked = Physics.CheckSphere(groundCheck.position, spikeDistance, spikeMask);
+        if (isSpiked)
+        {
+            StartCoroutine(KillRoutine(waitTime));
+        }
+        
+        if (groundCheck.position.y < -3)
+        {
+            StartCoroutine(KillRoutine(waitTime));
+        }
     }
 
     IEnumerator Squished()
@@ -86,8 +105,17 @@ public class PlayerMovement : MonoBehaviour
         {
             velocity.y = -2f;
         }
-        
+
         velocity.y += gravity * Time.deltaTime;
         controller.Move(velocity * Time.deltaTime);
+    }
+
+    private IEnumerator KillRoutine(float waitTime)
+    {
+        Speed = 0f;
+        yield return new WaitForSeconds(waitTime);
+        int currentScene = SceneManager.GetActiveScene().buildIndex;
+        SceneManager.LoadScene(currentScene);
+        Speed = 10f;
     }
 }
