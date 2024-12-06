@@ -73,17 +73,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   controller: {fileID: 6242176217995574485}
-  Speed: 5
-  turnSmoothTime: 0.1
-  cam: {fileID: 0}
-  gravity: -29.43
-  jumpHeight: 2.2
+  mainCamera: {fileID: 0}
+  Camera2D: {fileID: 0}
+  player: {fileID: 0}
   groundCheck: {fileID: 2206006309159926472}
-  groundDistance: 0.2
   groundMask:
     serializedVersion: 2
     m_Bits: 8
-  Camera2D: {fileID: 0}
+  spikeDistance: 0.77
+  spikeMask:
+    serializedVersion: 2
+    m_Bits: 0
+  waitTime: 1
+  startPos: {x: 0, y: 0, z: 0}
 --- !u!1 &4518270011161648475
 GameObject:
   m_ObjectHideFlags: 0

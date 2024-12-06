@@ -1,6 +1,7 @@
 using Unity.Mathematics;
 using UnityEditor.Experimental.GraphView;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using Unity.Cinemachine;
 using System.Collections;
 
@@ -91,9 +92,13 @@ public class PlayerMovement : MonoBehaviour
     {
         player.transform.localScale = scaleSquished;
         speed = 2.5f;
-        yield return new WaitForSeconds(0.5f);
+        controller.radius = .1f;
+        controller.height = .1f;
+        yield return new WaitForSeconds(.5f);
         player.transform.localScale = new Vector3(1f, 1f, 1f);
         speed = 5f;
+        controller.radius = .4f;
+        controller.height = .9f;
     }
     
     // Update routine for physics
@@ -112,10 +117,10 @@ public class PlayerMovement : MonoBehaviour
 
     private IEnumerator KillRoutine(float waitTime)
     {
-        Speed = 0f;
+        speed = 0f;
         yield return new WaitForSeconds(waitTime);
         int currentScene = SceneManager.GetActiveScene().buildIndex;
         SceneManager.LoadScene(currentScene);
-        Speed = 10f;
+        speed = 5f;
     }
 }
