@@ -22,9 +22,13 @@ public class PlayerMovement : MonoBehaviour
     public LayerMask groundMask;
     bool isGrounded;
     
-    public float spikeDistance = 0.77f;
+    public float spikeDistance;
     public LayerMask spikeMask;
     bool isSpiked;
+
+    public float clearDistance;
+    public LayerMask clearMask;
+    bool isCleared;
 
     public float waitTime = 1f;
     public Vector3 startPos;
@@ -78,6 +82,15 @@ public class PlayerMovement : MonoBehaviour
         if (groundCheck.position.y < -3)
         {
             StartCoroutine(KillRoutine(waitTime));
+        }
+
+        isCleared = Physics.CheckSphere(groundCheck.position, clearDistance, clearMask);
+        if (isCleared)
+        {
+            Debug.Log("CLEARED");
+            int currentScene = SceneManager.GetActiveScene().buildIndex;
+            //SceneManager.LoadScene("Joggy's level");
+            isCleared = false;
         }
     }
     
