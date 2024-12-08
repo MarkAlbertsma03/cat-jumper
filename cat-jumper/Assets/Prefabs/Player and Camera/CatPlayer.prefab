@@ -53,8 +53,8 @@ CharacterController:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Height: 0.9
-  m_Radius: 0.4
+  m_Height: 0.8
+  m_Radius: 0.16
   m_SlopeLimit: 45
   m_StepOffset: 0.3
   m_SkinWidth: 0.08
@@ -76,6 +76,7 @@ MonoBehaviour:
   Speed: 5
   turnSmoothTime: 0.1
   cam: {fileID: 0}
+  Camera2D: {fileID: 0}
   gravity: -29.43
   jumpHeight: 2.2
   groundCheck: {fileID: 2206006309159926472}
@@ -83,7 +84,16 @@ MonoBehaviour:
   groundMask:
     serializedVersion: 2
     m_Bits: 8
-  Camera2D: {fileID: 0}
+  spikeDistance: 0
+  spikeMask:
+    serializedVersion: 2
+    m_Bits: 0
+  clearDistance: 0
+  clearMask:
+    serializedVersion: 2
+    m_Bits: 0
+  waitTime: 1
+  startPos: {x: 0, y: 0, z: 0}
 --- !u!1 &4518270011161648475
 GameObject:
   m_ObjectHideFlags: 0
@@ -141,7 +151,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 961595593685335120, guid: 24ffa7a6089840141beaa9c156ef9cf3, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.01
+      value: 0.08
       objectReference: {fileID: 0}
     - target: {fileID: 961595593685335120, guid: 24ffa7a6089840141beaa9c156ef9cf3, type: 3}
       propertyPath: m_LocalPosition.z
