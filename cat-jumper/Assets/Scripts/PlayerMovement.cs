@@ -12,23 +12,32 @@ public class PlayerMovement : MonoBehaviour
     private float gravity = -30f; // Gravity constant
     private float jumpHeight = 2.2f; // Height for jumping
     private float smoothTurningTime = 0.1f; // Time it takes for the player to turn in a different direction
-    private float groundDistance = 0.2f; // Radius of player sphere
-    private Vector3 scaleSquished = new Vector3(1f, 0.2f, 1f); // Player scale when squished
+    private Vector3 scaleSquished = new Vector3(1.5f, 0.5f, 1.5f); // Player scale when squished
+    float playerVelocity; // Player speed (used for turn around calculations)
+    Vector3 velocity;
     
     // Game objects
     public CharacterController controller; // Player controller
     public Transform mainCamera; // Main camera
     public CinemachineCamera Camera2D; // 2D camera
     public Transform player; // Player
+    
+    // Variables for ground
+    private float groundDistance = 0.2f;
     public Transform groundCheck;
     public LayerMask groundMask;
-    float turnSmoothVelocity;
-    Vector3 velocity;
     bool isGrounded;
     
-    public float spikeDistance = 0.77f;
+    // Variables for spikes
+    private float spikeDistance = 0.77f;
     public LayerMask spikeMask;
     bool isSpiked;
+
+    // Variables for ceilings
+    private float ceilingDistance = 0.6f;
+    public Transform ceilingCheck;
+    public LayerMask ceilingMask;
+    bool hasCeiling;
 
     public float waitTime = 1f;
     public Vector3 startPos;
@@ -50,7 +59,7 @@ public class PlayerMovement : MonoBehaviour
         if (direction.magnitude >= 0.1f)
         {
             float targetAngle = Mathf.Atan2(direction.x, direction.z) * Mathf.Rad2Deg + mainCamera.eulerAngles.y;
-            float angle = Mathf.SmoothDampAngle(transform.eulerAngles.y, targetAngle, ref turnSmoothVelocity, smoothTurningTime);
+            float angle = Mathf.SmoothDampAngle(transform.eulerAngles.y, targetAngle, ref playerVelocity, smoothTurningTime);
             transform.rotation = Quaternion.Euler(0f, angle, 0f);
             
             Vector3 moveDir = Quaternion.Euler(0f, targetAngle, 0f) * Vector3.forward;
@@ -92,13 +101,23 @@ public class PlayerMovement : MonoBehaviour
     {
         player.transform.localScale = scaleSquished;
         speed = 2.5f;
-        controller.radius = .1f;
-        controller.height = .1f;
+        controller.radius = .05f;
+        controller.height = .2f;
+        controller.center = new Vector3(0f, -.2f, 0f);
+        hasCeiling = true;
+        
+        while (hasCeiling) // Wait for no ceiling before unsquishing
+        {
+            hasCeiling = Physics.CheckSphere(ceilingCheck.position, ceilingDistance, ceilingMask);
+            yield return null;
+        }
+        
         yield return new WaitForSeconds(.5f);
         player.transform.localScale = new Vector3(1f, 1f, 1f);
         speed = 5f;
         controller.radius = .4f;
         controller.height = .9f;
+        controller.center = new Vector3(0f, 0f, 0f);
     }
     
     // Update routine for physics
