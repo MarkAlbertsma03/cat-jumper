@@ -40,7 +40,6 @@ public class PlayerMovement : MonoBehaviour
     // Variables for ceilings
     private float ceilingDistance = 0.6f;
     public Transform ceilingCheck;
-    public LayerMask ceilingMask;
     bool hasCeiling;
 
     public float waitTime = 1f;
@@ -121,7 +120,7 @@ public class PlayerMovement : MonoBehaviour
         
         while (hasCeiling) // Wait for no ceiling before unsquishing
         {
-            hasCeiling = Physics.CheckSphere(ceilingCheck.position, ceilingDistance, ceilingMask);
+            hasCeiling = Physics.CheckSphere(ceilingCheck.position, ceilingDistance, groundMask);
             yield return null;
         }
         
