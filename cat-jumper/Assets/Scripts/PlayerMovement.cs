@@ -127,8 +127,8 @@ public class PlayerMovement : MonoBehaviour
         yield return new WaitForSeconds(.5f);
         player.transform.localScale = new Vector3(1f, 1f, 1f);
         speed = 5f;
-        controller.radius = .4f;
-        controller.height = .9f;
+        controller.radius = .16f;
+        controller.height = .65f;
         controller.center = new Vector3(0f, 0f, 0f);
     }
     
