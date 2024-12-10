@@ -38,7 +38,7 @@ public class PlayerMovement : MonoBehaviour
     bool isSpiked;
 
     // Variables for ceilings
-    private float ceilingDistance = 0.6f;
+    private float ceilingDistance = 0.45f;
     public Transform ceilingCheck;
     bool hasCeiling;
 
