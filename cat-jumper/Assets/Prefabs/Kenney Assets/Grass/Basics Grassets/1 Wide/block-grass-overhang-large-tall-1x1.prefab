@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 8184717214284409872}
   - component: {fileID: 5385370629571299185}
   - component: {fileID: -6562047354048378678}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: block-grass-overhang-large-tall-1x1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -27,7 +27,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8008155886293198947}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.4082179, y: 0.23456968, z: -0.10938162, w: 0.8754261}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 32.43344, y: -35.60843, z: -16.824951}
   m_LocalScale: {x: 50, y: 50, z: 50}
   m_ConstrainProportionsScale: 0
