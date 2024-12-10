@@ -3790,6 +3790,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1371590880}
     - target: {fileID: 3297016209878214092, guid: 8319437e4b0148348b34c260f5098230, type: 3}
+      propertyPath: mainCamera
+      value: 
+      objectReference: {fileID: 1558699929}
+    - target: {fileID: 3297016209878214092, guid: 8319437e4b0148348b34c260f5098230, type: 3}
       propertyPath: clearDistance
       value: 0.65
       objectReference: {fileID: 0}
