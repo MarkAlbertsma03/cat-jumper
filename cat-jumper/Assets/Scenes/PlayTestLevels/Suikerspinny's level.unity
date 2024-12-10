@@ -39794,6 +39794,10 @@ PrefabInstance:
       propertyPath: jumpHeight
       value: 2.2
       objectReference: {fileID: 0}
+    - target: {fileID: 3297016209878214092, guid: 8319437e4b0148348b34c260f5098230, type: 3}
+      propertyPath: mainCamera
+      value: 
+      objectReference: {fileID: 1495952271}
     - target: {fileID: 6476443058367329592, guid: 8319437e4b0148348b34c260f5098230, type: 3}
       propertyPath: m_Enabled
       value: 0
