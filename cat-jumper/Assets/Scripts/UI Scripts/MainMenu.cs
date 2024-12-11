@@ -35,6 +35,20 @@ public class MainMenu : MonoBehaviour
         Controles.SetActive(false);
         Levels.SetActive(false);
     }
+    public void OpenLevels()
+    {
+        Main.SetActive(false);
+        Options.SetActive(false);
+        Controles.SetActive(false);
+        Levels.SetActive(true);
+    }
+    public void CloseLevels()
+    {
+        Main.SetActive(true);
+        Options.SetActive(false);
+        Controles.SetActive(false);
+        Levels.SetActive(false);
+    }
     public void QuitGame()
     {
         Debug.Log("QUIT");
