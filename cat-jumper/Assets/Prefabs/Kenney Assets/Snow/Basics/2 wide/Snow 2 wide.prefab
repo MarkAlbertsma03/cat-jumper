@@ -11,7 +11,8 @@ GameObject:
   - component: {fileID: 8391784879881527585}
   - component: {fileID: 2737688454857503604}
   - component: {fileID: 6545509845477728664}
-  m_Layer: 0
+  - component: {fileID: -4898137050784386636}
+  m_Layer: 3
   m_Name: Snow 2 wide
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -86,3 +87,24 @@ MeshRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!65 &-4898137050784386636
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6326744882843261210}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.04082124, y: 0.17999999, z: 0.02082124}
+  m_Center: {x: -0.009999999, y: -0.07, z: 0}
