@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class MovingPlatform : MonoBehaviour
+public class MovingPlatformTim : MonoBehaviour
 {
     public GameObject Platform;
     public float min;
