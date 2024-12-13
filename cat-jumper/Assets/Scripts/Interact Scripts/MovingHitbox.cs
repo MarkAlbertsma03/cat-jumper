@@ -5,8 +5,8 @@ using UnityEngine.UIElements;
 
 public class MovingHitbox : MonoBehaviour
 {
-    private Vector3 scale;
-    private Transform player;
+    public GameObject movPlat;
+    public GameObject player;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -20,12 +20,11 @@ public class MovingHitbox : MonoBehaviour
 
     private void OnTriggerEnter(Collider collider)
     {
-        player = collider.transform;
-        player.parent = transform;
+        player.transform.parent = movPlat.transform;
     }
 
     private void OnTriggerExit(Collider collider)
     {
-        collider.transform.parent = null;
+        player.transform.parent = null;
     }
 }
