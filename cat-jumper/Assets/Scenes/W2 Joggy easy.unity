@@ -9287,7 +9287,7 @@ MeshCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 5
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: 1733111554312037545, guid: ec28624fddb8ed04bb6f5cfdfc886e2f, type: 3}
 --- !u!1001 &426701490
@@ -12430,6 +12430,25 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4495047531355142249, guid: 8deb0e8f59fc82648bfbcf8af5e428a4, type: 3}
   m_PrefabInstance: {fileID: 558121097}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &558346635 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8484288276850430224, guid: 4b10bc8181354e7479a1a9c9c36b786d, type: 3}
+  m_PrefabInstance: {fileID: 636558711}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &558346638
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 558346635}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a7bda08e78846f84196a346b7307ac22, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Snow: {fileID: 1030752627}
+  Grass: {fileID: 1490397960}
 --- !u!1 &559746291
 GameObject:
   m_ObjectHideFlags: 0
@@ -13968,7 +13987,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 8484288276850430224, guid: 4b10bc8181354e7479a1a9c9c36b786d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 558346638}
   m_SourcePrefab: {fileID: 100100000, guid: 4b10bc8181354e7479a1a9c9c36b786d, type: 3}
 --- !u!1001 &637660278
 PrefabInstance:
@@ -20545,20 +20567,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1658214212916015314, guid: 8319437e4b0148348b34c260f5098230, type: 3}
   m_PrefabInstance: {fileID: 1407668890}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &945319221
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 945319215}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a7bda08e78846f84196a346b7307ac22, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  Snow: {fileID: 1030752627}
-  Grass: {fileID: 1490397960}
 --- !u!1001 &945839104
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -30461,10 +30469,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 2701643869627121086, guid: 8319437e4b0148348b34c260f5098230, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 945319221}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 8319437e4b0148348b34c260f5098230, type: 3}
 --- !u!1001 &1408443341
 PrefabInstance:
