@@ -10,15 +10,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: b2f3ff4af560e6441b17977e4d5ebd6a, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0
+      value: 6.105258
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b2f3ff4af560e6441b17977e4d5ebd6a, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: 0.95000106
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b2f3ff4af560e6441b17977e4d5ebd6a, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0
+      value: -7.5858445
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b2f3ff4af560e6441b17977e4d5ebd6a, type: 3}
       propertyPath: m_LocalRotation.w
@@ -51,6 +51,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: b2f3ff4af560e6441b17977e4d5ebd6a, type: 3}
       propertyPath: m_Name
       value: spike-block
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: b2f3ff4af560e6441b17977e4d5ebd6a, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
