@@ -7,6 +7,7 @@ public class LeverScript : MonoBehaviour
     public Transform player;
     public Transform target;
     public float distance;
+    private bool touched = false;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -16,7 +17,7 @@ public class LeverScript : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (Mathf.Abs((player.position - transform.position).magnitude) < distance)
+        if (touched)
         {
             if (Input.GetKeyDown(KeyCode.F))
             {
@@ -31,5 +32,15 @@ public class LeverScript : MonoBehaviour
                 Debug.Log("ACTIVATE");
             }
         }
+    }
+    
+    private void OnTriggerEnter(Collider collider)
+    {
+        touched = true;
+    }
+
+    private void OnTriggerExit(Collider collider)
+    {
+        touched = false;
     }
 }
