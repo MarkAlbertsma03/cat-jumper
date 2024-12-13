@@ -31,11 +31,6 @@ public class PlayerMovement : MonoBehaviour
     public float clearDistance;
     public LayerMask clearMask;
     bool isCleared;
-	
-    // Variables for spikes
-    private float spikeDistance = 0.77f;
-    public LayerMask spikeMask;
-    bool isSpiked;
 
     // Variables for ceilings
     private float ceilingDistance = 0.45f;
@@ -87,12 +82,6 @@ public class PlayerMovement : MonoBehaviour
             StartCoroutine(Squished());
         }
 		
-        isSpiked = Physics.CheckSphere(groundCheck.position, spikeDistance, spikeMask);
-        if (isSpiked)
-        {
-            StartCoroutine(KillRoutine(waitTime));
-        }
-        
         if (groundCheck.position.y < -3)
         {
             StartCoroutine(KillRoutine(waitTime));
