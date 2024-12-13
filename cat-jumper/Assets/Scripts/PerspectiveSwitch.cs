@@ -56,6 +56,16 @@ public class Switch2D3D : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        //update positions of moving objects
+        GameObject[] obst = GameObject.FindGameObjectsWithTag("Obstacle");
+        for(int i = 0; i < obst.Length; i++)
+        {
+            if (obst[i].name == "hitbox")
+            {
+                originalPositions[i] = obst[i].transform.position; 
+            }
+        }
+
         //switch dimensions using e
         if (Input.GetKeyDown(KeyCode.E))
         {
@@ -95,8 +105,7 @@ public class Switch2D3D : MonoBehaviour
                             cc.enabled = true;
                         }
                     }
-                    //move obstacles tto their original positions
-                    obstacles[i].transform.position = originalPositions[i];
+                    //change obstacles to their original scale
                     obstacles[i].transform.localScale = originalScales[i];
                 }
             }

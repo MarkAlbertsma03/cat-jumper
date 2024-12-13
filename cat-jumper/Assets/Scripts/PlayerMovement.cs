@@ -27,20 +27,17 @@ public class PlayerMovement : MonoBehaviour
     public Transform groundCheck;
     public LayerMask groundMask;
     bool isGrounded;
-    
-    // Variables for spikes
-    private float spikeDistance = 0.77f;
-    public LayerMask spikeMask;
-    bool isSpiked;
+
+    public float clearDistance;
+    public LayerMask clearMask;
+    bool isCleared;
 
     // Variables for ceilings
-    private float ceilingDistance = 0.6f;
+    private float ceilingDistance = 0.45f;
     public Transform ceilingCheck;
-    public LayerMask ceilingMask;
     bool hasCeiling;
 
     public float waitTime = 1f;
-    public Vector3 startPos;
 
 
     // Initialisation
@@ -67,11 +64,11 @@ public class PlayerMovement : MonoBehaviour
             if (Camera2D.Priority == 1) // When in 2D, prevent player from walking forwards or backwards
             {
                 Vector3 xUnit = new Vector3(1, 0, 0);
-                controller.Move(Vector3.Project(moveDir, xUnit).normalized * speed * Time.deltaTime);
+                controller.Move(speed * Time.deltaTime * Vector3.Project(moveDir, xUnit).normalized);
             }
             else
             {
-                controller.Move(moveDir.normalized * speed * Time.deltaTime);                
+                controller.Move(speed * Time.deltaTime * moveDir.normalized);          
             }
         }
         
@@ -85,15 +82,18 @@ public class PlayerMovement : MonoBehaviour
             StartCoroutine(Squished());
         }
 		
-        isSpiked = Physics.CheckSphere(groundCheck.position, spikeDistance, spikeMask);
-        if (isSpiked)
-        {
-            StartCoroutine(KillRoutine(waitTime));
-        }
-        
         if (groundCheck.position.y < -3)
         {
             StartCoroutine(KillRoutine(waitTime));
+        }
+
+        isCleared = Physics.CheckSphere(groundCheck.position, clearDistance, clearMask);
+        if (isCleared)
+        {
+            Debug.Log("CLEARED");
+            int currentScene = SceneManager.GetActiveScene().buildIndex;
+            //SceneManager.LoadScene("Joggy's level");
+            isCleared = false;
         }
     }
 
@@ -108,15 +108,15 @@ public class PlayerMovement : MonoBehaviour
         
         while (hasCeiling) // Wait for no ceiling before unsquishing
         {
-            hasCeiling = Physics.CheckSphere(ceilingCheck.position, ceilingDistance, ceilingMask);
+            hasCeiling = Physics.CheckSphere(ceilingCheck.position, ceilingDistance, groundMask);
             yield return null;
         }
         
         yield return new WaitForSeconds(.5f);
         player.transform.localScale = new Vector3(1f, 1f, 1f);
         speed = 5f;
-        controller.radius = .4f;
-        controller.height = .9f;
+        controller.radius = .16f;
+        controller.height = .65f;
         controller.center = new Vector3(0f, 0f, 0f);
     }
     

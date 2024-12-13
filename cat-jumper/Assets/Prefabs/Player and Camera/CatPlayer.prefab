@@ -54,8 +54,8 @@ CharacterController:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Height: 0.9
-  m_Radius: 0.4
+  m_Height: 0.65
+  m_Radius: 0.16
   m_SlopeLimit: 45
   m_StepOffset: 0.3
   m_SkinWidth: 0.08
@@ -81,13 +81,17 @@ MonoBehaviour:
   groundMask:
     serializedVersion: 2
     m_Bits: 8
+  clearDistance: 0
+  clearMask:
+    serializedVersion: 2
+    m_Bits: 0
   spikeMask:
     serializedVersion: 2
     m_Bits: 64
   ceilingCheck: {fileID: 3673473957985421100}
   ceilingMask:
     serializedVersion: 2
-    m_Bits: 128
+    m_Bits: 256
   waitTime: 1
   startPos: {x: 0, y: 0, z: 0}
 --- !u!1 &4518270011161648475
@@ -115,7 +119,7 @@ Transform:
   m_GameObject: {fileID: 4518270011161648475}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: -0.6, z: 0}
+  m_LocalPosition: {x: 0, y: -0.41, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -146,7 +150,7 @@ Transform:
   m_GameObject: {fileID: 7956958358047075317}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0.3, z: 0}
+  m_LocalPosition: {x: 0, y: 0.391, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -178,7 +182,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 961595593685335120, guid: 24ffa7a6089840141beaa9c156ef9cf3, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.01
+      value: 0.154
       objectReference: {fileID: 0}
     - target: {fileID: 961595593685335120, guid: 24ffa7a6089840141beaa9c156ef9cf3, type: 3}
       propertyPath: m_LocalPosition.z
