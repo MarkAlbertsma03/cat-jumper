@@ -43,7 +43,6 @@ public class PlayerMovement : MonoBehaviour
     bool hasCeiling;
 
     public float waitTime = 1f;
-    public Vector3 startPos;
 
 
     // Initialisation
@@ -70,11 +69,11 @@ public class PlayerMovement : MonoBehaviour
             if (Camera2D.Priority == 1) // When in 2D, prevent player from walking forwards or backwards
             {
                 Vector3 xUnit = new Vector3(1, 0, 0);
-                controller.Move(Vector3.Project(moveDir, xUnit).normalized * speed * Time.deltaTime);
+                controller.Move(speed * Time.deltaTime * Vector3.Project(moveDir, xUnit).normalized);
             }
             else
             {
-                controller.Move(moveDir.normalized * speed * Time.deltaTime);                
+                controller.Move(speed * Time.deltaTime * moveDir.normalized);          
             }
         }
         
