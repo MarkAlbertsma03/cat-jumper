@@ -1,3 +1,4 @@
+using TreeEditor;
 using Unity.VisualScripting;
 using UnityEngine;
 
@@ -5,7 +6,7 @@ public class MovingPlatform : MonoBehaviour
 {
     public Transform startpunt;
     public Transform eindpunt;
-    
+
     public float duration;
     private float timePassed;
     private float startTime;
@@ -18,7 +19,7 @@ public class MovingPlatform : MonoBehaviour
     }
 
     // Update is called once per frame
-    void Update()
+    void FixedUpdate()
     {
         if (transform.CompareTag("Activated"))
         {
