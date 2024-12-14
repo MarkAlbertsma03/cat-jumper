@@ -4,6 +4,7 @@ public class TimeTravel : MonoBehaviour
 {
     public GameObject CurrentVersion;
     public GameObject AlternateVersion;
+    bool IsCurrentVersion = true;
     void Start()
     {
         CurrentVersion.SetActive(true);
@@ -13,17 +14,19 @@ public class TimeTravel : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (Input.GetKeyDown(KeyCode.O))
+        if (Input.GetKeyDown(KeyCode.R))
         {
-            CurrentVersion.SetActive(true);
-            AlternateVersion.SetActive(false);
-            
-        }
-        if (Input.GetKeyDown(KeyCode.P))
-        {
-            CurrentVersion.SetActive(false);
-            AlternateVersion.SetActive(true);
-            
+            if (IsCurrentVersion)
+            {
+                CurrentVersion.SetActive(false);
+                AlternateVersion.SetActive(true);
+            }
+            else
+            {
+                CurrentVersion.SetActive(true);
+                AlternateVersion.SetActive(false);
+            }
+            IsCurrentVersion = !IsCurrentVersion;
         }
     }
 }
