@@ -5,48 +5,48 @@ public class MainMenu : MonoBehaviour
 {
     public GameObject Main;
     public GameObject Options;
-    public GameObject Controles;
+    public GameObject Controls;
     public GameObject Levels;
     public void OpenOptions()
     {
         Main.SetActive(false);
         Options.SetActive(true);
-        Controles.SetActive(false);
+        Controls.SetActive(false);
         Levels.SetActive(false);
     }
     public void CloseOptions()
     {
         Main.SetActive(true);
         Options.SetActive(false);
-        Controles.SetActive(false);
+        Controls.SetActive(false);
         Levels.SetActive(false);
     }
-    public void OpenControles()
+    public void OpenControls()
     {
         Main.SetActive(false);
         Options.SetActive(false);
-        Controles.SetActive(true);
+        Controls.SetActive(true);
         Levels.SetActive(false);
     }
-    public void CloseControles()
+    public void CloseControls()
     {
         Main.SetActive(false);
         Options.SetActive(true);
-        Controles.SetActive(false);
+        Controls.SetActive(false);
         Levels.SetActive(false);
     }
     public void OpenLevels()
     {
         Main.SetActive(false);
         Options.SetActive(false);
-        Controles.SetActive(false);
+        Controls.SetActive(false);
         Levels.SetActive(true);
     }
     public void CloseLevels()
     {
         Main.SetActive(true);
         Options.SetActive(false);
-        Controles.SetActive(false);
+        Controls.SetActive(false);
         Levels.SetActive(false);
     }
     public void QuitGame()

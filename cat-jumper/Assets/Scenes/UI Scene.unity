@@ -1713,7 +1713,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Controles
+  m_text: 'Controls
 
 '
   m_isRightToLeft: 0
@@ -9963,7 +9963,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 2D Controles
+  m_text: 2D Controls
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -18679,7 +18679,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 3D Controles
+  m_text: 3D Controls
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -19331,7 +19331,7 @@ GameObject:
   - component: {fileID: 854771874}
   - component: {fileID: 854771873}
   m_Layer: 5
-  m_Name: BackButtonControles
+  m_Name: BackButtonControls
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -19403,7 +19403,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 1650509728}
         m_TargetAssemblyTypeName: MainMenu, Assembly-CSharp
-        m_MethodName: CloseControles
+        m_MethodName: CloseControls
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -24635,7 +24635,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1081202957}
   m_Layer: 0
-  m_Name: 2DControles
+  m_Name: 2DControls
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -26688,7 +26688,7 @@ GameObject:
   - component: {fileID: 1159276886}
   - component: {fileID: 1159276885}
   m_Layer: 0
-  m_Name: Controles
+  m_Name: Controls
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -29187,7 +29187,7 @@ GameObject:
   - component: {fileID: 1281843746}
   - component: {fileID: 1281843745}
   m_Layer: 5
-  m_Name: ControlesButton
+  m_Name: ControlsButton
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -29259,7 +29259,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 1650509728}
         m_TargetAssemblyTypeName: MainMenu, Assembly-CSharp
-        m_MethodName: OpenControles
+        m_MethodName: OpenControls
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -35957,7 +35957,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1612170141}
   m_Layer: 0
-  m_Name: 3DControles
+  m_Name: 3DControls
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -36687,7 +36687,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Main: {fileID: 1239462064}
   Options: {fileID: 381018442}
-  Controles: {fileID: 1159276883}
+  Controls: {fileID: 1159276883}
   Levels: {fileID: 352535857}
 --- !u!1001 &1651179081
 PrefabInstance:
