@@ -1814,7 +1814,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 2D Controles
+  m_text: 2D Controls
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -2360,7 +2360,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 3D Controles
+  m_text: 3D Controls
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -3713,7 +3713,7 @@ GameObject:
   m_Component:
   - component: {fileID: 8681239570071773944}
   m_Layer: 0
-  m_Name: 2DControles
+  m_Name: 2DControls
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3755,7 +3755,7 @@ GameObject:
   - component: {fileID: 1131538245661571084}
   - component: {fileID: 1891835762608791934}
   m_Layer: 5
-  m_Name: ControlesButton (TMP)
+  m_Name: ControlsButton (TMP)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4022,7 +4022,7 @@ GameObject:
   m_Component:
   - component: {fileID: 538069983524734533}
   m_Layer: 0
-  m_Name: 3DControles
+  m_Name: 3DControls
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5208,7 +5208,7 @@ GameObject:
   - component: {fileID: 3326946580910078080}
   - component: {fileID: 1415167950406818475}
   m_Layer: 5
-  m_Name: ControlesButton
+  m_Name: ControlsButton
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5318,7 +5318,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 6629219334353496196}
         m_TargetAssemblyTypeName: Paused, Assembly-CSharp
-        m_MethodName: OpenControles
+        m_MethodName: OpenControls
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -7601,7 +7601,7 @@ GameObject:
   - component: {fileID: 7391412923015846712}
   - component: {fileID: 8895615470403158067}
   m_Layer: 5
-  m_Name: BackButtonControles
+  m_Name: BackButtonControls
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7711,7 +7711,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 6629219334353496196}
         m_TargetAssemblyTypeName: Paused, Assembly-CSharp
-        m_MethodName: CloseControles
+        m_MethodName: CloseControls
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -8172,7 +8172,7 @@ GameObject:
   - component: {fileID: 8099166418873317503}
   - component: {fileID: 1836201695327732625}
   m_Layer: 0
-  m_Name: Controles
+  m_Name: Controls
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

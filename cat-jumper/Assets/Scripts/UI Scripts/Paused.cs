@@ -42,12 +42,12 @@ public class Paused : MonoBehaviour
         int currentScene = SceneManager.GetActiveScene().buildIndex;
         SceneManager.LoadScene(currentScene);
     }
-    public void OpenControles()
+    public void OpenControls()
     {
         PauseMenu.SetActive(false);
         ControlsMenu.SetActive(true);
     }
-    public void CloseControles()
+    public void CloseControls()
     {
         PauseMenu.SetActive(true);
         ControlsMenu.SetActive(false);
