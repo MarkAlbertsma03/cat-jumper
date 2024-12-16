@@ -23,7 +23,7 @@ public class PlayerMovement : MonoBehaviour
     public Transform player; // Player
     
     // Variables for ground
-    private float groundDistance = 0.2f;
+    private float groundDistance = 0.5f;
     public Transform groundCheck;
     public LayerMask groundMask;
     bool isGrounded;
@@ -33,7 +33,7 @@ public class PlayerMovement : MonoBehaviour
     bool isCleared;
 
     // Variables for ceilings
-    private float ceilingDistance = 0.45f;
+    private float ceilingDistance = 0.5f;
     public Transform ceilingCheck;
     bool hasCeiling;
 
@@ -106,9 +106,11 @@ public class PlayerMovement : MonoBehaviour
         controller.center = new Vector3(0f, -.2f, 0f);
         hasCeiling = true;
         
+        yield return new WaitForSeconds(.5f);
+        
         while (hasCeiling) // Wait for no ceiling before unsquishing
         {
-            hasCeiling = Physics.CheckSphere(ceilingCheck.position, ceilingDistance, groundMask);
+            hasCeiling = Physics.Raycast(ceilingCheck.position, Vector3.up, ceilingDistance);
             yield return null;
         }
         
@@ -123,7 +125,7 @@ public class PlayerMovement : MonoBehaviour
     // Update routine for physics
     void FixedUpdate()
     {
-        isGrounded = Physics.CheckSphere(groundCheck.position, groundDistance, groundMask);
+        isGrounded = Physics.Raycast(groundCheck.position, Vector3.down, groundDistance);
         
         if (isGrounded && velocity.y < 0)
         {
