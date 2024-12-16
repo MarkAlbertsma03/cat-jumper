@@ -5,26 +5,26 @@ using UnityEngine.SceneManagement;
 public class PauseMenu : MonoBehaviour
 {
     public GameObject Pause;
-    public GameObject Controles;
+    public GameObject Controls;
     public void QuitGame()
     {
         Debug.Log("QUIT");
         Application.Quit();
     }
-    public void OpenControles()
+    public void OpenControls()
     {
         Pause.SetActive(false);
-        Controles.SetActive(true);
+        Controls.SetActive(true);
     }
-    public void CloseControles()
+    public void CloseControls()
     {
         Pause.SetActive(true);
-        Controles.SetActive(false);
+        Controls.SetActive(false);
     }
 
     void Update()
     {
-        if (Input.GetKeyDown(KeyCode.Escape) && !Controles.activeSelf)
+        if (Input.GetKeyDown(KeyCode.Escape) && !Controls.activeSelf)
         {
             if (Pause.activeSelf)
             {

@@ -7839,6 +7839,34 @@ PrefabInstance:
       propertyPath: m_Name
       value: UI2
       objectReference: {fileID: 0}
+    - target: {fileID: 1415167950406818475, guid: d4d2e77729d80dd4eb39de9dd464066e, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: OpenControls
+      objectReference: {fileID: 0}
+    - target: {fileID: 2872815667646564309, guid: d4d2e77729d80dd4eb39de9dd464066e, type: 3}
+      propertyPath: m_text
+      value: 3D Controls
+      objectReference: {fileID: 0}
+    - target: {fileID: 3761379666449591040, guid: d4d2e77729d80dd4eb39de9dd464066e, type: 3}
+      propertyPath: m_Name
+      value: 2DControls
+      objectReference: {fileID: 0}
+    - target: {fileID: 3953689513038197129, guid: d4d2e77729d80dd4eb39de9dd464066e, type: 3}
+      propertyPath: m_Name
+      value: ControlsButton (TMP)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4088311995553304404, guid: d4d2e77729d80dd4eb39de9dd464066e, type: 3}
+      propertyPath: m_Name
+      value: 3DControls
+      objectReference: {fileID: 0}
+    - target: {fileID: 5512699913822974133, guid: d4d2e77729d80dd4eb39de9dd464066e, type: 3}
+      propertyPath: m_Name
+      value: ControlsButton
+      objectReference: {fileID: 0}
+    - target: {fileID: 5582573916774135837, guid: d4d2e77729d80dd4eb39de9dd464066e, type: 3}
+      propertyPath: m_text
+      value: 2D Controls
+      objectReference: {fileID: 0}
     - target: {fileID: 7248185805475828144, guid: d4d2e77729d80dd4eb39de9dd464066e, type: 3}
       propertyPath: m_LocalPosition.x
       value: 744.7194
@@ -7878,6 +7906,18 @@ PrefabInstance:
     - target: {fileID: 7248185805475828144, guid: d4d2e77729d80dd4eb39de9dd464066e, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8269557495785768753, guid: d4d2e77729d80dd4eb39de9dd464066e, type: 3}
+      propertyPath: m_Name
+      value: BackButtonControls
+      objectReference: {fileID: 0}
+    - target: {fileID: 8732827505465217104, guid: d4d2e77729d80dd4eb39de9dd464066e, type: 3}
+      propertyPath: m_Name
+      value: Controls
+      objectReference: {fileID: 0}
+    - target: {fileID: 8895615470403158067, guid: d4d2e77729d80dd4eb39de9dd464066e, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: CloseControls
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
