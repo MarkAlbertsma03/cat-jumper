@@ -30450,6 +30450,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1324947555296025694, guid: 8319437e4b0148348b34c260f5098230, type: 3}
+      propertyPath: CurrentVersion
+      value: 
+      objectReference: {fileID: 1030752627}
+    - target: {fileID: 1324947555296025694, guid: 8319437e4b0148348b34c260f5098230, type: 3}
+      propertyPath: AlternateVersion
+      value: 
+      objectReference: {fileID: 1490397960}
     - target: {fileID: 1658214212916015314, guid: 8319437e4b0148348b34c260f5098230, type: 3}
       propertyPath: m_LocalPosition.x
       value: -12.5
@@ -30494,10 +30502,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: CatPlayer
       objectReference: {fileID: 0}
-    - target: {fileID: 3297016209878214092, guid: 8319437e4b0148348b34c260f5098230, type: 3}
-      propertyPath: cam
-      value: 
-      objectReference: {fileID: 1558699929}
     - target: {fileID: 3297016209878214092, guid: 8319437e4b0148348b34c260f5098230, type: 3}
       propertyPath: Camera2D
       value: 
