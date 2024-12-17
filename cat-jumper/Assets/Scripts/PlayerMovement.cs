@@ -38,6 +38,7 @@ public class PlayerMovement : MonoBehaviour
     bool hasCeiling;
 
     public float waitTime = 1f;
+    public CinemachineCamera Camera3D;
 
 
     // Initialisation
@@ -51,14 +52,14 @@ public class PlayerMovement : MonoBehaviour
     {
         float MovementX = Input.GetAxisRaw("Horizontal");
         float MovementZ = Input.GetAxisRaw("Vertical");
-        Vector3 direction = new Vector3(MovementX, 0f, MovementZ).normalized;
+        Vector3 direction = new Vector3(0f, MovementX, MovementZ).normalized;
         
         if (direction.magnitude >= 0.1f)
         {
-            float targetAngle = Mathf.Atan2(direction.x, direction.z) * Mathf.Rad2Deg + mainCamera.eulerAngles.y;
-            float angle = Mathf.SmoothDampAngle(transform.eulerAngles.y, targetAngle, ref playerVelocity, smoothTurningTime);
+            float targetAngle = Mathf.Atan2(direction.y, direction.z) * Mathf.Rad2Deg + mainCamera.eulerAngles.x;
+            float angle = Mathf.SmoothDampAngle(transform.eulerAngles.x, targetAngle, ref playerVelocity, smoothTurningTime);
             transform.rotation = Quaternion.Euler(0f, angle, 0f);
-            
+            controller.Move(speed * Time.deltaTime * direction.normalized); 
             Vector3 moveDir = Quaternion.Euler(0f, targetAngle, 0f) * Vector3.forward;
             
             if (Camera2D.Priority == 1) // When in 2D, prevent player from walking forwards or backwards
@@ -74,7 +75,7 @@ public class PlayerMovement : MonoBehaviour
         
         if (Input.GetButtonDown("Jump") && isGrounded)
         {
-            velocity.y += Mathf.Sqrt(jumpHeight * -2f * gravity);
+            velocity.x += Mathf.Sqrt(jumpHeight * -2f * gravity);
         }
 
         if (Input.GetKeyDown(KeyCode.LeftShift))
@@ -125,14 +126,14 @@ public class PlayerMovement : MonoBehaviour
     // Update routine for physics
     void FixedUpdate()
     {
-        isGrounded = Physics.Raycast(groundCheck.position, Vector3.down, groundDistance);
+        isGrounded = Physics.Raycast(groundCheck.position, Vector3.left, groundDistance);
         
-        if (isGrounded && velocity.y < 0)
+        if (isGrounded && velocity.x < 0)
         {
-            velocity.y = -2f;
+            velocity.x = -2f;
         }
 
-        velocity.y += gravity * Time.deltaTime;
+        velocity.x += gravity * Time.deltaTime;
         controller.Move(velocity * Time.deltaTime);
     }
 
