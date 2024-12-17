@@ -1,18 +1,18 @@
 using UnityEngine;
-public class PlayerStorage : MonoBehaviour
+public class GameStorage : MonoBehaviour
 {
     public int level = 1;
     public float totalPlayTime = 0;
 
 
-    public void SavePlayer()
+    public void SaveGame()
     {
-        SaveSystem.SavePlayer(this);
+        SaveSystem.SaveGame(this);
     }
 
-    public void LoadPlayer()
+    public void LoadGame()
     {
-        PlayerData data = SaveSystem.LoadPlayer();
+        GameData data = SaveSystem.LoadGame();
 
         level = data.level;
         totalPlayTime = data.totalPlayTime;
@@ -40,11 +40,11 @@ public class PlayerStorage : MonoBehaviour
         }
         if (Input.GetKeyDown(KeyCode.N))
         {
-            SavePlayer();
+            SaveGame();
         }
         if (Input.GetKeyDown(KeyCode.M))
         {
-            LoadPlayer();
+            LoadGame();
         }
     }
 }

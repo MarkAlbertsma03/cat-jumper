@@ -4,29 +4,29 @@ using System.Runtime.Serialization.Formatters.Binary;
 
 public static class SaveSystem
 {
-    public static void SavePlayer(PlayerStorage player)
+    public static void SaveGame(GameStorage storage)
     {
         string folderPath = Path.Combine(Application.persistentDataPath, "/Data/");
         Directory.CreateDirectory(folderPath);
 
-        string path = Path.Combine(folderPath + "player.txt");
+        string path = Path.Combine(folderPath + "gamestorage.jmpb");
 
         using FileStream stream = new FileStream(path, FileMode.Create);
         BinaryFormatter formatter = new BinaryFormatter();
-        PlayerData data = new PlayerData(player);
+        GameData data = new GameData(storage);
         formatter.Serialize(stream, data);
         stream.Close();
         Debug.Log("SAVED");
     }
 
-    public static PlayerData LoadPlayer()
+    public static GameData LoadGame()
     {
-        string path = Path.Combine(Application.persistentDataPath, "/Data/player.txt");
+        string path = Path.Combine(Application.persistentDataPath, "/Data/gamestorage.jmpb");
         if (File.Exists(path))
         {
             using FileStream stream = new FileStream(path, FileMode.Open);
             BinaryFormatter formatter = new BinaryFormatter();
-            PlayerData data = formatter.Deserialize(stream) as PlayerData;
+            GameData data = formatter.Deserialize(stream) as GameData;
             stream.Close();
             Debug.Log("LOADED");
             return data;
