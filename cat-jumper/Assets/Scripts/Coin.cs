@@ -9,4 +9,8 @@ public class Coin : MonoBehaviour
     {
         coin.transform.Rotate(0,speed*Time.deltaTime,0);
     }
+    public void OnTriggerEnter(Collider collider)
+    {
+        coin.SetActive(false);
+    }
 }
