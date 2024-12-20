@@ -7,6 +7,10 @@ public class MainMenu : MonoBehaviour
     public GameObject Options;
     public GameObject Controls;
     public GameObject Levels;
+    void Start()
+    {
+        SceneManager.LoadScene("UI", LoadSceneMode.Additive);
+    }
     public void OpenOptions()
     {
         Main.SetActive(false);

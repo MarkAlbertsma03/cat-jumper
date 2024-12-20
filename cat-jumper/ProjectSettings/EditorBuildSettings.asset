@@ -26,6 +26,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/World 2/W2L1 - Joggy easy.unity
     guid: ea064794bbafce94797b6d6822cc297e
+  - enabled: 1
+    path: Assets/Scenes/UI.unity
+    guid: 2a88c247401c8ab479ef68e8aa23f649
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   m_UseUCBPForAssetBundles: 0

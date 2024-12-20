@@ -15,4 +15,8 @@ public class Life : MonoBehaviour
         }
 
     }
+    public void OnTriggerEnter(Collider collider)
+    {
+        Heart.SetActive(false);
+    }
 }
