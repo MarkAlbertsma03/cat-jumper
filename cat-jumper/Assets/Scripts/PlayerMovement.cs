@@ -27,6 +27,7 @@ public class PlayerMovement : MonoBehaviour
     public Transform groundCheck2;
     public Transform groundCheck3;
     public Transform groundCheck4;
+    public Transform groundCheckSquished;
     public LayerMask groundMask;
 
     public float clearDistance;
@@ -39,6 +40,7 @@ public class PlayerMovement : MonoBehaviour
     bool hasCeiling;
 
     public float waitTime = 1f;
+    bool isSquished;
 
 
     // Initialisation
@@ -73,10 +75,22 @@ public class PlayerMovement : MonoBehaviour
             }
         }
         
-        if (Input.GetButtonDown("Jump") && IsGrounded())
+        if (isSquished)
         {
-            velocity.y += Mathf.Sqrt(jumpHeight * -2f * gravity);
+            bool isGroundedSquished = Physics.Raycast(groundCheckSquished.position, Vector3.down, groundDistance, groundMask);
+            if (Input.GetButtonDown("Jump") && isGroundedSquished)
+            {
+                velocity.y += Mathf.Sqrt(jumpHeight * -2f * gravity);
+            }
         }
+        else
+        {
+            if (Input.GetButtonDown("Jump") && IsGrounded())
+            {
+                velocity.y += Mathf.Sqrt(jumpHeight * -2f * gravity);
+            }
+        }
+        
 
         if (Input.GetKeyDown(KeyCode.LeftShift))
         {
@@ -100,6 +114,7 @@ public class PlayerMovement : MonoBehaviour
 
     IEnumerator Squished()
     {
+        isSquished = true;
         player.transform.localScale = scaleSquished;
         speed = 2.5f;
         controller.radius = .05f;
@@ -121,6 +136,7 @@ public class PlayerMovement : MonoBehaviour
         controller.radius = .16f;
         controller.height = .65f;
         controller.center = new Vector3(0f, 0f, 0f);
+        isSquished = false;
     }
     
     // Update routine for physics
