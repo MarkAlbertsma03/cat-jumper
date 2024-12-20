@@ -23,9 +23,11 @@ public class PlayerMovement : MonoBehaviour
     
     // Variables for ground
     private float groundDistance = 0.5f;
-    public Transform groundCheck;
+    public Transform groundCheck1;
+    public Transform groundCheck2;
+    public Transform groundCheck3;
+    public Transform groundCheck4;
     public LayerMask groundMask;
-    bool isGrounded;
 
     public float clearDistance;
     public LayerMask clearMask;
@@ -71,7 +73,7 @@ public class PlayerMovement : MonoBehaviour
             }
         }
         
-        if (Input.GetButtonDown("Jump") && isGrounded)
+        if (Input.GetButtonDown("Jump") && IsGrounded())
         {
             velocity.y += Mathf.Sqrt(jumpHeight * -2f * gravity);
         }
@@ -81,12 +83,12 @@ public class PlayerMovement : MonoBehaviour
             StartCoroutine(Squished());
         }
 		
-        if (groundCheck.position.y < -3)
+        if (groundCheck1.position.y < -3)
         {
             StartCoroutine(KillRoutine(waitTime));
         }
 
-        isCleared = Physics.CheckSphere(groundCheck.position, clearDistance, clearMask);
+        isCleared = Physics.CheckSphere(groundCheck1.position, clearDistance, clearMask);
         if (isCleared)
         {
             Debug.Log("CLEARED");
@@ -124,14 +126,15 @@ public class PlayerMovement : MonoBehaviour
     // Update routine for physics
     void FixedUpdate()
     {
-        isGrounded = Physics.Raycast(groundCheck.position, Vector3.down, groundDistance);
-        
-        if (isGrounded && velocity.y < 0)
+        if (IsGrounded() && velocity.y < 0)
         {
             velocity.y = -2f;
         }
-
         velocity.y += gravity * Time.deltaTime;
+        if (velocity.y < -7.5f)
+        {
+            velocity.y = -7.5f;
+        }
         controller.Move(velocity * Time.deltaTime);
     }
 
@@ -142,5 +145,13 @@ public class PlayerMovement : MonoBehaviour
         int currentScene = SceneManager.GetActiveScene().buildIndex;
         SceneManager.LoadScene(currentScene);
         speed = 5f;
+    }
+
+    bool IsGrounded()
+    {
+        return Physics.Raycast(groundCheck1.position, Vector3.down, groundDistance, groundMask)  ||
+                Physics.Raycast(groundCheck2.position, Vector3.down, groundDistance, groundMask) ||
+                Physics.Raycast(groundCheck3.position, Vector3.down, groundDistance, groundMask) ||
+                Physics.Raycast(groundCheck4.position, Vector3.down, groundDistance, groundMask);
     }
 }
