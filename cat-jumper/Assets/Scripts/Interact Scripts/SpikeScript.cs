@@ -18,6 +18,7 @@ public class SpikeScript : MonoBehaviour
 
     private void OnTriggerEnter(Collider collider)
     {
+        collider.gameObject.SetActive(false);
         StartCoroutine(KillRoutine(1f));
     }
 
