@@ -23,4 +23,11 @@ public class LivesAndCoinsScript : MonoBehaviour
             NumLives += 1;
         }
     }
+    public void PickupLife()
+    {
+        if (NumLives < 99)
+        {
+            NumLives += 1;
+        }
+    }
 }

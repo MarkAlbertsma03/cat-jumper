@@ -1,23 +1,20 @@
 using UnityEngine;
+using TMPro;
 
 public class UI_LivesCounter : MonoBehaviour
 {
-    public GameObject Life;
+    private Vector3 scaleChange = new Vector3(-0.1f, -0.1f, -0.1f), positionChange = new Vector3(0.0f, 0.05f, 0.0f);
+    public TextMeshProUGUI LivesCounter;
     public GameObject Count;
-    public float speed = 180;
+    public int Counter = 0;
     void Start()
     {
         Count = GameObject.Find("LivesAndCoinsDD");
     }
-    // Update is called once per frame
     void Update()
     {
-        Life.transform.Rotate(0,speed*Time.deltaTime,0);
-    }
-    public void OnTriggerEnter(Collider collider)
-    {
         LivesAndCoinsScript LAC = Count.GetComponent<LivesAndCoinsScript>();
-        LAC.PickupCoins();
-        Life.SetActive(false);
+        Counter = LAC.NumLives;
+        LivesCounter.text = Counter.ToString("0");
     }
 }

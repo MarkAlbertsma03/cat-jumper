@@ -1017,6 +1017,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: UI2
       objectReference: {fileID: 0}
+    - target: {fileID: 4230699049485186078, guid: d4d2e77729d80dd4eb39de9dd464066e, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -16
+      objectReference: {fileID: 0}
     - target: {fileID: 7248185805475828144, guid: d4d2e77729d80dd4eb39de9dd464066e, type: 3}
       propertyPath: m_LocalPosition.x
       value: 60.75128
@@ -1065,6 +1069,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 830672298404399191, guid: d4d2e77729d80dd4eb39de9dd464066e, type: 3}
       insertIndex: -1
       addedObject: {fileID: 43489391}
+    - targetCorrespondingSourceObject: {fileID: 830672298404399191, guid: d4d2e77729d80dd4eb39de9dd464066e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 43489392}
   m_SourcePrefab: {fileID: 100100000, guid: d4d2e77729d80dd4eb39de9dd464066e, type: 3}
 --- !u!1 &43489389 stripped
 GameObject:
@@ -1097,6 +1104,32 @@ MonoBehaviour:
   CoinCounter: {fileID: 43489390}
   Count: {fileID: 0}
   Counter: 0
+--- !u!114 &43489392
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 43489389}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8fe9a9e9795277e4dae32d61ebb7da28, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  LivesCounter: {fileID: 43489393}
+  Count: {fileID: 0}
+  Counter: 0
+--- !u!114 &43489393 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8044843180828570949, guid: d4d2e77729d80dd4eb39de9dd464066e, type: 3}
+  m_PrefabInstance: {fileID: 43489388}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!4 &44512690 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1233667723657545798, guid: 312033a4778abc549930ad59fd60e938, type: 3}
