@@ -3,7 +3,12 @@ using UnityEngine;
 public class Coin : MonoBehaviour
 {
     public GameObject coin;
+    public GameObject Count;
     public float speed = 180;
+    void Start()
+    {
+        Count = GameObject.Find("LivesAndCoinsDD");
+    }
     // Update is called once per frame
     void Update()
     {
@@ -11,6 +16,8 @@ public class Coin : MonoBehaviour
     }
     public void OnTriggerEnter(Collider collider)
     {
+        LivesAndCoinsScript LAC = Count.GetComponent<LivesAndCoinsScript>();
+        LAC.PickupCoins();
         coin.SetActive(false);
     }
 }
