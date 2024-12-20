@@ -6565,11 +6565,6 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 2.082125, y: 2, z: 2.082125}
   m_Center: {x: 0, y: 1, z: 0}
---- !u!4 &432206109 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 5885551040636190459, guid: 4b10bc8181354e7479a1a9c9c36b786d, type: 3}
-  m_PrefabInstance: {fileID: 636558711}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &433450972
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -8660,10 +8655,6 @@ PrefabInstance:
       propertyPath: Player
       value: 
       objectReference: {fileID: 945319215}
-    - target: {fileID: 598811115910758721, guid: 4b10bc8181354e7479a1a9c9c36b786d, type: 3}
-      propertyPath: Reference
-      value: 
-      objectReference: {fileID: 0}
     - target: {fileID: 2964972797323045868, guid: 4b10bc8181354e7479a1a9c9c36b786d, type: 3}
       propertyPath: Target.TrackingTarget
       value: 
@@ -8758,10 +8749,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects:
-    - targetCorrespondingSourceObject: {fileID: 5885551040636190459, guid: 4b10bc8181354e7479a1a9c9c36b786d, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1355807427}
+    m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 4b10bc8181354e7479a1a9c9c36b786d, type: 3}
 --- !u!1001 &644052056
@@ -17374,37 +17362,6 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 2.082125, y: 2, z: 2.082125}
   m_Center: {x: 0, y: 1, z: 0}
---- !u!1 &1355807426
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1355807427}
-  m_Layer: 0
-  m_Name: WorldUp
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1355807427
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1355807426}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: -0.7071068, w: 0.7071068}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 432206109}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: -90}
 --- !u!1001 &1361158116
 PrefabInstance:
   m_ObjectHideFlags: 0
