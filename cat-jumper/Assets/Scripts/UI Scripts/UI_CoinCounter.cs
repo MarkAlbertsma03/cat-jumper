@@ -10,7 +10,7 @@ public class UI_CoinCounter : MonoBehaviour
 {
     public TextMeshProUGUI CoinCounter;
     public GameObject Count;
-    public int Counter = 0;
+    private int Counter = 0;
 
     void Start()
     {

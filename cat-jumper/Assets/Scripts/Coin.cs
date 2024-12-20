@@ -3,7 +3,7 @@ using UnityEngine;
 public class Coin : MonoBehaviour
 {
     public GameObject coin;
-    public GameObject Count;
+    private GameObject Count;
     public float speed = 180;
     void Start()
     {

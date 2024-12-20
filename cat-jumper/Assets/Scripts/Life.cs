@@ -3,7 +3,7 @@ using UnityEngine;
 public class Life : MonoBehaviour
 {
     public GameObject Heart;
-    public GameObject Count;
+    private GameObject Count;
     private Vector3 scaleChange = new Vector3(-0.1f, -0.1f, -0.1f);
         void Start()
     {

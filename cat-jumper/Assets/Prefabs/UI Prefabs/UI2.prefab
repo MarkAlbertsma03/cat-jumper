@@ -1144,7 +1144,8 @@ GameObject:
   m_Component:
   - component: {fileID: 7248185805475828144}
   - component: {fileID: 6629219334353496196}
-  - component: {fileID: 1162433668526010138}
+  - component: {fileID: 1464924704866622440}
+  - component: {fileID: 5482997818872285615}
   m_Layer: 0
   m_Name: UI2
   m_TagString: Untagged
@@ -1187,7 +1188,7 @@ MonoBehaviour:
   PauseMenu: {fileID: 1005535401573450623}
   ControlsMenu: {fileID: 8732827505465217104}
   InGameUI: {fileID: 2992987567115679093}
---- !u!114 &1162433668526010138
+--- !u!114 &1464924704866622440
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -1196,11 +1197,27 @@ MonoBehaviour:
   m_GameObject: {fileID: 830672298404399191}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0950953acffe61f4fa5886f03c98f9d1, type: 3}
+  m_Script: {fileID: 11500000, guid: 3ead961a749a93a4ca97800233ef6c7f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  NumCoins: 0
-  NumLives: 9
+  CoinCounter: {fileID: 1122196877110978141}
+  Count: {fileID: 0}
+  Counter: 0
+--- !u!114 &5482997818872285615
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 830672298404399191}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8fe9a9e9795277e4dae32d61ebb7da28, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  LivesCounter: {fileID: 8044843180828570949}
+  Count: {fileID: 0}
+  Counter: 0
 --- !u!1 &935301660252404966
 GameObject:
   m_ObjectHideFlags: 0
@@ -8444,7 +8461,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -6, y: 0}
+  m_AnchoredPosition: {x: -6, y: -16}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &5655317639756116955
@@ -9736,6 +9753,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   Heart: {fileID: 2095281666340399943}
+  Count: {fileID: 0}
 --- !u!1001 &9112932832558905245
 PrefabInstance:
   m_ObjectHideFlags: 0
