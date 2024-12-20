@@ -16,19 +16,37 @@ MonoBehaviour:
   - From: 2D Camera
     To: 3D Camera
     Blend:
-      Style: 0
-      Time: 0
+      Style: 3
+      Time: 0.5
       CustomCurve:
         serializedVersion: 2
-        m_Curve: []
-        m_PreInfinity: 0
-        m_PostInfinity: 0
-        m_RotationOrder: 0
+        m_Curve:
+        - serializedVersion: 3
+          time: 0.0083351135
+          value: -0.0058898926
+          inSlope: 0
+          outSlope: 0
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0
+          outWeight: 0
+        - serializedVersion: 3
+          time: 1.0158386
+          value: 0.50606155
+          inSlope: 0
+          outSlope: 0
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0
+          outWeight: 0
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
   - From: 3D Camera
     To: 2D Camera
     Blend:
-      Style: 0
-      Time: 0
+      Style: 5
+      Time: 0.75
       CustomCurve:
         serializedVersion: 2
         m_Curve: []

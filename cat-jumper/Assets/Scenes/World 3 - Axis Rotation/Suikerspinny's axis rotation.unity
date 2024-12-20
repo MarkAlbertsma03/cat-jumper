@@ -8748,6 +8748,10 @@ PrefabInstance:
       propertyPath: m_LocalPosition.z
       value: -1.54
       objectReference: {fileID: 0}
+    - target: {fileID: 8013830469506566628, guid: 4b10bc8181354e7479a1a9c9c36b786d, type: 3}
+      propertyPath: CustomBlends
+      value: 
+      objectReference: {fileID: 11400000, guid: 5c4d6a7758f660f4b90315fb75b533cf, type: 2}
     - target: {fileID: 8484288276850430224, guid: 4b10bc8181354e7479a1a9c9c36b786d, type: 3}
       propertyPath: m_Name
       value: Camera Manager
