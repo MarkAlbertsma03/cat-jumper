@@ -1,27 +1,30 @@
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class Life : MonoBehaviour
 {
-    public GameObject Heart;
-    private GameObject Count;
+    private GameObject LACDD;
     private Vector3 scaleChange = new Vector3(-0.1f, -0.1f, -0.1f);
-        void Start()
+    
+    void Start()
     {
-        Count = GameObject.Find("LivesAndCoinsDD");
+        LACDD = GameObject.Find("LivesAndCoinsDD");
     }
+    
     void Update()
     {
-        Heart.transform.localScale += scaleChange*Time.deltaTime*5;
-        if (Heart.transform.localScale.y < 0.75f || Heart.transform.localScale.y > 1.0f)
+        transform.localScale += 5 * Time.deltaTime * scaleChange;
+        if (transform.localScale.y < 0.75f || transform.localScale.y > 1.0f)
         {
             scaleChange = -scaleChange;
         }
 
     }
+    
     public void OnTriggerEnter(Collider collider)
     {
-        LivesAndCoinsScript LAC = Count.GetComponent<LivesAndCoinsScript>();
+        LivesAndCoinsScript LAC = LACDD.GetComponent<LivesAndCoinsScript>();
         LAC.PickupLife();
-        Heart.SetActive(false);
+        gameObject.SetActive(false);
     }
 }

@@ -6,14 +6,18 @@ public class LivesAndCoinsScript : MonoBehaviour
 {
     public int NumCoins = 0;
     public int NumLives = 9;
+    
     void Awake()
     {
+        GameObject[] objs = GameObject.FindGameObjectsWithTag("LAC");
+
+        if (objs.Length > 1)
+        {
+            Destroy(this.gameObject);
+        }
         DontDestroyOnLoad(this.gameObject);
     }
-    void Start()
-    {
-
-    }
+  
     public void PickupCoins()
     {
         NumCoins += 1;
