@@ -4,19 +4,10 @@ using UnityEngine;
 
 public class AnalyticsBrain : MonoBehaviour
 {
-
-
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         UnityServices.InitializeAsync();
         AnalyticsService.Instance.StartDataCollection();
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-        
     }
 }
 
@@ -29,4 +20,26 @@ public class LevelComplete : Unity.Services.Analytics.Event
 	public int userLevel { set { SetParameter("userLevel", value); } }
 	public float cleartime { set { SetParameter("cleartime", value); } }
 	public int deaths { set { SetParameter("deaths", value); } }
+}
+
+public class PollPosition : Unity.Services.Analytics.Event
+{
+	public PollPosition() : base("PollPosition")
+	{
+	}
+
+	public int userLevel { set { SetParameter("userLevel", value); } }
+	public float time { set { SetParameter("time", value); } }
+	public string position { set { SetParameter("position", value); } }
+}
+
+public class OnDeath : Unity.Services.Analytics.Event
+{
+	public OnDeath() : base("OnDeath")
+	{
+	}
+
+	public int userLevel { set { SetParameter("userLevel", value); } }
+	public float time { set { SetParameter("time", value); } }
+	public string position { set { SetParameter("position", value); } }
 }
