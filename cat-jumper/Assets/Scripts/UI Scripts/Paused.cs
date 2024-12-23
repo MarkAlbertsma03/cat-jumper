@@ -7,6 +7,7 @@ public class Paused : MonoBehaviour
     public GameObject PauseMenu;
     public GameObject ControlsMenu;
     public GameObject InGameUI;
+    private UI_Timer UI_Timer;
     // Update is called once per frame
     void Update()
     {
@@ -41,19 +42,19 @@ public class Paused : MonoBehaviour
         int currentScene = SceneManager.GetActiveScene().buildIndex;
         SceneManager.LoadScene(currentScene);
     }
-    public void OpenControles()
+    public void OpenControls()
     {
         PauseMenu.SetActive(false);
         ControlsMenu.SetActive(true);
     }
-    public void CloseControles()
+    public void CloseControls()
     {
         PauseMenu.SetActive(true);
         ControlsMenu.SetActive(false);
     }
     public void QuitGame()
     {
-        Debug.Log("QUIT");
-        Application.Quit();
+        Time.timeScale = 1;
+        SceneManager.LoadScene(0);
     }
 }

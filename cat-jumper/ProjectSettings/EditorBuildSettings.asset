@@ -6,8 +6,29 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/LevelTest.unity
-    guid: 99c9720ab356a0642a771bea13969a05
+    path: Assets/Scenes/MainMenuScene.unity
+    guid: 010588ddff7c0b944ab11e1433231e86
+  - enabled: 1
+    path: Assets/Scenes/World 1/W1L1 - Suikerspinny's level.unity
+    guid: dd5cbc37bf5c70241bfd509583c74dc5
+  - enabled: 1
+    path: Assets/Scenes/World 1/W1L2 - Suikerspinny's 2e level.unity
+    guid: 59548a03277d1874fbe3267b8264669d
+  - enabled: 1
+    path: Assets/Scenes/World 1/W1L3 - Joggy's level.unity
+    guid: 61c774c79080ba640be352ddea66e381
+  - enabled: 1
+    path: Assets/Scenes/World 1/W1L4 - Medium level.unity
+    guid: b0574c492301a5f4ca54f5b8f7af27e4
+  - enabled: 1
+    path: Assets/Scenes/World 1/W1L5 - Suikerspinny's 3e level.unity
+    guid: 0bea0458549890b47968c7eb75ce17cc
+  - enabled: 1
+    path: Assets/Scenes/World 2/W2L1 - Joggy easy.unity
+    guid: ea064794bbafce94797b6d6822cc297e
+  - enabled: 1
+    path: Assets/Scenes/UI.unity
+    guid: 2a88c247401c8ab479ef68e8aa23f649
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   m_UseUCBPForAssetBundles: 0
