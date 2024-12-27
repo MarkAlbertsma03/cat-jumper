@@ -2,11 +2,11 @@ using UnityEngine;
 
 public class KeyCollect : MonoBehaviour
 {
-    public bool HasKey = false;
+    public GameObject door;
     
     public void OnTriggerEnter(Collider collider)
     {
-        HasKey = true;
+        door.tag = "Activated";
         gameObject.SetActive(false);
     }
 }
