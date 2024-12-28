@@ -36,6 +36,13 @@ public class LivesAndCoinsScript : MonoBehaviour
             NumLives += 1;
         }
     }
+    public void LoseLife()
+    {
+        if (NumLives > 0)
+        {
+            NumLives -= 1;
+        }
+    }
 
     public void OnEnable()
     {
@@ -45,6 +52,6 @@ public class LivesAndCoinsScript : MonoBehaviour
 
     public void OnSceneLoaded(Scene scene, LoadSceneMode mode)
     {
-        NumCoins = 0;
+        //NumCoins = 0;
     }
 }

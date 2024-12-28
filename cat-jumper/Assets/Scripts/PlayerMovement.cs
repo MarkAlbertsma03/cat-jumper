@@ -4,6 +4,7 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 using Unity.Cinemachine;
 using System.Collections;
+using NUnit.Framework;
 
 public class PlayerMovement : MonoBehaviour
 {
@@ -38,11 +39,15 @@ public class PlayerMovement : MonoBehaviour
     bool hasCeiling;
 
     public float waitTime = 1f;
+    // Variables for Life Count
+    public GameObject LACDD;
+    public bool IsDead = false;
 
 
     // Initialisation
     void Start()
     {
+        LACDD = GameObject.Find("LivesAndCoinsDD");
         Debug.Log("PlayerMovement Initialisation");
     }
     
@@ -82,8 +87,9 @@ public class PlayerMovement : MonoBehaviour
             StartCoroutine(Squished());
         }
 		
-        if (groundCheck.position.y < -3)
+        if (groundCheck.position.y < -3 && !IsDead)
         {
+            IsDead = true;
             StartCoroutine(KillRoutine(waitTime));
         }
 
@@ -136,10 +142,13 @@ public class PlayerMovement : MonoBehaviour
 
     private IEnumerator KillRoutine(float waitTime)
     {
+        LivesAndCoinsScript LAC = LACDD.GetComponent<LivesAndCoinsScript>();
+        LAC.LoseLife();
         speed = 0f;
         yield return new WaitForSeconds(waitTime);
         int currentScene = SceneManager.GetActiveScene().buildIndex;
         SceneManager.LoadScene(currentScene);
         speed = 5f;
+        IsDead = false;
     }
 }
