@@ -11,7 +11,8 @@ GameObject:
   - component: {fileID: 2683573598410554172}
   - component: {fileID: 1707047501247775488}
   - component: {fileID: 4350257462475382257}
-  m_Layer: 0
+  - component: {fileID: -7831858891483061080}
+  m_Layer: 3
   m_Name: block-grass-overhang-large-tall-4.5x2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -86,3 +87,24 @@ MeshRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!65 &-7831858891483061080
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7023470551181007167}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 208.21252, y: 900, z: 408.21255}
+  m_Center: {x: -0.0000067055225, y: -249.99994, z: -100}
