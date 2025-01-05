@@ -8660,6 +8660,10 @@ PrefabInstance:
       propertyPath: Player
       value: 
       objectReference: {fileID: 945319215}
+    - target: {fileID: 2288084540197486903, guid: 4b10bc8181354e7479a1a9c9c36b786d, type: 3}
+      propertyPath: Damping.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2964972797323045868, guid: 4b10bc8181354e7479a1a9c9c36b786d, type: 3}
       propertyPath: Target.TrackingTarget
       value: 
@@ -8691,6 +8695,10 @@ PrefabInstance:
     - target: {fileID: 4990408096637728732, guid: 4b10bc8181354e7479a1a9c9c36b786d, type: 3}
       propertyPath: m_LocalPosition.z
       value: -7.54
+      objectReference: {fileID: 0}
+    - target: {fileID: 4995285785135183411, guid: 4b10bc8181354e7479a1a9c9c36b786d, type: 3}
+      propertyPath: TrackerSettings.PositionDamping.y
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5885551040636190459, guid: 4b10bc8181354e7479a1a9c9c36b786d, type: 3}
       propertyPath: m_LocalPosition.x
@@ -12225,6 +12233,20 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1658214212916015314, guid: 8319437e4b0148348b34c260f5098230, type: 3}
   m_PrefabInstance: {fileID: 1407668890}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &945319221
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 945319215}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a6183730556a409478ed250a6b9a94e5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Pivot: {fileID: 848216747}
+  Player: {fileID: 945319218}
 --- !u!1001 &947826508
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -17999,7 +18021,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 2701643869627121086, guid: 8319437e4b0148348b34c260f5098230, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 945319221}
   m_SourcePrefab: {fileID: 100100000, guid: 8319437e4b0148348b34c260f5098230, type: 3}
 --- !u!1001 &1415300028
 PrefabInstance:
