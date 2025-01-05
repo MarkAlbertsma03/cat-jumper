@@ -10,9 +10,9 @@ GameObject:
   m_Component:
   - component: {fileID: 8709977425578814570}
   - component: {fileID: 9019046376196780439}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: 2DCollider
-  m_TagString: Untagged
+  m_TagString: Obstacle
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
