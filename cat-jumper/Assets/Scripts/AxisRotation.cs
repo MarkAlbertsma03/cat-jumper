@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 
 public class AxisRotation : MonoBehaviour
@@ -5,7 +6,8 @@ public class AxisRotation : MonoBehaviour
     public Transform Pivot; //this is the object that contains the whole world
     public Transform Player;
     CharacterController cc;
-
+    bool isRotating = false;
+    
     void Start()
     {
         cc = GetComponent<CharacterController>();
@@ -14,8 +16,9 @@ public class AxisRotation : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (Input.GetKeyDown(KeyCode.C))
+        if (Input.GetKeyDown(KeyCode.C) && !isRotating)
         {
+         
             // change pivot of Pivot object to players position, so that when rotating the world rotates around the player
             Transform[] children = new Transform[Pivot.childCount];
             Vector3[] worldpositions = new Vector3[Pivot.childCount];
@@ -31,7 +34,7 @@ public class AxisRotation : MonoBehaviour
                 children[i].position = worldpositions[i]; 
             }
             
-            Pivot.Rotate(0, 0, 90);
+            StartCoroutine(Rotate());
 
             //the world moves downwards each time we rotate, so we do this to prevent entering the death y-level
             Pivot.position = new Vector3(Pivot.position.x, 10f, Pivot.position.z);
@@ -40,4 +43,23 @@ public class AxisRotation : MonoBehaviour
             cc.enabled = true;
         }
     }
+
+    IEnumerator Rotate()
+    {
+        isRotating = true;
+        Quaternion startRotation = Pivot.rotation;
+        Quaternion endRotation = startRotation*Quaternion.Euler(0, 0, 90);
+        float timer = 0f;
+        float duration = 0.5f;
+        while (timer <= duration)
+        {
+            // Pivot.rotation = Quaternion.Slerp(startRotation, endRotation, timer/duration);
+            Pivot.Rotate(0,0,90*Time.deltaTime/duration);
+            timer += Time.deltaTime;
+            yield return null;
+        }
+        Pivot.rotation = endRotation;
+        isRotating = false;
+    }
+
 }
