@@ -1,4 +1,5 @@
 using System.Collections;
+using Unity.Cinemachine;
 using UnityEngine;
 
 public class AxisRotation : MonoBehaviour
@@ -7,6 +8,9 @@ public class AxisRotation : MonoBehaviour
     public Transform Player;
     CharacterController cc;
     bool isRotating = false;
+
+    public CinemachineCamera Camera2D;
+    public CinemachineCamera Camera3D;
     
     void Start()
     {
@@ -18,7 +22,8 @@ public class AxisRotation : MonoBehaviour
     {
         if (Input.GetKeyDown(KeyCode.C) && !isRotating)
         {
-         
+            Camera2D.CancelDamping(true);
+            Camera3D.CancelDamping(true);
             // change pivot of Pivot object to players position, so that when rotating the world rotates around the player
             Transform[] children = new Transform[Pivot.childCount];
             Vector3[] worldpositions = new Vector3[Pivot.childCount];
@@ -37,10 +42,12 @@ public class AxisRotation : MonoBehaviour
             StartCoroutine(Rotate());
 
             //the world moves downwards each time we rotate, so we do this to prevent entering the death y-level
-            Pivot.position = new Vector3(Pivot.position.x, 10f, Pivot.position.z);
+            Pivot.position = new Vector3(Pivot.position.x, 40f, Pivot.position.z);
             cc.enabled = false;
             Player.position = Pivot.position;
             cc.enabled = true;
+            Camera2D.CancelDamping(false);
+            Camera3D.CancelDamping(false);
         }
     }
 
