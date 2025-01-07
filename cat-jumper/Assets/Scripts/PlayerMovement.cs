@@ -1,5 +1,4 @@
 using Unity.Mathematics;
-using UnityEditor.Experimental.GraphView;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using Unity.Cinemachine;
@@ -23,21 +22,25 @@ public class PlayerMovement : MonoBehaviour
     public Transform player; // Player
     
     // Variables for ground
-    private float groundDistance = 0.2f;
-    public Transform groundCheck;
+    private float groundDistance = 0.5f;
+    public Transform groundCheck1;
+    public Transform groundCheck2;
+    public Transform groundCheck3;
+    public Transform groundCheck4;
+    public Transform groundCheckSquished;
     public LayerMask groundMask;
-    bool isGrounded;
 
     public float clearDistance;
     public LayerMask clearMask;
     bool isCleared;
 
     // Variables for ceilings
-    private float ceilingDistance = 0.45f;
+    private float ceilingDistance = 0.5f;
     public Transform ceilingCheck;
     bool hasCeiling;
 
     public float waitTime = 1f;
+    bool isSquished;
 
 
     // Initialisation
@@ -72,22 +75,34 @@ public class PlayerMovement : MonoBehaviour
             }
         }
         
-        if (Input.GetButtonDown("Jump") && isGrounded)
+        if (isSquished)
         {
-            velocity.y += Mathf.Sqrt(jumpHeight * -2f * gravity);
+            bool isGroundedSquished = Physics.Raycast(groundCheckSquished.position, Vector3.down, groundDistance, groundMask);
+            if (Input.GetButtonDown("Jump") && isGroundedSquished)
+            {
+                velocity.y += Mathf.Sqrt(jumpHeight * -2f * gravity);
+            }
         }
+        else
+        {
+            if (Input.GetButtonDown("Jump") && IsGrounded())
+            {
+                velocity.y += Mathf.Sqrt(jumpHeight * -2f * gravity);
+            }
+        }
+        
 
         if (Input.GetKeyDown(KeyCode.LeftShift))
         {
             StartCoroutine(Squished());
         }
 		
-        if (groundCheck.position.y < -3)
+        if (groundCheck1.position.y < -3)
         {
             StartCoroutine(KillRoutine(waitTime));
         }
 
-        isCleared = Physics.CheckSphere(groundCheck.position, clearDistance, clearMask);
+        isCleared = Physics.CheckSphere(groundCheck1.position, clearDistance, clearMask);
         if (isCleared)
         {
             Debug.Log("CLEARED");
@@ -99,6 +114,7 @@ public class PlayerMovement : MonoBehaviour
 
     IEnumerator Squished()
     {
+        isSquished = true;
         player.transform.localScale = scaleSquished;
         speed = 2.5f;
         controller.radius = .05f;
@@ -106,9 +122,11 @@ public class PlayerMovement : MonoBehaviour
         controller.center = new Vector3(0f, -.2f, 0f);
         hasCeiling = true;
         
+        yield return new WaitForSeconds(.5f);
+        
         while (hasCeiling) // Wait for no ceiling before unsquishing
         {
-            hasCeiling = Physics.CheckSphere(ceilingCheck.position, ceilingDistance, groundMask);
+            hasCeiling = Physics.Raycast(ceilingCheck.position, Vector3.up, ceilingDistance);
             yield return null;
         }
         
@@ -118,19 +136,21 @@ public class PlayerMovement : MonoBehaviour
         controller.radius = .16f;
         controller.height = .65f;
         controller.center = new Vector3(0f, 0f, 0f);
+        isSquished = false;
     }
     
     // Update routine for physics
     void FixedUpdate()
     {
-        isGrounded = Physics.CheckSphere(groundCheck.position, groundDistance, groundMask);
-        
-        if (isGrounded && velocity.y < 0)
+        if (IsGrounded() && velocity.y < 0)
         {
             velocity.y = -2f;
         }
-
         velocity.y += gravity * Time.deltaTime;
+        if (velocity.y < -30f)
+        {
+            velocity.y = -30f;
+        }
         controller.Move(velocity * Time.deltaTime);
     }
 
@@ -141,5 +161,13 @@ public class PlayerMovement : MonoBehaviour
         int currentScene = SceneManager.GetActiveScene().buildIndex;
         SceneManager.LoadScene(currentScene);
         speed = 5f;
+    }
+
+    bool IsGrounded()
+    {
+        return Physics.Raycast(groundCheck1.position, Vector3.down, groundDistance, groundMask)  ||
+                Physics.Raycast(groundCheck2.position, Vector3.down, groundDistance, groundMask) ||
+                Physics.Raycast(groundCheck3.position, Vector3.down, groundDistance, groundMask) ||
+                Physics.Raycast(groundCheck4.position, Vector3.down, groundDistance, groundMask);
     }
 }
