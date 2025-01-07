@@ -8,8 +8,13 @@ TagManager:
   - Floor
   - Obstacle
   - Activated
+<<<<<<< HEAD
+  - LAC
+  - LM
+=======
   - CurrentVersion
   - AlternateVersion
+>>>>>>> main
   layers:
   - Default
   - TransparentFX

@@ -10084,7 +10084,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: f8cf59bc38575454c8564e0ef8cf7a29, type: 3}
       propertyPath: m_Layer
-      value: 0
+      value: 3
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -12247,6 +12247,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Pivot: {fileID: 848216747}
   Player: {fileID: 945319218}
+  cc: {fileID: 0}
 --- !u!1001 &947826508
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -17990,6 +17991,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: CatPlayer
       objectReference: {fileID: 0}
+    - target: {fileID: 3297016209878214092, guid: 8319437e4b0148348b34c260f5098230, type: 3}
+      propertyPath: cam
+      value: 
+      objectReference: {fileID: 1558699929}
     - target: {fileID: 3297016209878214092, guid: 8319437e4b0148348b34c260f5098230, type: 3}
       propertyPath: Camera2D
       value: 
