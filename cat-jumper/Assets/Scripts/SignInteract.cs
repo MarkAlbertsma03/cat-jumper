@@ -37,22 +37,15 @@ public class SignInteract : MonoBehaviour
             distance = Mathf.Sqrt(dx * dx + dy * dy);
         }
         
-        if (distance < 1f && Input.GetKeyDown(KeyCode.R))
+        if (distance < 1f && Input.GetKeyDown(KeyCode.R) && !textbox.activeSelf)
         {
-            Debug.Log("Interacted");
-            StartCoroutine(Reading());
+            Debug.Log("Sign is active");
+            textbox.SetActive(true);
         }
-    }
-
-    IEnumerator Reading()
-    {
-        textbox.SetActive(true);
-        
-        while (!Input.GetKeyDown(KeyCode.R))
+        else if (distance >= 1f || (Input.GetKeyDown(KeyCode.R) && textbox.activeSelf))
         {
-            yield return null;
+            Debug.Log("Sign is not active");
+            textbox.SetActive(false);
         }
-        
-        textbox.SetActive(false);
     }
 }
