@@ -3,12 +3,12 @@ using UnityEngine;
 [System.Serializable]
 public class GameData
 {
-   public int level;
+   public int levelReached;
    public float totalPlayTime;
 
    public GameData (GameStorage storage)
    {
-        level = storage.level;
+        levelReached = storage.levelReached;
         totalPlayTime = storage.totalPlayTime;
    }
 }

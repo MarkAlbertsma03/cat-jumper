@@ -3,6 +3,7 @@ using UnityEngine;
 public class LevelManager : MonoBehaviour
 {
     public int levelReached = 1;
+    public GameObject GSDD;
 
     void Awake()
     {
@@ -15,6 +16,13 @@ public class LevelManager : MonoBehaviour
         DontDestroyOnLoad(this.gameObject);
     }
 
+    
+    void Start()
+    {
+        GSDD = GameObject.Find("GameStorageDD");
+    }
+
+
     public bool LevelUnlocked(int level)
     {
         return level <= levelReached;
@@ -22,9 +30,12 @@ public class LevelManager : MonoBehaviour
 
     public void UpdateLevels(int levelCleared)
     {
+        GameStorage GS = GSDD.GetComponent<GameStorage>();
         if (levelCleared == levelReached)
         {
             levelReached++;
+            GS.levelReached = levelReached;
         }
+        GS.SaveGame();
     }
 }

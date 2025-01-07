@@ -1,9 +1,10 @@
 using UnityEngine;
 public class GameStorage : MonoBehaviour
 {
-    public int level = 1;
+    public int levelReached = 1;
     public float totalPlayTime = 0;
 
+    public GameObject LMDD;
 
     public void SaveGame()
     {
@@ -14,7 +15,7 @@ public class GameStorage : MonoBehaviour
     {
         GameData data = SaveSystem.LoadGame();
 
-        level = data.level;
+        levelReached = data.levelReached;
         totalPlayTime = data.totalPlayTime;
     }
 
@@ -30,21 +31,21 @@ public class GameStorage : MonoBehaviour
         DontDestroyOnLoad(this.gameObject);
     }
 
+
+    void Start()
+    {
+        LMDD = GameObject.Find("LevelManagerDD");
+    }
+
     void Update()
     {
         totalPlayTime += Time.deltaTime;
 
-        if (Input.GetKeyDown(KeyCode.Space))
-        {
-            level++;
-        }
-        if (Input.GetKeyDown(KeyCode.N))
-        {
-            SaveGame();
-        }
         if (Input.GetKeyDown(KeyCode.M))
         {
             LoadGame();
+            LevelManager LM = LMDD.GetComponent<LevelManager>();
+            LM.levelReached = levelReached;
         }
     }
 }
