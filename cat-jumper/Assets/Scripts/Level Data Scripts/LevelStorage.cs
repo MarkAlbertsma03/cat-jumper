@@ -1,9 +1,8 @@
+using System.Collections.Generic;
 using UnityEngine;
 public class LevelStorage : MonoBehaviour
 {
-    public int coins;
-    public float clearTime;
-    
+    public Dictionary<int, levelDataList> levelDataDictionary = new Dictionary<int, levelDataList>();
 
     public void SaveLevel()
     {
@@ -14,8 +13,7 @@ public class LevelStorage : MonoBehaviour
     {
         LevelData data = SaveSystem.LoadLevel();
         
-        coins = data.coins;
-        clearTime = data.clearTime;
+        levelDataDictionary = data.levelDataDictionary;
     }
 
     void Awake()

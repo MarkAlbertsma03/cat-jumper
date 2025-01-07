@@ -4799,6 +4799,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   NumCoins: 1
   NumLives: 9
+  TotalCoins: 0
 --- !u!4 &258247774
 Transform:
   m_ObjectHideFlags: 0
@@ -17337,6 +17338,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelReached: 1
   GSDD: {fileID: 0}
+  LSDD: {fileID: 0}
+  LACDD: {fileID: 0}
+  Timer: {fileID: 0}
 --- !u!4 &776350157
 Transform:
   m_ObjectHideFlags: 0
@@ -24862,8 +24866,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9f4ee418d57d3ac47863355d2e51ec14, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  coins: 0
-  clearTime: 0
 --- !u!4 &1085341927
 Transform:
   m_ObjectHideFlags: 0
