@@ -80,8 +80,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d432deba6a3b3514faf0eae89cb3e259, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  Key: {fileID: 2736486046438557560}
-  HasKey: 0
+  door: {fileID: 0}
 --- !u!65 &652878838240201485
 BoxCollider:
   m_ObjectHideFlags: 0

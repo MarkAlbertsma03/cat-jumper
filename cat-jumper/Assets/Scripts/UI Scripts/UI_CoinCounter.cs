@@ -1,16 +1,11 @@
-using System.Globalization;
-using System.Threading;
-using TMPro;
 using UnityEngine;
-using UnityEngine.UI;
-using System.Collections;
-using UnityEditor.Rendering.LookDev;
+using TMPro;
 
 public class UI_CoinCounter : MonoBehaviour
 {
     public TextMeshProUGUI CoinCounter;
     public GameObject LACDD;
-    private int numCoins = 0;
+    public int numCoins = 0;
 
     void Start()
     {

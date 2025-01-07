@@ -1,6 +1,7 @@
 using TMPro;
 using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class LivesAndCoinsScript : MonoBehaviour
 {
@@ -27,11 +28,30 @@ public class LivesAndCoinsScript : MonoBehaviour
             NumLives += 1;
         }
     }
+   
     public void PickupLife()
     {
         if (NumLives < 99)
         {
             NumLives += 1;
         }
+    }
+    public void LoseLife()
+    {
+        if (NumLives > 0)
+        {
+            NumLives -= 1;
+        }
+    }
+
+    public void OnEnable()
+    {
+        Debug.Log("OnEnable called");
+        SceneManager.sceneLoaded += OnSceneLoaded;
+    }
+
+    public void OnSceneLoaded(Scene scene, LoadSceneMode mode)
+    {
+        //NumCoins = 0;
     }
 }

@@ -851,7 +851,7 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1233667723657545798, guid: 312033a4778abc549930ad59fd60e938, type: 3}
   m_PrefabInstance: {fileID: 913449663}
   m_PrefabAsset: {fileID: 0}
-<<<<<<<< HEAD:cat-jumper/Assets/Scenes/World 1 - Introduction/W1L1.5 - Suikerspinny's level.unity
+<<<<<<< HEAD
 --- !u!1001 &43489388
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -914,8 +914,8 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1233667723657545798, guid: 312033a4778abc549930ad59fd60e938, type: 3}
   m_PrefabInstance: {fileID: 58060884}
   m_PrefabAsset: {fileID: 0}
-========
->>>>>>>> main:cat-jumper/Assets/Scenes/World 1 - Introduction/W1L1 - Suikerspinny's level.unity
+=======
+>>>>>>> main
 --- !u!1001 &45436623
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3640,7 +3640,7 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1233667723657545798, guid: 312033a4778abc549930ad59fd60e938, type: 3}
   m_PrefabInstance: {fileID: 177532098}
   m_PrefabAsset: {fileID: 0}
-<<<<<<<< HEAD:cat-jumper/Assets/Scenes/World 1 - Introduction/W1L1.5 - Suikerspinny's level.unity
+<<<<<<< HEAD
 --- !u!1001 &177552720
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3703,8 +3703,8 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1233667723657545798, guid: 312033a4778abc549930ad59fd60e938, type: 3}
   m_PrefabInstance: {fileID: 790239507}
   m_PrefabAsset: {fileID: 0}
-========
->>>>>>>> main:cat-jumper/Assets/Scenes/World 1 - Introduction/W1L1 - Suikerspinny's level.unity
+=======
+>>>>>>> main
 --- !u!4 &185239055 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1233667723657545798, guid: 312033a4778abc549930ad59fd60e938, type: 3}
@@ -17052,6 +17052,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 302985504954838221, guid: f2a782e1b4f3ddc459ea356d6a23e117, type: 3}
+      propertyPath: door
+      value: 
+      objectReference: {fileID: 1565207381}
     - target: {fileID: 2736486046438557560, guid: f2a782e1b4f3ddc459ea356d6a23e117, type: 3}
       propertyPath: m_Name
       value: key
@@ -19067,17 +19071,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1233667723657545798, guid: 312033a4778abc549930ad59fd60e938, type: 3}
   m_PrefabInstance: {fileID: 1013828837}
   m_PrefabAsset: {fileID: 0}
-<<<<<<<< HEAD:cat-jumper/Assets/Scenes/World 1 - Introduction/W1L1.5 - Suikerspinny's level.unity
+<<<<<<< HEAD
 --- !u!1001 &1014392000
-========
+=======
 --- !u!1001 &1015883838
->>>>>>>> main:cat-jumper/Assets/Scenes/World 1 - Introduction/W1L1 - Suikerspinny's level.unity
+>>>>>>> main
 PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-<<<<<<<< HEAD:cat-jumper/Assets/Scenes/World 1 - Introduction/W1L1.5 - Suikerspinny's level.unity
+<<<<<<< HEAD
     m_TransformParent: {fileID: 1440993095}
     m_Modifications:
     - target: {fileID: 1233667723657545798, guid: 312033a4778abc549930ad59fd60e938, type: 3}
@@ -19144,7 +19148,7 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 3
       objectReference: {fileID: 0}
-========
+=======
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 830672298404399191, guid: d4d2e77729d80dd4eb39de9dd464066e, type: 3}
@@ -19191,16 +19195,16 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
->>>>>>>> main:cat-jumper/Assets/Scenes/World 1 - Introduction/W1L1 - Suikerspinny's level.unity
+>>>>>>> main
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
-<<<<<<<< HEAD:cat-jumper/Assets/Scenes/World 1 - Introduction/W1L1.5 - Suikerspinny's level.unity
+<<<<<<< HEAD
   m_SourcePrefab: {fileID: 100100000, guid: 312033a4778abc549930ad59fd60e938, type: 3}
-========
+=======
   m_SourcePrefab: {fileID: 100100000, guid: d4d2e77729d80dd4eb39de9dd464066e, type: 3}
->>>>>>>> main:cat-jumper/Assets/Scenes/World 1 - Introduction/W1L1 - Suikerspinny's level.unity
+>>>>>>> main
 --- !u!1001 &1020273128
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -26615,6 +26619,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1233667723657545798, guid: 312033a4778abc549930ad59fd60e938, type: 3}
   m_PrefabInstance: {fileID: 78717397}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1565207381 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 43432942442647123, guid: 60aa8f7e3b8613249ba52e8522a082e6, type: 3}
+  m_PrefabInstance: {fileID: 194211254}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1566058886
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -27770,6 +27779,60 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1233667723657545798, guid: 312033a4778abc549930ad59fd60e938, type: 3}
   m_PrefabInstance: {fileID: 1607354730}
   m_PrefabAsset: {fileID: 0}
+<<<<<<< HEAD
+--- !u!1 &1607370333
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1607370335}
+  - component: {fileID: 1607370334}
+  m_Layer: 0
+  m_Name: LivesAndCoinsDD
+  m_TagString: LAC
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1607370334
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1607370333}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0950953acffe61f4fa5886f03c98f9d1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  NumCoins: 1
+  NumLives: 9
+--- !u!4 &1607370335
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1607370333}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 874.94495, y: 296.29193, z: 482.8003}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!4 &1609916690 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1233667723657545798, guid: 312033a4778abc549930ad59fd60e938, type: 3}
+  m_PrefabInstance: {fileID: 228073102}
+  m_PrefabAsset: {fileID: 0}
+=======
+>>>>>>> main
 --- !u!1001 &1617519028
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -28865,7 +28928,7 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1233667723657545798, guid: 312033a4778abc549930ad59fd60e938, type: 3}
   m_PrefabInstance: {fileID: 1668944194}
   m_PrefabAsset: {fileID: 0}
-<<<<<<<< HEAD:cat-jumper/Assets/Scenes/World 1 - Introduction/W1L1.5 - Suikerspinny's level.unity
+<<<<<<< HEAD
 --- !u!1001 &1669266820
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -28928,8 +28991,8 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1233667723657545798, guid: 312033a4778abc549930ad59fd60e938, type: 3}
   m_PrefabInstance: {fileID: 260623698}
   m_PrefabAsset: {fileID: 0}
-========
->>>>>>>> main:cat-jumper/Assets/Scenes/World 1 - Introduction/W1L1 - Suikerspinny's level.unity
+=======
+>>>>>>> main
 --- !u!1001 &1679057081
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -37511,7 +37574,7 @@ SceneRoots:
   - {fileID: 1047214563}
   - {fileID: 1466215132}
   - {fileID: 2130509793}
-<<<<<<<< HEAD:cat-jumper/Assets/Scenes/World 1 - Introduction/W1L1.5 - Suikerspinny's level.unity
+<<<<<<< HEAD
   - {fileID: 888976295}
   - {fileID: 194211254}
   - {fileID: 967253320}
@@ -37526,6 +37589,7 @@ SceneRoots:
   - {fileID: 196388542}
   - {fileID: 1749470064}
   - {fileID: 43489388}
-========
+  - {fileID: 1607370335}
+=======
   - {fileID: 989189829}
->>>>>>>> main:cat-jumper/Assets/Scenes/World 1 - Introduction/W1L1 - Suikerspinny's level.unity
+>>>>>>> main
