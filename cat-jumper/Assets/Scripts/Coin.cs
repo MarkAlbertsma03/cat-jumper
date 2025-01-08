@@ -1,3 +1,4 @@
+using System.Runtime.InteropServices;
 using UnityEngine;
 
 public class Coin : MonoBehaviour
@@ -10,10 +11,10 @@ public class Coin : MonoBehaviour
         LACDD = GameObject.Find("LivesAndCoinsDD");
     }
 
-    void Update()
-    {
-        transform.Rotate(0,speed*Time.deltaTime,0);
-    }
+    // void Update()
+    // {
+    //     transform.Rotate(0,speed*Time.deltaTime,0);
+    // }
 
     public void OnTriggerEnter(Collider collider)
     {

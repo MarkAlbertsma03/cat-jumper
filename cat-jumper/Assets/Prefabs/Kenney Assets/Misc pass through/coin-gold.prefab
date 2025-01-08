@@ -9,6 +9,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 1fcc04aeb7ad7de4d9db15727d84b0aa, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 1fcc04aeb7ad7de4d9db15727d84b0aa, type: 3}
       propertyPath: m_LocalPosition.x
       value: 8.5
       objectReference: {fileID: 0}
@@ -80,7 +84,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5c6964e1e72032e4c891dec086cc24b3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  coin: {fileID: 803002273378986906}
   speed: 180
 --- !u!65 &8007622218028885168
 BoxCollider:
@@ -101,5 +104,5 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1}
+  m_Size: {x: 1, y: 1, z: 20}
   m_Center: {x: 0, y: 0.19999999, z: 0}
