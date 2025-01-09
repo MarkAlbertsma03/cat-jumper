@@ -162,6 +162,7 @@ public class PlayerMovement : MonoBehaviour
 
     private IEnumerator KillRoutine(float waitTime)
     {
+        if (IsDead){
         LivesAndCoinsScript LAC = LACDD.GetComponent<LivesAndCoinsScript>();
         LAC.LoseLife();
         speed = 0f;
@@ -170,6 +171,7 @@ public class PlayerMovement : MonoBehaviour
         SceneManager.LoadScene(currentScene);
         speed = 5f;
         IsDead = false;
+        }
     }
 
     bool IsGrounded()
