@@ -1,11 +1,15 @@
+using System.Collections;
+using Microsoft.Unity.VisualStudio.Editor;
 using NUnit.Framework;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using UnityEngine.UI;
 
 public class LevelSelect : MonoBehaviour
 {
     public GameObject LMDD;
     public LevelManager LM;
+    public Animator fadeAnim;
 
     void Start()
     {
@@ -18,9 +22,17 @@ public class LevelSelect : MonoBehaviour
     {
         if (LM.LevelUnlocked(1))
         {
-            SceneManager.LoadScene(1);
+            StartCoroutine(Level1());
         }
     }
+
+    IEnumerator Level1()
+    {
+        fadeAnim.SetTrigger("enterLevel");
+        yield return new WaitForSeconds(1f);
+        SceneManager.LoadScene(1);
+    }
+
     public void W1L2()
     {
         if (LM.LevelUnlocked(2))
