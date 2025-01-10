@@ -67,6 +67,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 0ad57f5077ba8504a997ae6d96ba3828, type: 3}
       insertIndex: -1
       addedObject: {fileID: 95619192285990178}
+    - targetCorrespondingSourceObject: {fileID: -7139261109480557378, guid: 0ad57f5077ba8504a997ae6d96ba3828, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4526519278078216057}
+    - targetCorrespondingSourceObject: {fileID: -7139261109480557378, guid: 0ad57f5077ba8504a997ae6d96ba3828, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 515067660103041085}
   m_SourcePrefab: {fileID: 100100000, guid: 0ad57f5077ba8504a997ae6d96ba3828, type: 3}
 --- !u!1 &4653283251260297492 stripped
 GameObject:
@@ -95,3 +101,41 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -2161834833961464960, guid: 0ad57f5077ba8504a997ae6d96ba3828, type: 3}
+--- !u!1 &5818262037713541371 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -7139261109480557378, guid: 0ad57f5077ba8504a997ae6d96ba3828, type: 3}
+  m_PrefabInstance: {fileID: 5499635836199119941}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &4526519278078216057
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5818262037713541371}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.53559273, y: 0.5, z: 0.53559273}
+  m_Center: {x: 0, y: 0.17, z: 0}
+--- !u!114 &515067660103041085
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5818262037713541371}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c1c43dab015e7543a68c5ca255076b1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
