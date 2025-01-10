@@ -11,15 +11,14 @@ public class Life : MonoBehaviour
         LACDD = GameObject.Find("LivesAndCoinsDD");
     }
     
-    void Update()
-    {
-        transform.localScale += 5 * Time.deltaTime * scaleChange;
-        if (transform.localScale.y < 0.75f || transform.localScale.y > 1.0f)
-        {
-            scaleChange = -scaleChange;
-        }
-
-    }
+    // void Update()
+    // {
+    //     transform.localScale += 5 * Time.deltaTime * scaleChange;
+    //     if (transform.localScale.y < 0.75f || transform.localScale.y > 1.0f)
+    //     {
+    //         scaleChange = -scaleChange;
+    //     }
+    // }
     
     public void OnTriggerEnter(Collider collider)
     {
