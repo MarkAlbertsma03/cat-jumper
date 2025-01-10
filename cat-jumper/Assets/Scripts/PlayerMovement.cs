@@ -102,7 +102,7 @@ public class PlayerMovement : MonoBehaviour
             StartCoroutine(Squished());
         }
 		
-        if (groundCheck1.position.y < -3)
+        if (groundCheck1.position.y < -3 && !IsDead)
         {
             IsDead = true;
             StartCoroutine(KillRoutine(waitTime));
