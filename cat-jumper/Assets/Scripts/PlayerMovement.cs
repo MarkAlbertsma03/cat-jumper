@@ -174,7 +174,7 @@ public class PlayerMovement : MonoBehaviour
         }
     }
 
-    bool IsGrounded()
+    public bool IsGrounded()
     {
         return Physics.Raycast(groundCheck1.position, Vector3.down, groundDistance, groundMask)  ||
                 Physics.Raycast(groundCheck2.position, Vector3.down, groundDistance, groundMask) ||

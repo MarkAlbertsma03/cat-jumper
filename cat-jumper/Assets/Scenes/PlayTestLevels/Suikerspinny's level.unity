@@ -3147,7 +3147,7 @@ Transform:
   m_GameObject: {fileID: 123921131}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 1.5, y: 2, z: -9.5}
+  m_LocalPosition: {x: 1.4933159, y: 2, z: -9.5}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -4530,7 +4530,7 @@ Transform:
   m_GameObject: {fileID: 184044166}
   serializedVersion: 2
   m_LocalRotation: {x: 0.25340134, y: 0.000000007833526, z: -0.0000000026542015, w: 0.9673613}
-  m_LocalPosition: {x: 1.5, y: 4.25, z: -3.5}
+  m_LocalPosition: {x: 1.4933159, y: 4.25, z: -3.5}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -20926,6 +20926,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: UI2
       objectReference: {fileID: 0}
+    - target: {fileID: 1464924704866622440, guid: d4d2e77729d80dd4eb39de9dd464066e, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5482997818872285615, guid: d4d2e77729d80dd4eb39de9dd464066e, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7248185805475828144, guid: d4d2e77729d80dd4eb39de9dd464066e, type: 3}
       propertyPath: m_LocalPosition.x
       value: 744.7194
@@ -27578,7 +27586,7 @@ Transform:
   m_GameObject: {fileID: 1495952268}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 1.5, y: 2, z: -9.5}
+  m_LocalPosition: {x: 1.4933159, y: 2, z: -9.5}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -39736,7 +39744,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1658214212916015314, guid: 8319437e4b0148348b34c260f5098230, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 1.5
+      value: 1.4933159
       objectReference: {fileID: 0}
     - target: {fileID: 1658214212916015314, guid: 8319437e4b0148348b34c260f5098230, type: 3}
       propertyPath: m_LocalPosition.y
@@ -39779,27 +39787,15 @@ PrefabInstance:
       value: CatPlayer
       objectReference: {fileID: 0}
     - target: {fileID: 3297016209878214092, guid: 8319437e4b0148348b34c260f5098230, type: 3}
-      propertyPath: cam
-      value: 
-      objectReference: {fileID: 1495952271}
-    - target: {fileID: 3297016209878214092, guid: 8319437e4b0148348b34c260f5098230, type: 3}
-      propertyPath: Speed
-      value: 5
-      objectReference: {fileID: 0}
-    - target: {fileID: 3297016209878214092, guid: 8319437e4b0148348b34c260f5098230, type: 3}
       propertyPath: Camera2D
       value: 
       objectReference: {fileID: 123921133}
     - target: {fileID: 3297016209878214092, guid: 8319437e4b0148348b34c260f5098230, type: 3}
-      propertyPath: jumpHeight
-      value: 2.2
-      objectReference: {fileID: 0}
-    - target: {fileID: 3297016209878214092, guid: 8319437e4b0148348b34c260f5098230, type: 3}
       propertyPath: mainCamera
       value: 
       objectReference: {fileID: 1495952271}
-    - target: {fileID: 6476443058367329592, guid: 8319437e4b0148348b34c260f5098230, type: 3}
-      propertyPath: m_Enabled
+    - target: {fileID: 6792039057882177672, guid: 8319437e4b0148348b34c260f5098230, type: 3}
+      propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
