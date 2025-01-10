@@ -8,6 +8,7 @@ public class KeyCollect : MonoBehaviour
     {
         door.tag = "Activated";
         door.transform.GetChild(0).gameObject.SetActive(false);
+        door.transform.GetChild(1).gameObject.SetActive(true);
         gameObject.SetActive(false);
     }
 }
