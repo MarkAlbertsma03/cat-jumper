@@ -22,7 +22,7 @@ public class Switch2D3D : MonoBehaviour
     void Start()
     {
 
-        allobjects = UnityEngine.Object.FindObjectsOfTypeAll<GameObject>(); //Some objects may be inactive when pressing play so we have to do this
+        allobjects = UnityEngine.Object.FindObjectsOfType<GameObject>(); //Some objects may be inactive when pressing play so we have to do this
         foreach (GameObject obj in allobjects)
         {
             if (obj.CompareTag("Obstacle"))
