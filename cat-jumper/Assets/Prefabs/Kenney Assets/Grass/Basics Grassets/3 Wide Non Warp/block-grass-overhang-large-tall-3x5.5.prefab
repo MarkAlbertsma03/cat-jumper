@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 5009630693433544797}
   - component: {fileID: 4322386861187954254}
   - component: {fileID: 7586014340777941076}
-  - component: {fileID: 7002894485504918275}
+  - component: {fileID: -162377989846163444}
   m_Layer: 3
   m_Name: block-grass-overhang-large-tall-3x5.5
   m_TagString: Untagged
@@ -27,9 +27,9 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6086540414011061049}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.000000037748947, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -17.482403, y: 45.06797, z: 5.1363373}
-  m_LocalScale: {x: 0.005, y: 0.005, z: 0.005}
+  m_LocalRotation: {x: -0.000000037748947, y: 0, z: -0, w: 1}
+  m_LocalPosition: {x: 36, y: 0, z: -12}
+  m_LocalScale: {x: 0.5, y: 0.5, z: 0.5}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 0}
@@ -41,7 +41,7 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6086540414011061049}
-  m_Mesh: {fileID: 5452097929269881656, guid: 5cee1bbccfbe7dd4e87deb176c56b9af, type: 3}
+  m_Mesh: {fileID: 5452097929269881656, guid: 4017372806df21e4c9861c00648b62f6, type: 3}
 --- !u!23 &7586014340777941076
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -65,7 +65,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: -6538903991835684241, guid: 5cee1bbccfbe7dd4e87deb176c56b9af, type: 3}
+  - {fileID: -6538903991835684241, guid: 4017372806df21e4c9861c00648b62f6, type: 3}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -87,7 +87,7 @@ MeshRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &7002894485504918275
+--- !u!65 &-162377989846163444
 BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -106,5 +106,5 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 208.2125, y: 1100, z: 608.2125}
-  m_Center: {x: 0, y: -350.00006, z: -200}
+  m_Size: {x: 2.082125, y: 11, z: 6.0821247}
+  m_Center: {x: 0, y: -3.5, z: -2}
