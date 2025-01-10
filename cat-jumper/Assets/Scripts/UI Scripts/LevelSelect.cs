@@ -1,11 +1,15 @@
+using System.Collections;
+using Microsoft.Unity.VisualStudio.Editor;
 using NUnit.Framework;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using UnityEngine.UI;
 
 public class LevelSelect : MonoBehaviour
 {
     public GameObject LMDD;
     public LevelManager LM;
+    public Animator fadeAnim;
 
     void Start()
     {
@@ -18,9 +22,17 @@ public class LevelSelect : MonoBehaviour
     {
         if (LM.LevelUnlocked(1))
         {
-            SceneManager.LoadScene(1);
+            StartCoroutine(Level1());
         }
     }
+
+    IEnumerator Level1()
+    {
+        fadeAnim.SetTrigger("enterLevel");
+        yield return new WaitForSeconds(1f);
+        SceneManager.LoadScene(1);
+    }
+
     public void W1L2()
     {
         if (LM.LevelUnlocked(2))
@@ -49,11 +61,46 @@ public class LevelSelect : MonoBehaviour
             SceneManager.LoadScene(5);
         }
     }
-    public void W2L1()
+        public void W1L6()
     {
         if (LM.LevelUnlocked(6))
         {
             SceneManager.LoadScene(6);
+        }
+    }
+    public void W2L1()
+    {
+        if (LM.LevelUnlocked(7))
+        {
+            SceneManager.LoadScene(7);
+        }
+    }
+    public void W2L2()
+    {
+        if (LM.LevelUnlocked(8))
+        {
+            SceneManager.LoadScene(8);
+        }
+    }
+        public void W2L3()
+    {
+        if (LM.LevelUnlocked(9))
+        {
+            SceneManager.LoadScene(9);
+        }
+    }
+        public void W2L4()
+    {
+        if (LM.LevelUnlocked(10))
+        {
+            SceneManager.LoadScene(10);
+        }
+    }
+        public void W2L5()
+    {
+        if (LM.LevelUnlocked(11))
+        {
+            SceneManager.LoadScene(11);
         }
     }
 }

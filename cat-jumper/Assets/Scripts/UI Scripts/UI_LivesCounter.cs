@@ -7,7 +7,7 @@ public class UI_LivesCounter : MonoBehaviour
     //private Vector3 positionChange = new Vector3(0.0f, 0.05f, 0.0f);
     public TextMeshProUGUI LivesCounter;
     public GameObject LACDD;
-    public int numLives = 0;
+    public int numLives;
     
     void Start()
     {

@@ -102,7 +102,7 @@ public class PlayerMovement : MonoBehaviour
             StartCoroutine(Squished());
         }
 		
-        if (groundCheck1.position.y < -3)
+        if (groundCheck1.position.y < -3 && !IsDead)
         {
             IsDead = true;
             StartCoroutine(KillRoutine(waitTime));
@@ -162,6 +162,7 @@ public class PlayerMovement : MonoBehaviour
 
     private IEnumerator KillRoutine(float waitTime)
     {
+        if (IsDead){
         LivesAndCoinsScript LAC = LACDD.GetComponent<LivesAndCoinsScript>();
         LAC.LoseLife();
         speed = 0f;
@@ -170,6 +171,7 @@ public class PlayerMovement : MonoBehaviour
         SceneManager.LoadScene(currentScene);
         speed = 5f;
         IsDead = false;
+        }
     }
 
     public bool IsGrounded()
