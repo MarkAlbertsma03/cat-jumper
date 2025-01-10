@@ -3,25 +3,32 @@ using UnityEngine;
 
 public class Sounds : MonoBehaviour
 {
-    public AudioSource WalkingSound;
-    public AudioClip clip;
+    private AudioSource AudioWalking;
+    private AudioSource AudioJumping;
+    public PlayerMovement mov;
     void Start()
     {
-        WalkingSound = GetComponent<AudioSource>();
+        AudioSource[] Sources = GetComponents<AudioSource>();
+        AudioWalking = Sources[0];
+        AudioJumping = Sources[1];
     }
 
     void Update()
     {
-        
-        if (IsWalking() && WalkingSound.isPlaying == false)
+        if (IsWalking() && mov.IsGrounded() && !AudioWalking.isPlaying)
         {
-            WalkingSound.clip = clip;
-            WalkingSound.Play();
+            AudioWalking.Play();
         }
-        if (!IsWalking() && WalkingSound.isPlaying == true)
+        if (!IsWalking() && AudioWalking.isPlaying || !mov.IsGrounded())
         {
-            WalkingSound.Stop();
+            AudioWalking.Stop();
         }
+
+        if (Input.GetButtonDown("Jump") && !AudioJumping.isPlaying)
+        {
+            AudioJumping.Play();
+        }
+
     }
 
     bool IsWalking()
