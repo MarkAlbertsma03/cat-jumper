@@ -11,7 +11,8 @@ GameObject:
   - component: {fileID: 8946309702455163006}
   - component: {fileID: 3557817340399067047}
   - component: {fileID: 2250327269201147051}
-  m_Layer: 0
+  - component: {fileID: -9088079440521490626}
+  m_Layer: 3
   m_Name: block-snow-overhang-large-tall-3x4
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -86,3 +87,24 @@ MeshRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!65 &-9088079440521490626
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1328372774732371950}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 2.082125, y: 8, z: 6.0821247}
+  m_Center: {x: 0, y: -2, z: 2}
