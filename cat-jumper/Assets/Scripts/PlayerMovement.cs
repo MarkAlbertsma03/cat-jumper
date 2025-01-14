@@ -3,6 +3,7 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 using Unity.Cinemachine;
 using System.Collections;
+using NUnit.Framework;
 
 public class PlayerMovement : MonoBehaviour
 {
@@ -40,12 +41,16 @@ public class PlayerMovement : MonoBehaviour
     bool hasCeiling;
 
     public float waitTime = 1f;
+    // Variables for Life Count
+    public GameObject LACDD;
+    public bool IsDead = false;
     bool isSquished;
 
 
     // Initialisation
     void Start()
     {
+        LACDD = GameObject.Find("LivesAndCoinsDD");
         Debug.Log("PlayerMovement Initialisation");
     }
     
@@ -97,8 +102,9 @@ public class PlayerMovement : MonoBehaviour
             StartCoroutine(Squished());
         }
 		
-        if (groundCheck1.position.y < -3)
+        if (groundCheck1.position.y < -3 && !IsDead)
         {
+            IsDead = true;
             StartCoroutine(KillRoutine(waitTime));
         }
 
@@ -147,23 +153,28 @@ public class PlayerMovement : MonoBehaviour
             velocity.y = -2f;
         }
         velocity.y += gravity * Time.deltaTime;
-        if (velocity.y < -7.5f)
+        if (velocity.y < -30f)
         {
-            velocity.y = -7.5f;
+            velocity.y = -30f;
         }
         controller.Move(velocity * Time.deltaTime);
     }
 
     private IEnumerator KillRoutine(float waitTime)
     {
+        if (IsDead){
+        LivesAndCoinsScript LAC = LACDD.GetComponent<LivesAndCoinsScript>();
+        LAC.LoseLife();
         speed = 0f;
         yield return new WaitForSeconds(waitTime);
         int currentScene = SceneManager.GetActiveScene().buildIndex;
         SceneManager.LoadScene(currentScene);
         speed = 5f;
+        IsDead = false;
+        }
     }
 
-    bool IsGrounded()
+    public bool IsGrounded()
     {
         return Physics.Raycast(groundCheck1.position, Vector3.down, groundDistance, groundMask)  ||
                 Physics.Raycast(groundCheck2.position, Vector3.down, groundDistance, groundMask) ||

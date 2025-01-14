@@ -10,15 +10,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 818ab71590726d748a211d083399fff1, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0
+      value: 31.5
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 818ab71590726d748a211d083399fff1, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: 4.5
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 818ab71590726d748a211d083399fff1, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0
+      value: -1.5
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 818ab71590726d748a211d083399fff1, type: 3}
       propertyPath: m_LocalRotation.w
@@ -55,5 +55,50 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 818ab71590726d748a211d083399fff1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6837451234090243293}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 818ab71590726d748a211d083399fff1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 938408381037205474}
   m_SourcePrefab: {fileID: 100100000, guid: 818ab71590726d748a211d083399fff1, type: 3}
+--- !u!1 &7802830575633852594 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 818ab71590726d748a211d083399fff1, type: 3}
+  m_PrefabInstance: {fileID: 6955898413715772899}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &6837451234090243293
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7802830575633852594}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5556ca31b773cf242985431c79cbbd0a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Heart: {fileID: 7802830575633852594}
+--- !u!65 &938408381037205474
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7802830575633852594}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0.19193465, z: 0}
