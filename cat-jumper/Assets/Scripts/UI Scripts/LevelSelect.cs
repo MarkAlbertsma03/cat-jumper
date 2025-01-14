@@ -51,53 +51,60 @@ public class LevelSelect : MonoBehaviour
             SceneManager.LoadScene(4);
         }
     }
-    public void W1L5()
+    public void W2L1()
     {
         if (LM.LevelUnlocked(5))
         {
             SceneManager.LoadScene(5);
         }
     }
-        public void W1L6()
+    public void W2L2()
     {
         if (LM.LevelUnlocked(6))
         {
             SceneManager.LoadScene(6);
         }
     }
-    public void W2L1()
+    public void W2L3()
     {
         if (LM.LevelUnlocked(7))
         {
             SceneManager.LoadScene(7);
         }
     }
-    public void W2L2()
+    public void W2L4()
     {
         if (LM.LevelUnlocked(8))
         {
             SceneManager.LoadScene(8);
         }
     }
-        public void W2L3()
+    public void W3L1()
     {
         if (LM.LevelUnlocked(9))
         {
             SceneManager.LoadScene(9);
         }
     }
-        public void W2L4()
+    public void W3L2()
     {
         if (LM.LevelUnlocked(10))
         {
             SceneManager.LoadScene(10);
         }
     }
-        public void W2L5()
+    public void W3L3()
     {
         if (LM.LevelUnlocked(11))
         {
             SceneManager.LoadScene(11);
+        }
+    }
+    public void W3L4()
+    {
+        if (LM.LevelUnlocked(12))
+        {
+            SceneManager.LoadScene(12);
         }
     }
 }
