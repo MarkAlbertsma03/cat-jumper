@@ -73,7 +73,7 @@ GameObject:
   - component: {fileID: 1658214212916015314}
   - component: {fileID: 6242176217995574485}
   - component: {fileID: 3297016209878214092}
-  - component: {fileID: 8095825885746322161}
+  - component: {fileID: 8489987668449824949}
   m_Layer: 0
   m_Name: CatPlayer
   m_TagString: Untagged
@@ -164,7 +164,7 @@ MonoBehaviour:
   waitTime: 1
   LACDD: {fileID: 0}
   IsDead: 0
---- !u!114 &8095825885746322161
+--- !u!114 &8489987668449824949
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -182,6 +182,7 @@ MonoBehaviour:
   shader_grass: {fileID: 5136679900314695058}
   renderer_snow: {fileID: 0}
   renderer_grass: {fileID: 0}
+  CameraManager: {fileID: 0}
   switch2D3D: {fileID: 0}
   duration: 0.75
   max_size: 0

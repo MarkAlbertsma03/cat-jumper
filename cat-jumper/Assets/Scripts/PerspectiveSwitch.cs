@@ -13,8 +13,6 @@ public class Switch2D3D : MonoBehaviour
     RaycastHit RaycastHitObject;        // reference to object hit by Physics.raycast()
     public LayerMask groundLayer;       // reference to ground layer
     public bool isView2D = true;        // boolean to check in which perspective we are
-    
-    public TimeTravel timeTravel;
 
     private GameObject[] allobjects;    // array with all GameObjects in the scene
     private List<GameObject> obstacles = new List<GameObject>();     // array of gameobjects tagged 'Obstacle'
@@ -60,7 +58,7 @@ public class Switch2D3D : MonoBehaviour
     }
     void SwitchPerspective()
     {
-         if (Input.GetKeyDown(KeyCode.E) && timeTravel.canTT)
+         if (Input.GetKeyDown(KeyCode.E))
         {
             if (isView2D)
             {

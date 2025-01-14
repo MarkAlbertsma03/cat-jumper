@@ -1,3 +1,4 @@
+using System.Diagnostics;
 using UnityEngine;
 
 public class TimeTravel : MonoBehaviour
@@ -11,11 +12,12 @@ public class TimeTravel : MonoBehaviour
     public MeshRenderer renderer_snow;
     public MeshRenderer renderer_grass;
     
+    public GameObject CameraManager;
     public Switch2D3D switch2D3D;
-    
+
     public float duration = 0.75f;
     private float startTime;
-    public float max_size;
+    private float max_size;
     public bool canTT = true;
 
     void Start()
@@ -24,6 +26,7 @@ public class TimeTravel : MonoBehaviour
         AlternateVersion.SetActive(false);
         renderer_snow = shader_snow.GetComponent<MeshRenderer>();
         renderer_grass = shader_grass.GetComponent<MeshRenderer>();
+        switch2D3D = CameraManager.GetComponent<Switch2D3D>();
     }
 
     void Update()

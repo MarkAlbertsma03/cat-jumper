@@ -24735,20 +24735,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1658214212916015314, guid: 8319437e4b0148348b34c260f5098230, type: 3}
   m_PrefabInstance: {fileID: 1407668890}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &945319219
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 945319215}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e9f29629b3b64e64da5fe74cd7b199c3, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  CurrentVersion: {fileID: 1030752627}
-  AlternateVersion: {fileID: 1490397960}
 --- !u!1001 &945839104
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -36811,13 +36797,34 @@ PrefabInstance:
       propertyPath: mainCamera
       value: 
       objectReference: {fileID: 1558699929}
+    - target: {fileID: 8166307478554816733, guid: 8319437e4b0148348b34c260f5098230, type: 3}
+      propertyPath: CameraManager
+      value: 
+      objectReference: {fileID: 558346635}
+    - target: {fileID: 8166307478554816733, guid: 8319437e4b0148348b34c260f5098230, type: 3}
+      propertyPath: CurrentVersion
+      value: 
+      objectReference: {fileID: 1030752627}
+    - target: {fileID: 8166307478554816733, guid: 8319437e4b0148348b34c260f5098230, type: 3}
+      propertyPath: AlternateVersion
+      value: 
+      objectReference: {fileID: 1490397960}
+    - target: {fileID: 8489987668449824949, guid: 8319437e4b0148348b34c260f5098230, type: 3}
+      propertyPath: CameraManager
+      value: 
+      objectReference: {fileID: 558346635}
+    - target: {fileID: 8489987668449824949, guid: 8319437e4b0148348b34c260f5098230, type: 3}
+      propertyPath: CurrentVersion
+      value: 
+      objectReference: {fileID: 1030752627}
+    - target: {fileID: 8489987668449824949, guid: 8319437e4b0148348b34c260f5098230, type: 3}
+      propertyPath: AlternateVersion
+      value: 
+      objectReference: {fileID: 1490397960}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 2701643869627121086, guid: 8319437e4b0148348b34c260f5098230, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 945319219}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 8319437e4b0148348b34c260f5098230, type: 3}
 --- !u!1001 &1408182513
 PrefabInstance:
