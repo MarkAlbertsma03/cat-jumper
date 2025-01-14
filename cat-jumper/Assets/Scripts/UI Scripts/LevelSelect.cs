@@ -1,9 +1,6 @@
 using System.Collections;
-using Microsoft.Unity.VisualStudio.Editor;
-using NUnit.Framework;
 using UnityEngine;
 using UnityEngine.SceneManagement;
-using UnityEngine.UI;
 
 public class LevelSelect : MonoBehaviour
 {
