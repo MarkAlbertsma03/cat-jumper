@@ -8,6 +8,8 @@ TagManager:
   - Floor
   - Obstacle
   - Activated
+  - LAC
+  - LM
   - CurrentVersion
   - AlternateVersion
   layers:
@@ -20,7 +22,7 @@ TagManager:
   - Spike
   - Clear
   - Ceiling
-  - 
+  - Interact
   - 
   - 
   - 

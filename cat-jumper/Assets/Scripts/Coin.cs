@@ -1,12 +1,27 @@
+using System.Runtime.InteropServices;
 using UnityEngine;
 
 public class Coin : MonoBehaviour
 {
-    public GameObject coin;
+    private GameObject LACDD;
     public float speed = 180;
-    // Update is called once per frame
-    void Update()
+    private GameObject parent;
+
+    void Start()
     {
-        coin.transform.Rotate(0,speed*Time.deltaTime,0);
+        LACDD = GameObject.Find("LivesAndCoinsDD");
+        parent = this.transform.parent.gameObject;
+    }
+
+    // void Update()
+    // {
+    //     transform.Rotate(0,speed*Time.deltaTime,0);
+    // }
+
+    public void OnTriggerEnter(Collider collider)
+    {
+        LivesAndCoinsScript LAC = LACDD.GetComponent<LivesAndCoinsScript>();
+        LAC.PickupCoins();
+        parent.SetActive(false);
     }
 }
