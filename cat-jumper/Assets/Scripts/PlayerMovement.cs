@@ -158,9 +158,9 @@ public class PlayerMovement : MonoBehaviour
             velocity.y = -30f;
         }
         
-        if (velocity.y > 10f)
+        if (velocity.y > 8f)
 		{
-            velocity.y = 10f;
+            velocity.y = 8f;
 		}
 		
         controller.Move(velocity * Time.deltaTime);
