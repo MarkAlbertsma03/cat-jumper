@@ -57,7 +57,7 @@ public class AxisRotation : MonoBehaviour
         Quaternion startRotation = Pivot.rotation;
         Quaternion endRotation = startRotation*Quaternion.Euler(0, 0, 90);
         float timer = 0f;
-        float duration = 0.5f;
+        float duration = 1f;
         while (timer <= duration)
         {
             // Pivot.rotation = Quaternion.Slerp(startRotation, endRotation, timer/duration);
