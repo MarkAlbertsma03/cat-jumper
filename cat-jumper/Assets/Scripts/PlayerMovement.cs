@@ -46,11 +46,15 @@ public class PlayerMovement : MonoBehaviour
     public bool IsDead = false;
     bool isSquished;
 
+    public GameObject KT;
+    public TransitionScript TS;
 
     // Initialisation
     void Start()
     {
         LACDD = GameObject.Find("LivesAndCoinsDD");
+        KT = GameObject.Find("KT");
+        TS = KT.GetComponent<TransitionScript>();
         Debug.Log("PlayerMovement Initialisation");
     }
     
@@ -162,13 +166,18 @@ public class PlayerMovement : MonoBehaviour
 
     private IEnumerator KillRoutine(float waitTime)
     {
-        if (IsDead){
+        if (IsDead)
+        {
         LivesAndCoinsScript LAC = LACDD.GetComponent<LivesAndCoinsScript>();
         LAC.LoseLife();
         speed = 0f;
+
+        TS.StartCoroutine(TS.LevelEnd());
         yield return new WaitForSeconds(waitTime);
+
         int currentScene = SceneManager.GetActiveScene().buildIndex;
         SceneManager.LoadScene(currentScene);
+
         speed = 5f;
         IsDead = false;
         }
