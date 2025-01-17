@@ -4,9 +4,19 @@ using UnityEngine;
 
 public class AnalyticsBrain : MonoBehaviour
 {
-    void Start()
+	void Awake()
+	{
+		GameObject[] objs = GameObject.FindGameObjectsWithTag("Storage");
+        if (objs.Length > 1)
+        {
+            Destroy(this.gameObject);
+        }
+        DontDestroyOnLoad(this.gameObject);
+	}
+	
+	void Start()
     {
-        UnityServices.InitializeAsync();
+		UnityServices.InitializeAsync();
         AnalyticsService.Instance.StartDataCollection();
     }
 }

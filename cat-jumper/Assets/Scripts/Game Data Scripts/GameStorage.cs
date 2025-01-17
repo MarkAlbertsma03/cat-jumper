@@ -19,19 +19,6 @@ public class GameStorage : MonoBehaviour
         totalPlayTime = data.totalPlayTime;
     }
 
-    void Awake()
-    {
-        GameObject[] objs = GameObject.FindGameObjectsWithTag("Storage");
-
-        if (objs.Length > 1)
-        {
-            Destroy(this.gameObject);
-        }
-
-        DontDestroyOnLoad(this.gameObject);
-    }
-
-
     void Start()
     {
         LMDD = GameObject.Find("LevelManagerDD");

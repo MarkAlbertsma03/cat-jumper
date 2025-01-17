@@ -8,6 +8,7 @@ public class LivesAndCoinsScript : MonoBehaviour
     public int NumCoins = 0;
     public int NumLives = 9;
     public int TotalCoins = 0;
+    public int Deaths = 0;
     
     void Awake()
     {
@@ -43,6 +44,7 @@ public class LivesAndCoinsScript : MonoBehaviour
         if (NumLives > 0)
         {
             NumLives -= 1;
+            Deaths += 1;
         }
     }
 

@@ -15,16 +15,4 @@ public class LevelStorage : MonoBehaviour
         
         levelDataDictionary = data.levelDataDictionary;
     }
-
-    void Awake()
-    {
-        GameObject[] objs = GameObject.FindGameObjectsWithTag("Storage");
-
-        if (objs.Length > 1)
-        {
-            Destroy(this.gameObject);
-        }
-
-        DontDestroyOnLoad(this.gameObject);
-    }
 }

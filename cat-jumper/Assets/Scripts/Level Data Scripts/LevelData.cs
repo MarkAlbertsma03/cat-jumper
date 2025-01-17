@@ -13,6 +13,7 @@ public class LevelData
     }
 }
 
+[System.Serializable]
 public class levelDataList
 {
     public int coins {get;set;}

@@ -4,10 +4,11 @@ using UnityEngine;
 public class LevelManager : MonoBehaviour
 {
     public int levelReached = 1;
+    public GameObject ADD;
     public GameObject GSDD;
     public GameObject LSDD;
     public GameObject LACDD;
-    public GameObject Timer;
+    public GameObject UI2;
 
     void Awake()
     {
@@ -23,10 +24,10 @@ public class LevelManager : MonoBehaviour
     
     void Start()
     {
-        GSDD = GameObject.Find("GameStorageDD");
-        LSDD = GameObject.Find("LevelStorageDD");
+        ADD = GameObject.Find("AnalyticsDD");
+        GSDD = ADD.transform.GetChild(0).gameObject;
+        LSDD = ADD.transform.GetChild(1).gameObject;
         LACDD = GameObject.Find("LivesAndCoinsDD");
-        Timer = GameObject.Find("Timer (TMP)");
     }
 
 
@@ -40,7 +41,9 @@ public class LevelManager : MonoBehaviour
         GameStorage GS = GSDD.GetComponent<GameStorage>();
         LevelStorage LS = LSDD.GetComponent<LevelStorage>();
         LivesAndCoinsScript LAC = LACDD.GetComponent<LivesAndCoinsScript>();
-        UI_Timer _Timer = Timer.GetComponent<UI_Timer>();
+
+        UI2 = GameObject.Find("UI2");
+        UI_Timer _Timer = UI2.GetComponent<UI_Timer>();
 
         if (levelCleared == levelReached)
         {
@@ -56,5 +59,8 @@ public class LevelManager : MonoBehaviour
 
         GS.SaveGame();
         LS.SaveLevel();
+
+        AnalyticsRecorder AR = ADD.GetComponent<AnalyticsRecorder>();
+        AR.RecordLevelComplete(levelCleared, _Timer.Timer, LAC.Deaths);
     }
 }
