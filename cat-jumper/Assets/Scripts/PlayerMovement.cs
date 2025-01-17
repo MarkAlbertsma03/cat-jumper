@@ -10,7 +10,7 @@ public class PlayerMovement : MonoBehaviour
     // Constants for player movement
     private float speed = 5f; // Player speed
     private float gravity = -30f; // Gravity constant
-    private float jumpHeight = 2.2f; // Height for jumping
+    private float jumpHeight = 2.5f; // Height for jumping
     private float smoothTurningTime = 0.1f; // Time it takes for the player to turn in a different direction
     private Vector3 scaleSquished = new Vector3(1.5f, 0.5f, 1.5f); // Player scale when squished
     float playerVelocity; // Player speed (used for turn around calculations)
@@ -158,9 +158,9 @@ public class PlayerMovement : MonoBehaviour
             velocity.y = -30f;
         }
         
-        if (velocity.y > 8f)
+        if (velocity.y > 8.5f)
 		{
-            velocity.y = 8f;
+            velocity.y = 8.5f;
 		}
 		
         controller.Move(velocity * Time.deltaTime);
