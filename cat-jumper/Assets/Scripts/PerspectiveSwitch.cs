@@ -9,7 +9,7 @@ public class Switch2D3D : MonoBehaviour
     public CinemachineCamera Camera3D;  // reference to Cinemachine Freelook Camera
 
     public GameObject Player;           // reference to player
-    private CharacterController cc;     // reference to the CharacterController
+    private CharacterController cc;     // reference to the CharacterrController
     RaycastHit RaycastHitObject;        // reference to object hit by Physics.raycast()
     public LayerMask groundLayer;       // reference to ground layer
     public bool isView2D = true;        // boolean to check in which perspective we are
