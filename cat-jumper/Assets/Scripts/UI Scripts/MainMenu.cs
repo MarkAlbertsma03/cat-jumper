@@ -7,13 +7,6 @@ public class MainMenu : MonoBehaviour
     public GameObject Options;
     public GameObject Controls;
     public GameObject Levels;
-
-    void Awake()
-    {
-        Cursor.lockState = CursorLockMode.None;
-        Cursor.visible = true;
-    }
-
     public void OpenOptions()
     {
         Main.SetActive(false);
