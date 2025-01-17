@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 5998678973411347463}
   - component: {fileID: 2765780809796501124}
   - component: {fileID: 695479092282301003}
-  - component: {fileID: 166967187517036053}
+  - component: {fileID: 2693102968165204437}
   m_Layer: 3
   m_Name: block-snow-overhang-large-tall-1x1.5
   m_TagString: Untagged
@@ -27,12 +27,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 768966247404176747}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.000000037748947, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -49.482403, y: 45.06797, z: 21.136337}
-  m_LocalScale: {x: 0.005, y: 0.005, z: 0.005}
+  m_LocalRotation: {x: -0.000000037748947, y: 0, z: -0, w: 1}
+  m_LocalPosition: {x: 4, y: 0, z: 4}
+  m_LocalScale: {x: 0.5, y: 0.5, z: 0.5}
   m_ConstrainProportionsScale: 1
   m_Children:
-  - {fileID: 5539616850172579186}
+  - {fileID: 4746185822192520625}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!33 &2765780809796501124
@@ -42,7 +42,7 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 768966247404176747}
-  m_Mesh: {fileID: -328753374740554286, guid: 5cee1bbccfbe7dd4e87deb176c56b9af, type: 3}
+  m_Mesh: {fileID: -328753374740554286, guid: 4017372806df21e4c9861c00648b62f6, type: 3}
 --- !u!23 &695479092282301003
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -66,7 +66,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 4108336055550980923, guid: 5cee1bbccfbe7dd4e87deb176c56b9af, type: 3}
+  - {fileID: 4108336055550980923, guid: 4017372806df21e4c9861c00648b62f6, type: 3}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -88,7 +88,7 @@ MeshRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &166967187517036053
+--- !u!65 &2693102968165204437
 BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -107,9 +107,9 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 208.2125, y: 300, z: 208.2125}
-  m_Center: {x: 0.00012207031, y: 49.99983, z: -3.5527137e-13}
---- !u!1 &6887285663281112332
+  m_Size: {x: 2.082125, y: 3, z: 2.082125}
+  m_Center: {x: 0, y: 0.5, z: 0}
+--- !u!1 &6728615026349685653
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -117,37 +117,37 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 5539616850172579186}
-  - component: {fileID: 598127459557066381}
-  m_Layer: 3
+  - component: {fileID: 4746185822192520625}
+  - component: {fileID: 2045953633739596733}
+  m_Layer: 0
   m_Name: 2DCollider
   m_TagString: Obstacle
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!4 &5539616850172579186
+--- !u!4 &4746185822192520625
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6887285663281112332}
+  m_GameObject: {fileID: 6728615026349685653}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: 0.000000037748947, y: -0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
+  m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 5998678973411347463}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!64 &598127459557066381
+--- !u!64 &2045953633739596733
 MeshCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6887285663281112332}
+  m_GameObject: {fileID: 6728615026349685653}
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -162,4 +162,4 @@ MeshCollider:
   serializedVersion: 5
   m_Convex: 0
   m_CookingOptions: 30
-  m_Mesh: {fileID: -328753374740554286, guid: 5cee1bbccfbe7dd4e87deb176c56b9af, type: 3}
+  m_Mesh: {fileID: -328753374740554286, guid: 4017372806df21e4c9861c00648b62f6, type: 3}

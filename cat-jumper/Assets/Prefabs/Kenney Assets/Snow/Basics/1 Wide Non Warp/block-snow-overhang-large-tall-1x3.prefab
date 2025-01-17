@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 4523551944070574132}
   - component: {fileID: 5372915963058765196}
   - component: {fileID: 8358578226927007687}
-  - component: {fileID: 5972096985316338076}
+  - component: {fileID: 5702768252347754373}
   m_Layer: 3
   m_Name: block-snow-overhang-large-tall-1x3
   m_TagString: Untagged
@@ -27,9 +27,9 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 44724227025405449}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.000000037748947, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -37.482403, y: 45.06797, z: 21.136337}
-  m_LocalScale: {x: 0.005, y: 0.005, z: 0.005}
+  m_LocalRotation: {x: -0.000000037748947, y: 0, z: -0, w: 1}
+  m_LocalPosition: {x: 16, y: 0, z: 4}
+  m_LocalScale: {x: 0.5, y: 0.5, z: 0.5}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 0}
@@ -41,7 +41,7 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 44724227025405449}
-  m_Mesh: {fileID: -4687454198680149542, guid: 5cee1bbccfbe7dd4e87deb176c56b9af, type: 3}
+  m_Mesh: {fileID: -4687454198680149542, guid: 4017372806df21e4c9861c00648b62f6, type: 3}
 --- !u!23 &8358578226927007687
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -65,7 +65,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 4108336055550980923, guid: 5cee1bbccfbe7dd4e87deb176c56b9af, type: 3}
+  - {fileID: 4108336055550980923, guid: 4017372806df21e4c9861c00648b62f6, type: 3}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -87,7 +87,7 @@ MeshRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &5972096985316338076
+--- !u!65 &5702768252347754373
 BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -106,5 +106,5 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 208.2125, y: 600, z: 208.2125}
-  m_Center: {x: 0, y: -100.000175, z: 7.1054274e-13}
+  m_Size: {x: 2.082125, y: 6, z: 2.082125}
+  m_Center: {x: 0, y: -1, z: 0}
