@@ -12,7 +12,7 @@ public class Switch2D3D : MonoBehaviour
     private CharacterController cc;     // reference to the CharacterrController
     RaycastHit RaycastHitObject;        // reference to object hit by Physics.raycast()
     public LayerMask groundLayer;       // reference to ground layer
-    bool isView2D = true;               // boolean to check in which perspective we are
+    public bool isView2D = true;        // boolean to check in which perspective we are
 
     private GameObject[] allobjects;    // array with all GameObjects in the scene
     private List<GameObject> obstacles = new List<GameObject>();     // array of gameobjects tagged 'Obstacle'
