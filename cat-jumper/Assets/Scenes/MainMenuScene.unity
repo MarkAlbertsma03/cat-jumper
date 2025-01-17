@@ -1031,12 +1031,12 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 352535862}
         m_TargetAssemblyTypeName: LevelSelect, Assembly-CSharp
-        m_MethodName: W3L3
-        m_Mode: 1
+        m_MethodName: SelectLevel
+        m_Mode: 3
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
+          m_IntArgument: 11
           m_FloatArgument: 0
           m_StringArgument: 
           m_BoolArgument: 0
@@ -3101,12 +3101,12 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 352535862}
         m_TargetAssemblyTypeName: LevelSelect, Assembly-CSharp
-        m_MethodName: W2L2
-        m_Mode: 1
+        m_MethodName: SelectLevel
+        m_Mode: 3
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
+          m_IntArgument: 6
           m_FloatArgument: 0
           m_StringArgument: 
           m_BoolArgument: 0
@@ -7651,12 +7651,12 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 352535862}
         m_TargetAssemblyTypeName: LevelSelect, Assembly-CSharp
-        m_MethodName: W2L3
-        m_Mode: 1
+        m_MethodName: SelectLevel
+        m_Mode: 3
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
+          m_IntArgument: 7
           m_FloatArgument: 0
           m_StringArgument: 
           m_BoolArgument: 0
@@ -7868,10 +7868,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_UiScaleMode: 0
+  m_UiScaleMode: 1
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
-  m_ReferenceResolution: {x: 800, y: 600}
+  m_ReferenceResolution: {x: 1920, y: 1080}
   m_ScreenMatchMode: 0
   m_MatchWidthOrHeight: 0
   m_PhysicalUnit: 3
@@ -7967,17 +7967,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   LMDD: {fileID: 0}
   LM: {fileID: 0}
-  W1L2: {fileID: 1032134104}
-  W1L3: {fileID: 2018040044}
-  W1L4: {fileID: 968992477}
-  W2L1: {fileID: 1028134315}
-  W2L2: {fileID: 148533445}
-  W2L3: {fileID: 349832013}
-  W2L4: {fileID: 1712433512}
-  W3L1: {fileID: 1038525644}
-  W3L2: {fileID: 1462521799}
-  W3L3: {fileID: 71113557}
-  W3L4: {fileID: 465655904}
 --- !u!1 &356735967
 GameObject:
   m_ObjectHideFlags: 0
@@ -8542,10 +8531,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_UiScaleMode: 0
+  m_UiScaleMode: 1
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
-  m_ReferenceResolution: {x: 800, y: 600}
+  m_ReferenceResolution: {x: 1920, y: 1080}
   m_ScreenMatchMode: 0
   m_MatchWidthOrHeight: 0
   m_PhysicalUnit: 3
@@ -10848,12 +10837,12 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 352535862}
         m_TargetAssemblyTypeName: LevelSelect, Assembly-CSharp
-        m_MethodName: W3L4
-        m_Mode: 1
+        m_MethodName: SelectLevel
+        m_Mode: 3
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
+          m_IntArgument: 12
           m_FloatArgument: 0
           m_StringArgument: 
           m_BoolArgument: 0
@@ -18702,6 +18691,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   levelReached: 1
+  levelEverEntered: 0
+  MM: {fileID: 0}
 --- !u!4 &776350157
 Transform:
   m_ObjectHideFlags: 0
@@ -23607,12 +23598,12 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 352535862}
         m_TargetAssemblyTypeName: LevelSelect, Assembly-CSharp
-        m_MethodName: W1L4
-        m_Mode: 1
+        m_MethodName: SelectLevel
+        m_Mode: 3
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
+          m_IntArgument: 4
           m_FloatArgument: 0
           m_StringArgument: 
           m_BoolArgument: 0
@@ -25053,12 +25044,12 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 352535862}
         m_TargetAssemblyTypeName: LevelSelect, Assembly-CSharp
-        m_MethodName: W2L1
-        m_Mode: 1
+        m_MethodName: SelectLevel
+        m_Mode: 3
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
+          m_IntArgument: 5
           m_FloatArgument: 0
           m_StringArgument: 
           m_BoolArgument: 0
@@ -25438,12 +25429,12 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 352535862}
         m_TargetAssemblyTypeName: LevelSelect, Assembly-CSharp
-        m_MethodName: W1L2
-        m_Mode: 1
+        m_MethodName: SelectLevel
+        m_Mode: 3
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
+          m_IntArgument: 2
           m_FloatArgument: 0
           m_StringArgument: 
           m_BoolArgument: 0
@@ -25576,12 +25567,12 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 352535862}
         m_TargetAssemblyTypeName: LevelSelect, Assembly-CSharp
-        m_MethodName: W3L1
-        m_Mode: 1
+        m_MethodName: SelectLevel
+        m_Mode: 3
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
+          m_IntArgument: 9
           m_FloatArgument: 0
           m_StringArgument: 
           m_BoolArgument: 0
@@ -28623,10 +28614,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_UiScaleMode: 0
+  m_UiScaleMode: 1
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
-  m_ReferenceResolution: {x: 800, y: 600}
+  m_ReferenceResolution: {x: 1920, y: 1080}
   m_ScreenMatchMode: 0
   m_MatchWidthOrHeight: 0
   m_PhysicalUnit: 3
@@ -30552,10 +30543,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_UiScaleMode: 0
+  m_UiScaleMode: 1
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
-  m_ReferenceResolution: {x: 800, y: 600}
+  m_ReferenceResolution: {x: 1920, y: 1080}
   m_ScreenMatchMode: 0
   m_MatchWidthOrHeight: 0
   m_PhysicalUnit: 3
@@ -35160,12 +35151,12 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 352535862}
         m_TargetAssemblyTypeName: LevelSelect, Assembly-CSharp
-        m_MethodName: W3L2
-        m_Mode: 1
+        m_MethodName: SelectLevel
+        m_Mode: 3
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
+          m_IntArgument: 10
           m_FloatArgument: 0
           m_StringArgument: 
           m_BoolArgument: 0
@@ -40652,12 +40643,12 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 352535862}
         m_TargetAssemblyTypeName: LevelSelect, Assembly-CSharp
-        m_MethodName: W2L4
-        m_Mode: 1
+        m_MethodName: SelectLevel
+        m_Mode: 3
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
+          m_IntArgument: 8
           m_FloatArgument: 0
           m_StringArgument: 
           m_BoolArgument: 0
@@ -47143,12 +47134,12 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 352535862}
         m_TargetAssemblyTypeName: LevelSelect, Assembly-CSharp
-        m_MethodName: W1L1
-        m_Mode: 1
+        m_MethodName: SelectLevel
+        m_Mode: 3
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
+          m_IntArgument: 1
           m_FloatArgument: 0
           m_StringArgument: 
           m_BoolArgument: 0
@@ -48296,12 +48287,12 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 352535862}
         m_TargetAssemblyTypeName: LevelSelect, Assembly-CSharp
-        m_MethodName: W1L3
-        m_Mode: 1
+        m_MethodName: SelectLevel
+        m_Mode: 3
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
+          m_IntArgument: 3
           m_FloatArgument: 0
           m_StringArgument: 
           m_BoolArgument: 0
