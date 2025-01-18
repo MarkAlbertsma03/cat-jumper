@@ -14,7 +14,7 @@ public class PlayerMovement : MonoBehaviour
     private float smoothTurningTime = 0.1f; // Time it takes for the player to turn in a different direction
     private Vector3 scaleSquished = new Vector3(1.5f, 0.5f, 1.5f); // Player scale when squished
     float playerVelocity; // Player speed (used for turn around calculations)
-    Vector3 velocity;
+    public Vector3 velocity;
     
     // Game objects
     public CharacterController controller; // Player controller
