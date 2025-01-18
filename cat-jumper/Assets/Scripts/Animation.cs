@@ -5,12 +5,9 @@ public class Animation : MonoBehaviour
 {
     Animator animator;
     public PlayerMovement mov;
-    float StartingVelocity;
     void Start()
     {
-        StartingVelocity = mov.velocity.y;
         animator = GetComponent<Animator>();
-         Debug.Log(StartingVelocity);
     }
 
     // Update is called once per frame
@@ -26,7 +23,7 @@ public class Animation : MonoBehaviour
         {
             animator.SetBool("IsWalking", false);
         }
-        Debug.Log(mov.velocity.y);
+    
         if (Input.GetButtonDown("Jump") && mov.IsGrounded())
         {
             animator.SetTrigger("JumpTrigger");
@@ -40,9 +37,8 @@ public class Animation : MonoBehaviour
         {
             animator.SetBool("IsGrounded", true);
         }
-        {
-            animator.SetTrigger("JumpToIdle");
-        }
+        
+        
         if (mov.velocity.y < -10f)
         {
             animator.SetBool("IsFalling", true);
