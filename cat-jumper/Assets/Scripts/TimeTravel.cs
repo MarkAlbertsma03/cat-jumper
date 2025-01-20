@@ -14,6 +14,7 @@ public class TimeTravel : MonoBehaviour
     
     public GameObject CameraManager;
     public Switch2D3D switch2D3D;
+    public Switch2D3D persp_switch;
 
     public float duration = 0.75f;
     private float startTime;
@@ -22,11 +23,14 @@ public class TimeTravel : MonoBehaviour
 
     void Start()
     {
+        
         CurrentVersion.SetActive(true);
         AlternateVersion.SetActive(false);
         renderer_snow = shader_snow.GetComponent<MeshRenderer>();
         renderer_grass = shader_grass.GetComponent<MeshRenderer>();
         switch2D3D = CameraManager.GetComponent<Switch2D3D>();
+    
+        
     }
 
     // Update is called once per frame
