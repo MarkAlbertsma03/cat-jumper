@@ -4,10 +4,17 @@ using UnityEngine;
 public class LevelManager : MonoBehaviour
 {
     public int levelReached = 1;
+    
     public GameObject ADD;
     public GameObject GSDD;
     public GameObject LSDD;
     public GameObject LACDD;
+
+    public AnalyticsRecorder AR;
+    public GameStorage GS;
+    public LevelStorage LS;
+    public LivesAndCoinsScript LAC;
+
     public GameObject UI2;
 
     void Awake()
@@ -28,6 +35,11 @@ public class LevelManager : MonoBehaviour
         GSDD = ADD.transform.GetChild(0).gameObject;
         LSDD = ADD.transform.GetChild(1).gameObject;
         LACDD = GameObject.Find("LivesAndCoinsDD");
+
+        AR = ADD.GetComponent<AnalyticsRecorder>();
+        GS = GSDD.GetComponent<GameStorage>(); 
+        LS = LSDD.GetComponent<LevelStorage>();
+        LAC = LACDD.GetComponent<LivesAndCoinsScript>();
     }
 
 
@@ -38,10 +50,6 @@ public class LevelManager : MonoBehaviour
 
     public void UpdateLevels(int levelCleared)
     {
-        GameStorage GS = GSDD.GetComponent<GameStorage>();
-        LevelStorage LS = LSDD.GetComponent<LevelStorage>();
-        LivesAndCoinsScript LAC = LACDD.GetComponent<LivesAndCoinsScript>();
-
         UI2 = GameObject.Find("UI2");
         UI_Timer _Timer = UI2.GetComponent<UI_Timer>();
 
@@ -56,11 +64,20 @@ public class LevelManager : MonoBehaviour
         lDL.clearTime = _Timer.Timer;
 
         LS.levelDataDictionary[levelReached] = lDL;
+        Debug.Log(LS.levelDataDictionary);
 
         GS.SaveGame();
         LS.SaveLevel();
 
-        AnalyticsRecorder AR = ADD.GetComponent<AnalyticsRecorder>();
         AR.RecordLevelComplete(levelCleared, _Timer.Timer, LAC.Deaths);
+    }
+
+    void OnEnable()
+	{
+		Application.quitting += QGBlock;
+	}
+    void QGBlock()
+    {
+        AR.RecordQuitGame(levelReached, GS.totalPlayTime);
     }
 }

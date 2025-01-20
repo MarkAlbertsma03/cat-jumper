@@ -5,7 +5,7 @@ using UnityEngine.Analytics;
 public class AnalyticsRecorder : MonoBehaviour
 {
     private float poll_time;
-    private float poll_interval = 10f;
+    private float poll_interval = 5f;
 
     void Start()
     {
@@ -38,5 +38,15 @@ public class AnalyticsRecorder : MonoBehaviour
             deaths = deaths
         };
         AnalyticsService.Instance.RecordEvent(LC);
+    }
+
+    public void RecordQuitGame(int levelReached, float totalPlayTime)
+    {
+        QuitGame QG = new QuitGame
+        {
+            userLevel = levelReached,
+            time = totalPlayTime
+        };
+        AnalyticsService.Instance.RecordEvent(QG);
     }
 }

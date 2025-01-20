@@ -53,3 +53,13 @@ public class OnDeath : Unity.Services.Analytics.Event
 	public float time { set { SetParameter("time", value); } }
 	public string position { set { SetParameter("position", value); } }
 }
+
+public class QuitGame : Unity.Services.Analytics.Event
+{
+	public QuitGame() : base("QuitGame")
+	{
+	}
+
+	public int userLevel { set { SetParameter("userLevel", value); } }
+	public float time { set { SetParameter("time", value); } }
+}
