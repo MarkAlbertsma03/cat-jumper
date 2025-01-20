@@ -17,5 +17,13 @@ public class LevelData
 public class levelDataList
 {
     public int coins {get;set;}
-    public float clearTime {get;set;}   
+    public float clearTime {get;set;}
+
+    public levelDataList Copy()
+    {
+        levelDataList copy_lDL = new levelDataList();
+        copy_lDL.coins = coins;
+        copy_lDL.clearTime = clearTime;
+        return copy_lDL;
+    }
 }

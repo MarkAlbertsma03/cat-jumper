@@ -6,33 +6,31 @@ public class GameStorage : MonoBehaviour
 
     public GameObject LMDD;
 
-    public void SaveGame()
-    {
-        SaveSystem.SaveGame(this);
-    }
-
-    public void LoadGame()
-    {
-        GameData data = SaveSystem.LoadGame();
-
-        levelReached = data.levelReached;
-        totalPlayTime = data.totalPlayTime;
-    }
-
     void Start()
     {
         LMDD = GameObject.Find("LevelManagerDD");
+        LoadGame();
+        LevelManager LM = LMDD.GetComponent<LevelManager>();
+        LM.levelReached = levelReached;
     }
 
     void Update()
     {
         totalPlayTime += Time.deltaTime;
+    }
 
-        if (Input.GetKeyDown(KeyCode.M))
+    public void SaveGame()
+    {
+        SaveSystem.SaveGame(this);
+    }
+    
+    public void LoadGame()
+    {
+        GameData data = SaveSystem.LoadGame();
+        if (data != null)
         {
-            LoadGame();
-            LevelManager LM = LMDD.GetComponent<LevelManager>();
-            LM.levelReached = levelReached;
+            levelReached = data.levelReached;
+            totalPlayTime = data.totalPlayTime;
         }
     }
 }

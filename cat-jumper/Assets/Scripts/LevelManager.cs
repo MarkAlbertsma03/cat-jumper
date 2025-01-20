@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class LevelManager : MonoBehaviour
@@ -28,7 +29,6 @@ public class LevelManager : MonoBehaviour
         DontDestroyOnLoad(this.gameObject);
     }
 
-    
     void Start()
     {
         ADD = GameObject.Find("AnalyticsDD");
@@ -59,11 +59,19 @@ public class LevelManager : MonoBehaviour
             GS.levelReached = levelReached;
         }
 
-        levelDataList lDL = new levelDataList();
-        lDL.coins = LAC.TotalCoins;
-        lDL.clearTime = _Timer.Timer;
+        levelDataList old_lDL = LS.levelDataDictionary[levelCleared];
+        levelDataList lDL = old_lDL.Copy();
 
-        LS.levelDataDictionary[levelReached] = lDL;
+        if (LAC.TotalCoins > old_lDL.coins)
+        {
+            lDL.coins = old_lDL.coins;
+        }
+        if (_Timer.Timer < old_lDL.clearTime)
+        {
+            lDL.clearTime = old_lDL.clearTime;
+        }
+
+        LS.levelDataDictionary[levelCleared] = lDL;
         Debug.Log(LS.levelDataDictionary);
 
         GS.SaveGame();
@@ -71,6 +79,7 @@ public class LevelManager : MonoBehaviour
 
         AR.RecordLevelComplete(levelCleared, _Timer.Timer, LAC.Deaths);
     }
+
 
     void OnEnable()
 	{
