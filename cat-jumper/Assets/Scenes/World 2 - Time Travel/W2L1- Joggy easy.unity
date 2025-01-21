@@ -9155,6 +9155,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: sign
       objectReference: {fileID: 0}
+    - target: {fileID: 1935027379240527638, guid: 147d32286f37d6544bf961365d396761, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4650097755081882238, guid: 147d32286f37d6544bf961365d396761, type: 3}
       propertyPath: m_text
       value: Seems like the gate is closed. Maybe it was open in another time; press
@@ -9162,11 +9166,39 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4650097755081882238, guid: 147d32286f37d6544bf961365d396761, type: 3}
       propertyPath: m_fontSize
-      value: 37.66
+      value: 40
+      objectReference: {fileID: 0}
+    - target: {fileID: 4650097755081882238, guid: 147d32286f37d6544bf961365d396761, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 91fdd617c238fd74997afc0fc664ffaa, type: 2}
+    - target: {fileID: 4650097755081882238, guid: 147d32286f37d6544bf961365d396761, type: 3}
+      propertyPath: m_fontColor.b
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4650097755081882238, guid: 147d32286f37d6544bf961365d396761, type: 3}
+      propertyPath: m_fontColor.g
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4650097755081882238, guid: 147d32286f37d6544bf961365d396761, type: 3}
+      propertyPath: m_fontColor.r
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4650097755081882238, guid: 147d32286f37d6544bf961365d396761, type: 3}
       propertyPath: m_fontSizeBase
-      value: 37.66
+      value: 40
+      objectReference: {fileID: 0}
+    - target: {fileID: 4650097755081882238, guid: 147d32286f37d6544bf961365d396761, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: -3114635107017529372, guid: 91fdd617c238fd74997afc0fc664ffaa, type: 2}
+    - target: {fileID: 4650097755081882238, guid: 147d32286f37d6544bf961365d396761, type: 3}
+      propertyPath: m_fontColor32.rgba
+      value: 4278190080
+      objectReference: {fileID: 0}
+    - target: {fileID: 4650097755081882238, guid: 147d32286f37d6544bf961365d396761, type: 3}
+      propertyPath: m_hasFontAssetChanged
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -17693,11 +17725,6 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 4495047531355142249, guid: 8deb0e8f59fc82648bfbcf8af5e428a4, type: 3}
   m_PrefabInstance: {fileID: 795368915}
-  m_PrefabAsset: {fileID: 0}
---- !u!4 &796652888 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 1265873830157041068, guid: 147d32286f37d6544bf961365d396761, type: 3}
-  m_PrefabInstance: {fileID: 1553561286}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &797274653
 PrefabInstance:
@@ -32582,7 +32609,6 @@ Transform:
   - {fileID: 1977701599}
   - {fileID: 1610559317}
   - {fileID: 537911412}
-  - {fileID: 796652888}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1502547695
@@ -33701,76 +33727,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 9001071913992018462, guid: a9b59e8b38bc2cf4481077367420f552, type: 3}
   m_PrefabInstance: {fileID: 1551563450}
   m_PrefabAsset: {fileID: 0}
---- !u!1001 &1553561286
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 1490397961}
-    m_Modifications:
-    - target: {fileID: 1265873830157041068, guid: 147d32286f37d6544bf961365d396761, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -6.46
-      objectReference: {fileID: 0}
-    - target: {fileID: 1265873830157041068, guid: 147d32286f37d6544bf961365d396761, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 1265873830157041068, guid: 147d32286f37d6544bf961365d396761, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 1.62
-      objectReference: {fileID: 0}
-    - target: {fileID: 1265873830157041068, guid: 147d32286f37d6544bf961365d396761, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: -0.00000035762784
-      objectReference: {fileID: 0}
-    - target: {fileID: 1265873830157041068, guid: 147d32286f37d6544bf961365d396761, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1265873830157041068, guid: 147d32286f37d6544bf961365d396761, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 1265873830157041068, guid: 147d32286f37d6544bf961365d396761, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1265873830157041068, guid: 147d32286f37d6544bf961365d396761, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1265873830157041068, guid: 147d32286f37d6544bf961365d396761, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 180
-      objectReference: {fileID: 0}
-    - target: {fileID: 1265873830157041068, guid: 147d32286f37d6544bf961365d396761, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1935027379240527638, guid: 147d32286f37d6544bf961365d396761, type: 3}
-      propertyPath: m_Name
-      value: sign
-      objectReference: {fileID: 0}
-    - target: {fileID: 4650097755081882238, guid: 147d32286f37d6544bf961365d396761, type: 3}
-      propertyPath: m_text
-      value: Oh no! The gate is only opened partially here! Try squishing yourself
-        underneath the gate with "SHIFT".
-      objectReference: {fileID: 0}
-    - target: {fileID: 4650097755081882238, guid: 147d32286f37d6544bf961365d396761, type: 3}
-      propertyPath: m_fontSize
-      value: 38.55
-      objectReference: {fileID: 0}
-    - target: {fileID: 4650097755081882238, guid: 147d32286f37d6544bf961365d396761, type: 3}
-      propertyPath: m_fontSizeBase
-      value: 38.55
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 147d32286f37d6544bf961365d396761, type: 3}
 --- !u!4 &1558699929 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 3386741064516760357, guid: 4b10bc8181354e7479a1a9c9c36b786d, type: 3}
