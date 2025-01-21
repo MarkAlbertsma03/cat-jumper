@@ -4768,54 +4768,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: f534b3edee5e8444880d48ec8ac3cb6c, type: 3}
---- !u!1 &258247772
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 258247774}
-  - component: {fileID: 258247773}
-  m_Layer: 0
-  m_Name: LivesAndCoinsDD
-  m_TagString: LAC
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &258247773
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 258247772}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0950953acffe61f4fa5886f03c98f9d1, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  NumCoins: 1
-  NumLives: 9
-  TotalCoins: 0
-  Deaths: 0
---- !u!4 &258247774
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 258247772}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 874.94495, y: 296.29193, z: 482.8003}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &259851465
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -17308,60 +17260,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: f534b3edee5e8444880d48ec8ac3cb6c, type: 3}
---- !u!1 &776350155
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 776350157}
-  - component: {fileID: 776350156}
-  m_Layer: 0
-  m_Name: LevelManagerDD
-  m_TagString: LM
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &776350156
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 776350155}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0e178a8b506f7c948ada1ae585fbb03d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  levelReached: 1
-  ADD: {fileID: 0}
-  GSDD: {fileID: 0}
-  LSDD: {fileID: 0}
-  LACDD: {fileID: 0}
-  AR: {fileID: 0}
-  GS: {fileID: 0}
-  LS: {fileID: 0}
-  LAC: {fileID: 0}
-  UI2: {fileID: 0}
---- !u!4 &776350157
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 776350155}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 63.38705, y: 3.8348355, z: 3.122618}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &776958160
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -48734,5 +48632,3 @@ SceneRoots:
   - {fileID: 1537724176}
   - {fileID: 1650509727}
   - {fileID: 44570113}
-  - {fileID: 258247774}
-  - {fileID: 776350157}
