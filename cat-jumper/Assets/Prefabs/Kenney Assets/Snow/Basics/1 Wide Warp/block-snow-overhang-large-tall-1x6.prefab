@@ -1,6 +1,6 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
---- !u!1 &600754691017236095
+--- !u!1 &3753808442829553473
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -8,8 +8,8 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 7015300820153302695}
-  - component: {fileID: 2709496379722535703}
+  - component: {fileID: 862323019503007257}
+  - component: {fileID: 2044667200479412147}
   m_Layer: 3
   m_Name: 2DCollider
   m_TagString: Obstacle
@@ -17,28 +17,28 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!4 &7015300820153302695
+--- !u!4 &862323019503007257
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 600754691017236095}
+  m_GameObject: {fileID: 3753808442829553473}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.000000037748947, y: -0, z: -0, w: 1}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 1
+  m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1266478563368948350}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!64 &2709496379722535703
+--- !u!64 &2044667200479412147
 MeshCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 600754691017236095}
+  m_GameObject: {fileID: 3753808442829553473}
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -53,7 +53,7 @@ MeshCollider:
   serializedVersion: 5
   m_Convex: 0
   m_CookingOptions: 30
-  m_Mesh: {fileID: -8309146940502521670, guid: 5cee1bbccfbe7dd4e87deb176c56b9af, type: 3}
+  m_Mesh: {fileID: -8309146940502521670, guid: 4017372806df21e4c9861c00648b62f6, type: 3}
 --- !u!1 &3855304077002081541
 GameObject:
   m_ObjectHideFlags: 0
@@ -65,7 +65,7 @@ GameObject:
   - component: {fileID: 1266478563368948350}
   - component: {fileID: 2749104204990580057}
   - component: {fileID: 1016350592443493861}
-  - component: {fileID: 959630128314864570}
+  - component: {fileID: -1289540920673894047}
   m_Layer: 3
   m_Name: block-snow-overhang-large-tall-1x6
   m_TagString: Untagged
@@ -81,12 +81,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3855304077002081541}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.000000037748947, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -13.482403, y: 45.06797, z: 21.136337}
-  m_LocalScale: {x: 0.005, y: 0.005, z: 0.005}
+  m_LocalRotation: {x: -0.000000037748947, y: 0, z: -0, w: 1}
+  m_LocalPosition: {x: 40, y: 0, z: 4}
+  m_LocalScale: {x: 0.5, y: 0.5, z: 0.5}
   m_ConstrainProportionsScale: 1
   m_Children:
-  - {fileID: 7015300820153302695}
+  - {fileID: 862323019503007257}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!33 &2749104204990580057
@@ -96,7 +96,7 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3855304077002081541}
-  m_Mesh: {fileID: -8309146940502521670, guid: 5cee1bbccfbe7dd4e87deb176c56b9af, type: 3}
+  m_Mesh: {fileID: -8309146940502521670, guid: 4017372806df21e4c9861c00648b62f6, type: 3}
 --- !u!23 &1016350592443493861
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -120,7 +120,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 4108336055550980923, guid: 5cee1bbccfbe7dd4e87deb176c56b9af, type: 3}
+  - {fileID: 4108336055550980923, guid: 4017372806df21e4c9861c00648b62f6, type: 3}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -142,7 +142,7 @@ MeshRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &959630128314864570
+--- !u!65 &-1289540920673894047
 BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -161,5 +161,5 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 208.2125, y: 1200, z: 208.2125}
-  m_Center: {x: 0, y: -400.00018, z: 2.842171e-12}
+  m_Size: {x: 2.082125, y: 12, z: 2.082125}
+  m_Center: {x: 0, y: -4, z: 0}

@@ -7,8 +7,13 @@ public class Paused : MonoBehaviour
     public GameObject PauseMenu;
     public GameObject ControlsMenu;
     public GameObject InGameUI;
-    private UI_Timer UI_Timer;
-    // Update is called once per frame
+    
+    void Start()
+    {
+        Cursor.lockState = CursorLockMode.Locked;
+        Cursor.visible = false; 
+    }
+    
     void Update()
     {
         if (Input.GetKeyDown(KeyCode.Escape))
@@ -19,6 +24,8 @@ public class Paused : MonoBehaviour
                 PausedState.SetActive(false);
                 PauseMenu.SetActive(false);
                 ControlsMenu.SetActive(false);
+                Cursor.lockState = CursorLockMode.Locked;
+                Cursor.visible = false; 
             }
             else if (!PausedState.activeSelf)
             {
@@ -26,6 +33,8 @@ public class Paused : MonoBehaviour
                 PausedState.SetActive(true);
                 PauseMenu.SetActive(true);
                 ControlsMenu.SetActive(false);
+                Cursor.lockState = CursorLockMode.None;
+                Cursor.visible = true; 
             }
         }
     }

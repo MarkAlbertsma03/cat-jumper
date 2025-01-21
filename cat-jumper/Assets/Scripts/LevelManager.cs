@@ -1,11 +1,11 @@
 using System.Collections.Generic;
 using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class LevelManager : MonoBehaviour
 {
     public int levelReached = 1;
-    
     // public GameObject ADD;
     // public GameObject GSDD;
     // public GameObject LSDD;
@@ -17,6 +17,9 @@ public class LevelManager : MonoBehaviour
     // public LivesAndCoinsScript LAC;
 
     // public GameObject UI2;
+    public bool levelEverEntered = false;
+
+    public GameObject MM;
 
     void Awake()
     {
@@ -88,5 +91,20 @@ public class LevelManager : MonoBehaviour
     void QGBlock()
     {
         // AR.RecordQuitGame(levelReached, GS.totalPlayTime);
+    }
+
+    void OnEnable()
+    {
+        SceneManager.sceneLoaded += OnSceneLoad;
+    }
+
+    void OnSceneLoad(Scene scene, LoadSceneMode loadSceneMode)
+    {
+        if (scene.buildIndex == 0 && levelEverEntered)
+        {
+            MM = GameObject.Find("MainMenu");
+            MainMenu mainMenu = MM.GetComponent<MainMenu>();
+            mainMenu.OpenLevels();  
+        }
     }
 }
