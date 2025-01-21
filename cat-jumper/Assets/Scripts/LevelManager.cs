@@ -1,8 +1,13 @@
+using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class LevelManager : MonoBehaviour
 {
     public int levelReached = 1;
+    public bool levelEverEntered = false;
+
+    public GameObject MM;
 
     void Awake()
     {
@@ -25,6 +30,21 @@ public class LevelManager : MonoBehaviour
         if (levelCleared == levelReached)
         {
             levelReached++;
+        }
+    }
+
+    void OnEnable()
+    {
+        SceneManager.sceneLoaded += OnSceneLoad;
+    }
+
+    void OnSceneLoad(Scene scene, LoadSceneMode loadSceneMode)
+    {
+        if (scene.buildIndex == 0 && levelEverEntered)
+        {
+            MM = GameObject.Find("MainMenu");
+            MainMenu mainMenu = MM.GetComponent<MainMenu>();
+            mainMenu.OpenLevels();  
         }
     }
 }

@@ -10,11 +10,11 @@ public class PlayerMovement : MonoBehaviour
     // Constants for player movement
     private float speed = 5f; // Player speed
     private float gravity = -30f; // Gravity constant
-    private float jumpHeight = 2.2f; // Height for jumping
+    private float jumpHeight = 2.5f; // Height for jumping
     private float smoothTurningTime = 0.1f; // Time it takes for the player to turn in a different direction
     private Vector3 scaleSquished = new Vector3(1.5f, 0.5f, 1.5f); // Player scale when squished
     float playerVelocity; // Player speed (used for turn around calculations)
-    Vector3 velocity;
+    public Vector3 velocity;
     
     // Game objects
     public CharacterController controller; // Player controller
@@ -46,11 +46,17 @@ public class PlayerMovement : MonoBehaviour
     public bool IsDead = false;
     bool isSquished;
 
+    public GameObject KT;
+    public TransitionScript TS;
+    
+    public LayerMask noFallMask;
 
     // Initialisation
     void Start()
     {
         LACDD = GameObject.Find("LivesAndCoinsDD");
+        KT = GameObject.Find("KT");
+        TS = KT.GetComponent<TransitionScript>();
         Debug.Log("PlayerMovement Initialisation");
     }
     
@@ -157,18 +163,29 @@ public class PlayerMovement : MonoBehaviour
         {
             velocity.y = -30f;
         }
+        
+        if (velocity.y > 8.5f)
+		{
+            velocity.y = 8.5f;
+		}
+		
         controller.Move(velocity * Time.deltaTime);
     }
 
     private IEnumerator KillRoutine(float waitTime)
     {
-        if (IsDead){
+        if (IsDead)
+        {
         LivesAndCoinsScript LAC = LACDD.GetComponent<LivesAndCoinsScript>();
         LAC.LoseLife();
         speed = 0f;
+
+        TS.StartCoroutine(TS.LevelEnd());
         yield return new WaitForSeconds(waitTime);
+
         int currentScene = SceneManager.GetActiveScene().buildIndex;
         SceneManager.LoadScene(currentScene);
+
         speed = 5f;
         IsDead = false;
         }
@@ -180,5 +197,13 @@ public class PlayerMovement : MonoBehaviour
                 Physics.Raycast(groundCheck2.position, Vector3.down, groundDistance, groundMask) ||
                 Physics.Raycast(groundCheck3.position, Vector3.down, groundDistance, groundMask) ||
                 Physics.Raycast(groundCheck4.position, Vector3.down, groundDistance, groundMask);
+    }
+    
+    public bool IsOnNoFallMask()
+    {
+        return Physics.Raycast(groundCheck1.position, Vector3.down, groundDistance, noFallMask) ||
+            Physics.Raycast(groundCheck2.position, Vector3.down, groundDistance, noFallMask) ||
+            Physics.Raycast(groundCheck3.position, Vector3.down, groundDistance, noFallMask) ||
+            Physics.Raycast(groundCheck4.position, Vector3.down, groundDistance, noFallMask);
     }
 }
