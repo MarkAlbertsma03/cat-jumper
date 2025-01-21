@@ -169,7 +169,7 @@ MonoBehaviour:
   TS: {fileID: 0}
   noFallMask:
     serializedVersion: 2
-    m_Bits: 1024
+    m_Bits: 0
 --- !u!114 &8489987668449824949
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -503,8 +503,8 @@ AudioSource:
   m_Enabled: 1
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
-  m_audioClip: {fileID: 8300000, guid: 66dfaa33aebffc046bb3128118261c92, type: 3}
-  m_Resource: {fileID: 8300000, guid: 66dfaa33aebffc046bb3128118261c92, type: 3}
+  m_audioClip: {fileID: 8300000, guid: f6db4ddac1338c940a6d9cc2b04668bb, type: 3}
+  m_Resource: {fileID: 8300000, guid: f6db4ddac1338c940a6d9cc2b04668bb, type: 3}
   m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
