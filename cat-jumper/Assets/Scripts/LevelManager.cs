@@ -6,17 +6,17 @@ public class LevelManager : MonoBehaviour
 {
     public int levelReached = 1;
     
-    public GameObject ADD;
-    public GameObject GSDD;
-    public GameObject LSDD;
-    public GameObject LACDD;
+    // public GameObject ADD;
+    // public GameObject GSDD;
+    // public GameObject LSDD;
+    // public GameObject LACDD;
 
-    public AnalyticsRecorder AR;
-    public GameStorage GS;
-    public LevelStorage LS;
-    public LivesAndCoinsScript LAC;
+    // public AnalyticsRecorder AR;
+    // public GameStorage GS;
+    // public LevelStorage LS;
+    // public LivesAndCoinsScript LAC;
 
-    public GameObject UI2;
+    // public GameObject UI2;
 
     void Awake()
     {
@@ -31,15 +31,15 @@ public class LevelManager : MonoBehaviour
 
     void Start()
     {
-        ADD = GameObject.Find("AnalyticsDD");
-        GSDD = ADD.transform.GetChild(0).gameObject;
-        LSDD = ADD.transform.GetChild(1).gameObject;
-        LACDD = GameObject.Find("LivesAndCoinsDD");
+        // ADD = GameObject.Find("AnalyticsDD");
+        // GSDD = ADD.transform.GetChild(0).gameObject;
+        // LSDD = ADD.transform.GetChild(1).gameObject;
+        // LACDD = GameObject.Find("LivesAndCoinsDD");
 
-        AR = ADD.GetComponent<AnalyticsRecorder>();
-        GS = GSDD.GetComponent<GameStorage>(); 
-        LS = LSDD.GetComponent<LevelStorage>();
-        LAC = LACDD.GetComponent<LivesAndCoinsScript>();
+        // AR = ADD.GetComponent<AnalyticsRecorder>();
+        // GS = GSDD.GetComponent<GameStorage>(); 
+        // LS = LSDD.GetComponent<LevelStorage>();
+        // LAC = LACDD.GetComponent<LivesAndCoinsScript>();
     }
 
 
@@ -50,34 +50,34 @@ public class LevelManager : MonoBehaviour
 
     public void UpdateLevels(int levelCleared)
     {
-        UI2 = GameObject.Find("UI2");
-        UI_Timer _Timer = UI2.GetComponent<UI_Timer>();
+        // UI2 = GameObject.Find("UI2");
+        // UI_Timer _Timer = UI2.GetComponent<UI_Timer>();
 
-        if (levelCleared == levelReached)
-        {
-            levelReached++;
-            GS.levelReached = levelReached;
-        }
+        // if (levelCleared == levelReached)
+        // {
+        //     levelReached++;
+        //     GS.levelReached = levelReached;
+        // }
 
-        levelDataList old_lDL = LS.levelDataDictionary[levelCleared];
-        levelDataList lDL = old_lDL.Copy();
+        // levelDataList old_lDL = LS.levelDataDictionary[levelCleared];
+        // levelDataList lDL = old_lDL.Copy();
 
-        if (LAC.TotalCoins > old_lDL.coins)
-        {
-            lDL.coins = old_lDL.coins;
-        }
-        if (_Timer.Timer < old_lDL.clearTime)
-        {
-            lDL.clearTime = old_lDL.clearTime;
-        }
+        // if (LAC.TotalCoins > old_lDL.coins)
+        // {
+        //     lDL.coins = old_lDL.coins;
+        // }
+        // if (_Timer.Timer < old_lDL.clearTime)
+        // {
+        //     lDL.clearTime = old_lDL.clearTime;
+        // }
 
-        LS.levelDataDictionary[levelCleared] = lDL;
-        Debug.Log(LS.levelDataDictionary);
+        // LS.levelDataDictionary[levelCleared] = lDL;
+        // Debug.Log(LS.levelDataDictionary);
 
-        GS.SaveGame();
-        LS.SaveLevel();
+        // GS.SaveGame();
+        // LS.SaveLevel();
 
-        AR.RecordLevelComplete(levelCleared, _Timer.Timer, LAC.Deaths);
+        //AR.RecordLevelComplete(levelCleared, _Timer.Timer, LAC.Deaths);
     }
 
 
@@ -87,6 +87,6 @@ public class LevelManager : MonoBehaviour
 	}
     void QGBlock()
     {
-        AR.RecordQuitGame(levelReached, GS.totalPlayTime);
+        // AR.RecordQuitGame(levelReached, GS.totalPlayTime);
     }
 }
