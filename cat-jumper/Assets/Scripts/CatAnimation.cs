@@ -1,10 +1,11 @@
 using System;
 using UnityEngine;
 
-public class Animation : MonoBehaviour
+public class CatAnimation : MonoBehaviour
 {
     Animator animator;
     public PlayerMovement mov;
+    
     void Start()
     {
         animator = GetComponent<Animator>();
@@ -39,7 +40,7 @@ public class Animation : MonoBehaviour
         }
         
         
-        if (mov.velocity.y < -10f)
+        if (mov.velocity.y < -10f && !mov.IsOnNoFallMask())
         {
             animator.SetBool("IsFalling", true);
         }

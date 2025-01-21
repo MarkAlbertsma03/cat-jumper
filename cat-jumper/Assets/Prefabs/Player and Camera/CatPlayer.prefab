@@ -167,6 +167,9 @@ MonoBehaviour:
   IsDead: 0
   KT: {fileID: 0}
   TS: {fileID: 0}
+  noFallMask:
+    serializedVersion: 2
+    m_Bits: 1024
 --- !u!114 &8489987668449824949
 MonoBehaviour:
   m_ObjectHideFlags: 0

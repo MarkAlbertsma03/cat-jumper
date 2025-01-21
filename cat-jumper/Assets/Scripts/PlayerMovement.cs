@@ -48,6 +48,8 @@ public class PlayerMovement : MonoBehaviour
 
     public GameObject KT;
     public TransitionScript TS;
+    
+    public LayerMask noFallMask;
 
     // Initialisation
     void Start()
@@ -195,5 +197,13 @@ public class PlayerMovement : MonoBehaviour
                 Physics.Raycast(groundCheck2.position, Vector3.down, groundDistance, groundMask) ||
                 Physics.Raycast(groundCheck3.position, Vector3.down, groundDistance, groundMask) ||
                 Physics.Raycast(groundCheck4.position, Vector3.down, groundDistance, groundMask);
+    }
+    
+    public bool IsOnNoFallMask()
+    {
+        return Physics.Raycast(groundCheck1.position, Vector3.down, groundDistance, noFallMask) ||
+            Physics.Raycast(groundCheck2.position, Vector3.down, groundDistance, noFallMask) ||
+            Physics.Raycast(groundCheck3.position, Vector3.down, groundDistance, noFallMask) ||
+            Physics.Raycast(groundCheck4.position, Vector3.down, groundDistance, noFallMask);
     }
 }
