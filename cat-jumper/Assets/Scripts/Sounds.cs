@@ -24,7 +24,7 @@ public class Sounds : MonoBehaviour
             AudioWalking.Stop();
         }
 
-        if (Input.GetButtonDown("Jump") && !AudioJumping.isPlaying)
+        if (Input.GetButtonDown("Jump") && mov.IsGrounded() && !AudioJumping.isPlaying)
         {
             AudioJumping.Play();
         }

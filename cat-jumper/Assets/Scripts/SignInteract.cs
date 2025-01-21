@@ -44,7 +44,7 @@ public class SignInteract : MonoBehaviour
         }
         else if (distance >= 1f || (Input.GetKeyDown(KeyCode.R) && textbox.activeSelf))
         {
-            Debug.Log("Sign is not active");
+            // Debug.Log("Sign is not active");
             textbox.SetActive(false);
         }
     }
