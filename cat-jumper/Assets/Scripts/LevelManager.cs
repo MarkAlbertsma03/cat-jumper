@@ -2,7 +2,6 @@ using System.Collections.Generic;
 using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.SceneManagement;
-using System.Collections.Generic;
 
 public class LevelManager : MonoBehaviour
 {
@@ -14,12 +13,11 @@ public class LevelManager : MonoBehaviour
     public GameObject LACDD;
     public GameObject UI2;
 	
-    public AnalyticsRecorder AR;
-    public GameStorage GS;
-    public LevelStorage LS;
-    public LivesAndCoinsScript LAC;
+    private AnalyticsRecorder AR;
+    private GameStorage GS;
+    private LevelStorage LS;
+    private LivesAndCoinsScript LAC;
 	
-    // public GameObject UI2;	
     public bool levelEverEntered = false;
     public GameObject MM;
 
@@ -64,25 +62,33 @@ public class LevelManager : MonoBehaviour
             GS.levelReached = levelReached;
         }
 
+        GS.coins = LAC.NumCoins;
+        GS.lives = LAC.NumLives;
+        GS.SaveGame();
+
         levelDataList old_lDL = LS.levelDataDictionary[levelCleared];
         levelDataList lDL = old_lDL.Copy();
 
         if (LAC.TotalCoins > old_lDL.coins)
         {
-            lDL.coins = old_lDL.coins;
+            lDL.coins = LAC.TotalCoins;
         }
         if (_Timer.Timer < old_lDL.clearTime)
         {
-            lDL.clearTime = old_lDL.clearTime;
+            lDL.clearTime = _Timer.Timer;
+        }
+        if (LAC.Deaths < old_lDL.deaths)
+        {
+            lDL.deaths = LAC.Deaths;
         }
 
         LS.levelDataDictionary[levelCleared] = lDL;
-        Debug.Log(LS.levelDataDictionary);
-
-        GS.SaveGame();
         LS.SaveLevel();
 
         AR.RecordLevelComplete(levelCleared, _Timer.Timer, LAC.Deaths);
+
+        LAC.TotalCoins = 0;
+        LAC.Deaths = 0;
     }
 
 

@@ -3,15 +3,24 @@ public class GameStorage : MonoBehaviour
 {
     public int levelReached = 1;
     public float totalPlayTime = 0;
+    public int coins = 0;
+    public int lives = 9;
 
     public GameObject LMDD;
+    public GameObject LACDD;
 
-    void Start()
+    void Awake()
     {
         LMDD = GameObject.Find("LevelManagerDD");
+        LACDD = GameObject.Find("LivesAndCoinsDD");
+        
         LoadGame();
+
         LevelManager LM = LMDD.GetComponent<LevelManager>();
         LM.levelReached = levelReached;
+        LivesAndCoinsScript LAC = LACDD.GetComponent<LivesAndCoinsScript>();
+        LAC.NumCoins = coins;
+        LAC.NumLives = lives;
     }
 
     void Update()
@@ -31,6 +40,8 @@ public class GameStorage : MonoBehaviour
         {
             levelReached = data.levelReached;
             totalPlayTime = data.totalPlayTime;
+            coins = data.coins;
+            lives = data.lives;
         }
     }
 }

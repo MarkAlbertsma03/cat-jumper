@@ -16,7 +16,7 @@ public static class SaveSystem
         GameData data = new GameData(storage);
         formatter.Serialize(stream, data);
         stream.Close();
-        Debug.Log("SAVED");
+        Debug.Log("GAME SAVED");
     }
 
     public static GameData LoadGame()
@@ -28,7 +28,7 @@ public static class SaveSystem
             BinaryFormatter formatter = new BinaryFormatter();
             GameData data = formatter.Deserialize(stream) as GameData;
             stream.Close();
-            Debug.Log("LOADED");
+            Debug.Log("GAME LOADED");
             return data;
         }
         else
@@ -50,7 +50,7 @@ public static class SaveSystem
         LevelData data = new LevelData(storage);
         formatter.Serialize(stream, data);
         stream.Close();
-        Debug.Log("SAVED");
+        Debug.Log("LEVEL SAVED");
     }
 
     public static LevelData LoadLevel()
@@ -62,13 +62,28 @@ public static class SaveSystem
             BinaryFormatter formatter = new BinaryFormatter();
             LevelData data = formatter.Deserialize(stream) as LevelData;
             stream.Close();
-            Debug.Log("LOADED");
+            Debug.Log("LEVEL LOADED");
             return data;
         }
         else
         {
             Debug.LogError("Save file not found in " + path);
             return null;
+        }
+    }
+
+    public static void ResetSaves()
+    {
+        Debug.Log(Application.persistentDataPath);
+        string game_path = Path.Combine(Application.persistentDataPath, "/Data/gamestorage.jmpb");
+        string level_path = Path.Combine(Application.persistentDataPath, "/Data/levelstorage.jmpb");
+        if (File.Exists(game_path))
+        {
+            File.Delete(game_path);
+        }
+        if (File.Exists(level_path))
+        {
+            File.Delete(level_path);
         }
     }
 }

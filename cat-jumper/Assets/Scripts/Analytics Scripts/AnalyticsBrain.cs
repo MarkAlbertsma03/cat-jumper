@@ -54,9 +54,9 @@ public class OnDeath : Unity.Services.Analytics.Event
 	public string position { set { SetParameter("position", value); } }
 }
 
-public class QuitGame : Unity.Services.Analytics.Event
+public class QuitGameEvent : Unity.Services.Analytics.Event
 {
-	public QuitGame() : base("QuitGame")
+	public QuitGameEvent() : base("QuitGame")
 	{
 	}
 

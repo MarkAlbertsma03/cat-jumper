@@ -1,6 +1,7 @@
 using UnityEngine;
 using Unity.Services.Analytics;
 using UnityEngine.Analytics;
+using System;
 
 public class AnalyticsRecorder : MonoBehaviour
 {
@@ -14,19 +15,11 @@ public class AnalyticsRecorder : MonoBehaviour
 
     void Update()
     {
-        // if (Time.time - poll_time >= poll_interval)
-        // {
-        //     float CT = Time.timeSinceLevelLoad;
-        //     PollPosition PP = new PollPosition
-        //     {
-        //         userLevel = 2,
-        //         time = CT,
-        //         position = player.transform.position.ToString()
-        //     };
-        //     poll_time = Time.time;
-        //     Debug.Log("POLLED");
-        //     Debug.Log(CT);
-        // }
+        if (Input.GetKeyDown(KeyCode.P))
+        {
+            Debug.Log("RESET");
+            SaveSystem.ResetSaves();
+        }
     }
 
     public void RecordLevelComplete(int level, float cleartime, int deaths)
@@ -42,7 +35,7 @@ public class AnalyticsRecorder : MonoBehaviour
 
     public void RecordQuitGame(int levelReached, float totalPlayTime)
     {
-        QuitGame QG = new QuitGame
+        QuitGameEvent QG = new QuitGameEvent
         {
             userLevel = levelReached,
             time = totalPlayTime

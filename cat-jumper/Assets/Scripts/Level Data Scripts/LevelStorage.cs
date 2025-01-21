@@ -4,7 +4,7 @@ public class LevelStorage : MonoBehaviour
 {
     public Dictionary<int, levelDataList> levelDataDictionary = new Dictionary<int, levelDataList>();
 
-    void Start()
+    void Awake()
     {
         LoadLevel();
     }
