@@ -4799,8 +4799,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   NumCoins: 1
   NumLives: 9
-  TotalCoins: 0
-  Deaths: 0
 --- !u!4 &258247774
 Transform:
   m_ObjectHideFlags: 0
@@ -17338,15 +17336,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   levelReached: 1
-  ADD: {fileID: 0}
-  GSDD: {fileID: 0}
-  LSDD: {fileID: 0}
-  LACDD: {fileID: 0}
-  AR: {fileID: 0}
-  GS: {fileID: 0}
-  LS: {fileID: 0}
-  LAC: {fileID: 0}
-  UI2: {fileID: 0}
 --- !u!4 &776350157
 Transform:
   m_ObjectHideFlags: 0
