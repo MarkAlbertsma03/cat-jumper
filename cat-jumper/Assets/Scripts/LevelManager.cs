@@ -66,23 +66,23 @@ public class LevelManager : MonoBehaviour
         GS.lives = LAC.NumLives;
         GS.SaveGame();
 
-        levelDataList old_lDL = LS.levelDataDictionary[levelCleared];
+        levelDataList old_lDL = LS.levelDataDictionary[levelCleared - 1];
         levelDataList lDL = old_lDL.Copy();
 
-        if (LAC.TotalCoins > old_lDL.coins)
-        {
-            lDL.coins = LAC.TotalCoins;
-        }
         if (_Timer.Timer < old_lDL.clearTime)
         {
             lDL.clearTime = _Timer.Timer;
+        }
+        if (LAC.TotalCoins > old_lDL.coins)
+        {
+            lDL.coins = LAC.TotalCoins;
         }
         if (LAC.Deaths < old_lDL.deaths)
         {
             lDL.deaths = LAC.Deaths;
         }
 
-        LS.levelDataDictionary[levelCleared] = lDL;
+        LS.levelDataDictionary[levelCleared - 1] = lDL;
         LS.SaveLevel();
 
         AR.RecordLevelComplete(levelCleared, _Timer.Timer, LAC.Deaths);
