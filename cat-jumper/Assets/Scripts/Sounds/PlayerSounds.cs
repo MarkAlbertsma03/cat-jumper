@@ -19,13 +19,13 @@ public class PlayerSounds : MonoBehaviour
     void Update()
     {
         // Play walking sounds
-        if (isWalking() && !walkSound.isPlaying)
+        if (IsWalking() && !walkSound.isPlaying)
         {
             walkSound.Play();
         }
         
         // Stop walking sounds
-        if (!isWalking() && walkSound.isPlaying || !playerMovement.IsGrounded())
+        if (!IsWalking() && walkSound.isPlaying || !playerMovement.IsGrounded())
         {
             walkSound.Stop();
         }
@@ -38,7 +38,7 @@ public class PlayerSounds : MonoBehaviour
         }
     }
 
-    public bool isWalking()
+    public bool IsWalking()
     {
         float xMovement = Input.GetAxisRaw("Horizontal");
         float zMovement = Input.GetAxisRaw("Vertical");
