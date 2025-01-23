@@ -602,7 +602,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 59858b3b9c635bb4fbea4be28d68557f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  mov: {fileID: 3297016209878214092}
+  walkSound: {fileID: 8805072667377849967}
+  jumpSound: {fileID: 0}
+  playerMovement: {fileID: 3297016209878214092}
+  lowestJumpPitch: 0.9
+  highestJumpPitch: 1.1
 --- !u!1 &7909440663831173725
 GameObject:
   m_ObjectHideFlags: 0
