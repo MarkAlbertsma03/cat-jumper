@@ -33,7 +33,7 @@ public static class SaveSystem
         }
         else
         {
-            Debug.LogError("Save file not found in " + path);
+            Debug.Log("Game save file not found in " + path + ": Creating new file...");
             return null;
         }
     }
@@ -67,7 +67,7 @@ public static class SaveSystem
         }
         else
         {
-            Debug.LogError("Save file not found in " + path);
+            Debug.Log("Level save file not found in " + path + ": Creating new file...");
             return null;
         }
     }

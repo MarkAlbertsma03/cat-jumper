@@ -15,7 +15,7 @@ public class AnalyticsRecorder : MonoBehaviour
 
     void Update()
     {
-        if (Input.GetKeyDown(KeyCode.P))
+        if (Input.GetKeyDown(KeyCode.L))
         {
             Debug.Log("RESET");
             SaveSystem.ResetSaves();

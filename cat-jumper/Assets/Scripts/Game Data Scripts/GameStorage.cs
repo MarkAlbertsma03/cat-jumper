@@ -13,14 +13,17 @@ public class GameStorage : MonoBehaviour
     {
         LMDD = GameObject.Find("LevelManagerDD");
         LACDD = GameObject.Find("LivesAndCoinsDD");
-        
-        LoadGame();
-
         LevelManager LM = LMDD.GetComponent<LevelManager>();
-        LM.levelReached = levelReached;
         LivesAndCoinsScript LAC = LACDD.GetComponent<LivesAndCoinsScript>();
-        LAC.NumCoins = coins;
-        LAC.NumLives = lives;
+
+        if (!LM.levelEverEntered)
+        {
+            LoadGame();
+            LM.levelReached = levelReached;
+            LAC.NumCoins = coins;
+            LAC.NumLives = lives;
+        }
+
     }
 
     void Update()

@@ -3,10 +3,17 @@ using UnityEngine;
 public class LevelStorage : MonoBehaviour
 {
     public Dictionary<int, levelDataList> levelDataDictionary = new Dictionary<int, levelDataList>();
+    
+    public GameObject LMDD;
 
     void Awake()
     {
-        LoadLevel();
+        LMDD = GameObject.Find("LevelManagerDD");
+        LevelManager LM = LMDD.GetComponent<LevelManager>();
+        if (!LM.levelEverEntered)
+        {
+            LoadLevel();
+        }
     }
 
     public void SaveLevel()
