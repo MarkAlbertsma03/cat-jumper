@@ -176,18 +176,18 @@ public class PlayerMovement : MonoBehaviour
     {
         if (IsDead)
         {
-        LivesAndCoinsScript LAC = LACDD.GetComponent<LivesAndCoinsScript>();
-        LAC.LoseLife();
-        speed = 0f;
+            LivesAndCoinsScript LAC = LACDD.GetComponent<LivesAndCoinsScript>();
+            LAC.LoseLife();
+            speed = 0f;
 
-        TS.StartCoroutine(TS.LevelEnd());
-        yield return new WaitForSeconds(waitTime);
+            TS.StartCoroutine(TS.LevelEnd());
+            yield return new WaitForSeconds(waitTime);
 
-        int currentScene = SceneManager.GetActiveScene().buildIndex;
-        SceneManager.LoadScene(currentScene);
+            int currentScene = SceneManager.GetActiveScene().buildIndex;
+            SceneManager.LoadScene(currentScene);
 
-        speed = 5f;
-        IsDead = false;
+            speed = 5f;
+            IsDead = false;
         }
     }
 
