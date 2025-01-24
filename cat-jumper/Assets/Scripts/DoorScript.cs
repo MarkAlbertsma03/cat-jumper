@@ -7,6 +7,7 @@ public class DoorScript : MonoBehaviour
     public GameObject LMDD;
     public GameObject KT;
     public TransitionScript TS;
+    public AudioSource finishSound;
 
     void Start()
     {
@@ -26,13 +27,14 @@ public class DoorScript : MonoBehaviour
 
     private IEnumerator LevelClear()
     {
+        finishSound.Play();
         TS.StartCoroutine(TS.LevelEnd());
         
         LevelManager LM = LMDD.GetComponent<LevelManager>();
         int level = SceneManager.GetActiveScene().buildIndex;
         LM.UpdateLevels(level);
 
-        yield return new WaitForSeconds(1);
+        yield return new WaitForSeconds(7);
         SceneManager.LoadScene(0);
     }
 }
