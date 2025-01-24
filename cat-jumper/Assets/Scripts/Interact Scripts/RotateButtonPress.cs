@@ -64,6 +64,7 @@ public class RotateButtonPress : MonoBehaviour
         float timer = 0f;
         float duration = 0.5f;
         rotateSound.Play();
+        
         while (timer <= duration)
         {
             // Pivot.rotation = Quaternion.Slerp(startRotation, endRotation, timer/duration);
@@ -71,6 +72,8 @@ public class RotateButtonPress : MonoBehaviour
             timer += Time.deltaTime;
             yield return null;
         }
+
+        rotateSound.Stop();
         Pivot.rotation = endRotation;
         isRotating = false;
     }
