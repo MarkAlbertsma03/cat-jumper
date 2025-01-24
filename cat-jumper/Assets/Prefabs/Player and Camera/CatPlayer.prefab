@@ -195,7 +195,9 @@ MonoBehaviour:
   CameraManager: {fileID: 0}
   switch2D3D: {fileID: 0}
   persp_switch: {fileID: 0}
-  duration: 0.75
+  duration: 0.65
+  max_size_2d: 22
+  max_size_3d: 6
   canTT: 1
   travelSound: {fileID: 509701502851154196}
 --- !u!82 &509701502851154196
@@ -585,7 +587,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 931505c2cd9247f4b90e40c62a019bb0, type: 2}
+  - {fileID: 2100000, guid: 0042e365cbb01934880db5ee185552a8, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -1125,7 +1127,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 455823ce2c858e741b721dcf968a5557, type: 2}
+  - {fileID: 2100000, guid: 0042e365cbb01934880db5ee185552a8, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
