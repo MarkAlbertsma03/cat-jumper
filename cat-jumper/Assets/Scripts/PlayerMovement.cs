@@ -53,8 +53,6 @@ public class PlayerMovement : MonoBehaviour
 	
 	// Sounds
 	public PlayerSounds playerSounds;
-    private AudioSource squishSound;
-    private AudioSource unsquishSound;
 	
     // Initialisation
     void Start()
@@ -63,9 +61,6 @@ public class PlayerMovement : MonoBehaviour
         KT = GameObject.Find("KT");
         TS = KT.GetComponent<TransitionScript>();
         Debug.Log("PlayerMovement Initialisation");
-        AudioSource[] sounds = GetComponents<AudioSource>();
-        squishSound = sounds[0];
-        unsquishSound = sounds[1];
     }
     
     // Update is called once per frame
@@ -141,8 +136,6 @@ public class PlayerMovement : MonoBehaviour
         controller.height = .2f;
         controller.center = new Vector3(0f, -.2f, 0f);
         hasCeiling = true;
-
-        squishSound.Play();
         
         yield return new WaitForSeconds(.5f);
         
@@ -153,9 +146,6 @@ public class PlayerMovement : MonoBehaviour
         }
         
         yield return new WaitForSeconds(.5f);
-
-        unsquishSound.Play();
-        
         player.transform.localScale = new Vector3(1f, 1f, 1f);
         speed = 5f;
         controller.radius = .16f;
