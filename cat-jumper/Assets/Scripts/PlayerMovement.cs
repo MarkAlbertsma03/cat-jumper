@@ -53,7 +53,7 @@ public class PlayerMovement : MonoBehaviour
 	
 	// Sounds
 	public PlayerSounds playerSounds;
-
+	
     // Initialisation
     void Start()
     {
@@ -186,10 +186,10 @@ public class PlayerMovement : MonoBehaviour
 
             TS.StartCoroutine(TS.LevelEnd());
             yield return new WaitForSeconds(waitTime);
-
+			
             int currentScene = SceneManager.GetActiveScene().buildIndex;
             SceneManager.LoadScene(currentScene);
-
+			
             speed = 5f;
             IsDead = false;
         }

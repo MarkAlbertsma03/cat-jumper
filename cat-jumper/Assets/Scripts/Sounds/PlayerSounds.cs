@@ -7,8 +7,6 @@ public class PlayerSounds : MonoBehaviour
     private AudioSource jumpSound;
     private AudioSource deathSound;
     public PlayerMovement playerMovement;
-    public float lowestJumpPitch;
-    public float highestJumpPitch;
     
     void Start()
     {
@@ -35,13 +33,14 @@ public class PlayerSounds : MonoBehaviour
         // Play jump sound with variation
         if (Input.GetButtonDown("Jump") && playerMovement.IsGrounded() && !jumpSound.isPlaying)
         {
-            jumpSound.pitch = UnityEngine.Random.Range(lowestJumpPitch, highestJumpPitch);
+            jumpSound.pitch = UnityEngine.Random.Range(.9f, 1.1f);
             jumpSound.Play();
         }
     }
 
     public void PlayDeathSound()
     {
+	deathSound.pitch = UnityEngine.Random.Range(.7f, .9f);
         deathSound.Play();
     }
 
