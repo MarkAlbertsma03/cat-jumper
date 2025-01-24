@@ -11041,18 +11041,6 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 8484288276850430224, guid: 4b10bc8181354e7479a1a9c9c36b786d, type: 3}
   m_PrefabInstance: {fileID: 636558711}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &558346638
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 558346635}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a7bda08e78846f84196a346b7307ac22, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!1 &559746291
 GameObject:
   m_ObjectHideFlags: 0
@@ -12612,14 +12600,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Camera Manager
       objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 598811115910758721, guid: 4b10bc8181354e7479a1a9c9c36b786d, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 8484288276850430224, guid: 4b10bc8181354e7479a1a9c9c36b786d, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 558346638}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 4b10bc8181354e7479a1a9c9c36b786d, type: 3}
 --- !u!20 &636558712 stripped
 Camera:
