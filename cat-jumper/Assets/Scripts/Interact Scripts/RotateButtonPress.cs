@@ -12,6 +12,8 @@ public class RotateButtonPress : MonoBehaviour
     public CinemachineCamera Camera3D;
     private GameObject RotateObject;
     private Vector3 press = new Vector3(0f,-0.15f,0f);
+
+    public AudioSource rotateSound;
     
     void Start()
     {
@@ -61,6 +63,8 @@ public class RotateButtonPress : MonoBehaviour
         Quaternion endRotation = startRotation*Quaternion.Euler(0, 0, 90);
         float timer = 0f;
         float duration = 0.5f;
+        rotateSound.Play();
+        
         while (timer <= duration)
         {
             // Pivot.rotation = Quaternion.Slerp(startRotation, endRotation, timer/duration);
@@ -68,6 +72,8 @@ public class RotateButtonPress : MonoBehaviour
             timer += Time.deltaTime;
             yield return null;
         }
+
+        rotateSound.Stop();
         Pivot.rotation = endRotation;
         isRotating = false;
     }

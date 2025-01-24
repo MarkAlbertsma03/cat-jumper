@@ -34,7 +34,7 @@ public class DoorScript : MonoBehaviour
         int level = SceneManager.GetActiveScene().buildIndex;
         LM.UpdateLevels(level);
 
-        yield return new WaitForSeconds(7);
+        yield return new WaitForSeconds(2.5f);
         SceneManager.LoadScene(0);
     }
 }
