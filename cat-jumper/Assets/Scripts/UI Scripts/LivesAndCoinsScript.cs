@@ -7,7 +7,11 @@ public class LivesAndCoinsScript : MonoBehaviour
 {
     public int NumCoins = 0;
     public int NumLives = 9;
+    public int Deaths = 0;
+    public bool gameOver = false;
     
+    public GameObject LMDD;
+
     void Awake()
     {
         GameObject[] objs = GameObject.FindGameObjectsWithTag("LAC");
@@ -18,7 +22,12 @@ public class LivesAndCoinsScript : MonoBehaviour
         }
         DontDestroyOnLoad(this.gameObject);
     }
-  
+
+    void Start()
+    {
+        LMDD = GameObject.Find("LevelManagerDD");
+    }
+
     public void PickupCoins()
     {
         NumCoins += 1;
@@ -36,22 +45,30 @@ public class LivesAndCoinsScript : MonoBehaviour
             NumLives += 1;
         }
     }
+
     public void LoseLife()
     {
         if (NumLives > 0)
         {
             NumLives -= 1;
+            Deaths += 1;
+
+            LevelManager LM = LMDD.GetComponent<LevelManager>();
+            LM.ThroughUpdateOnDeath(SceneManager.GetActiveScene().buildIndex);
         }
-    }
 
-    public void OnEnable()
-    {
-        Debug.Log("OnEnable called");
-        SceneManager.sceneLoaded += OnSceneLoaded;
-    }
+        if (NumLives == 0)
+        {
+            LevelManager LM = LMDD.GetComponent<LevelManager>();
+            if (LM.levelReached > 1)
+            {
+                LM.levelReached -= 1;
+            }
 
-    public void OnSceneLoaded(Scene scene, LoadSceneMode mode)
-    {
-        //NumCoins = 0;
+            NumLives = 9;
+            LM.GameOver();
+
+            gameOver = true;
+        }
     }
 }
