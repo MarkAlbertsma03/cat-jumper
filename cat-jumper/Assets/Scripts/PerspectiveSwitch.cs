@@ -19,7 +19,7 @@ public class Switch2D3D : MonoBehaviour
     private float StretchFactor = 20f;  // factor that stretches the colliders
     private List<Vector3> originalPositions = new List<Vector3>(); // list to store original position of tagged obstacles
     
-    public AudioSource swapSound;
+    private AudioSource swapSound;
 	
     void Awake()
     {
@@ -38,6 +38,12 @@ public class Switch2D3D : MonoBehaviour
             obstacle.transform.localScale = new Vector3(scale.x, scale.y, scale.z * StretchFactor);
         }
     }
+	
+	void Start()
+	{
+		AudioSource[] sounds = GetComponents<AudioSource>();
+		swapSound = sounds[3];
+	}
 
     void Update()
     {
