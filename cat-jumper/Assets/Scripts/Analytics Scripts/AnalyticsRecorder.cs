@@ -2,6 +2,7 @@ using UnityEngine;
 using Unity.Services.Analytics;
 using UnityEngine.Analytics;
 using System;
+using UnityEngine.SceneManagement;
 
 public class AnalyticsRecorder : MonoBehaviour
 {
@@ -15,10 +16,11 @@ public class AnalyticsRecorder : MonoBehaviour
 
     void Update()
     {
-        if (Input.GetKeyDown(KeyCode.L))
+        if (Input.GetKeyDown(KeyCode.L) && SceneManager.GetActiveScene().buildIndex == 0)
         {
             Debug.Log("RESET");
             SaveSystem.ResetSaves();
+            SceneManager.LoadScene(0);
         }
     }
 
