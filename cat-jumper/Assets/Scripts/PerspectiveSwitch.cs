@@ -20,10 +20,9 @@ public class Switch2D3D : MonoBehaviour
     private List<Vector3> originalPositions = new List<Vector3>(); // list to store original position of tagged obstacles
     
     public AudioSource swapSound;
-    
-    void Start()
+	
+    void Awake()
     {
-
         allobjects = UnityEngine.Object.FindObjectsOfType<GameObject>(); //Some objects may be inactive when pressing play so we have to do this
         foreach (GameObject obj in allobjects)
         {

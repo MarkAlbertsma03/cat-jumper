@@ -185,7 +185,7 @@ public class PlayerMovement : MonoBehaviour
         controller.Move(velocity * Time.deltaTime);
     }
 
-    private IEnumerator KillRoutine(float waitTime)
+    public IEnumerator KillRoutine(float waitTime)
     {
         if (IsDead)
         {
