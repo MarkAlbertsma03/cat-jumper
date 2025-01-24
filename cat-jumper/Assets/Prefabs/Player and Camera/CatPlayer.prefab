@@ -191,9 +191,10 @@ MonoBehaviour:
   renderer_grass: {fileID: 0}
   CameraManager: {fileID: 0}
   switch2D3D: {fileID: 0}
+  persp_switch: {fileID: 0}
   duration: 0.65
   max_size_2d: 22
-  max_size_3d: 11
+  max_size_3d: 6
   canTT: 1
 --- !u!1 &4518270011161648475
 GameObject:

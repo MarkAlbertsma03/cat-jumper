@@ -21,7 +21,7 @@ public class TimeTravel : MonoBehaviour
     private float startTime;
     private float max_size;
     public float max_size_2d = 22f;
-    public float max_size_3d = 11f;
+    public float max_size_3d = 10f;
     
     public bool canTT = true;
 
