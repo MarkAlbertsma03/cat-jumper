@@ -605,8 +605,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   playerMovement: {fileID: 3297016209878214092}
-  lowestJumpPitch: 0.9
-  highestJumpPitch: 1.1
 --- !u!82 &7817620855200474521
 AudioSource:
   m_ObjectHideFlags: 0
@@ -619,7 +617,7 @@ AudioSource:
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 8300000, guid: e1ecac40cac1b844bbdcd2b06c836e7f, type: 3}
   m_Resource: {fileID: 8300000, guid: e1ecac40cac1b844bbdcd2b06c836e7f, type: 3}
-  m_PlayOnAwake: 1
+  m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
   Loop: 0

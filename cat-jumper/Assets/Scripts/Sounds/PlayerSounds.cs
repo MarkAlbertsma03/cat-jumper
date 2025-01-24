@@ -40,7 +40,6 @@ public class PlayerSounds : MonoBehaviour
 
     public void PlayDeathSound()
     {
-	deathSound.pitch = UnityEngine.Random.Range(.7f, .9f);
         deathSound.Play();
     }
 

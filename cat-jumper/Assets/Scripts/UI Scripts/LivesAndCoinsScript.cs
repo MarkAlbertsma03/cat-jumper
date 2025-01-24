@@ -7,6 +7,9 @@ public class LivesAndCoinsScript : MonoBehaviour
 {
     public int NumCoins = 0;
     public int NumLives = 9;
+
+    private AudioSource coinSound;
+    private AudioSource heartSound;
     
     void Awake()
     {
@@ -18,14 +21,23 @@ public class LivesAndCoinsScript : MonoBehaviour
         }
         DontDestroyOnLoad(this.gameObject);
     }
+
+    void Start()
+    {
+        AudioSource[] sounds = GetComponents<AudioSource>();
+        coinSound = sounds[0];
+        heartSound = sounds[1];
+    }
   
     public void PickupCoins()
     {
         NumCoins += 1;
+        coinSound.Play();
         if (NumCoins >= 10)
         {
             NumCoins = 0;
             NumLives += 1;
+            heartSound.Play();
         }
     }
    
@@ -34,6 +46,7 @@ public class LivesAndCoinsScript : MonoBehaviour
         if (NumLives < 99)
         {
             NumLives += 1;
+            heartSound.Play();
         }
     }
     public void LoseLife()
