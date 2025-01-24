@@ -30411,7 +30411,7 @@ PrefabInstance:
       objectReference: {fileID: 1371590880}
     - target: {fileID: 3297016209878214092, guid: 8319437e4b0148348b34c260f5098230, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3297016209878214092, guid: 8319437e4b0148348b34c260f5098230, type: 3}
       propertyPath: mainCamera
@@ -30429,7 +30429,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 1407668890}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 945319215}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: afc6c3b18751cca488f2528b58389e5b, type: 3}
   m_Name: 
