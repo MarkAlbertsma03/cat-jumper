@@ -12606,19 +12606,11 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 8484288276850430224, guid: 4b10bc8181354e7479a1a9c9c36b786d, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 636558715}
-    - targetCorrespondingSourceObject: {fileID: 8484288276850430224, guid: 4b10bc8181354e7479a1a9c9c36b786d, type: 3}
-      insertIndex: -1
       addedObject: {fileID: 636558714}
   m_SourcePrefab: {fileID: 100100000, guid: 4b10bc8181354e7479a1a9c9c36b786d, type: 3}
 --- !u!20 &636558712 stripped
 Camera:
   m_CorrespondingSourceObject: {fileID: 5152213172083462110, guid: 4b10bc8181354e7479a1a9c9c36b786d, type: 3}
-  m_PrefabInstance: {fileID: 636558711}
-  m_PrefabAsset: {fileID: 0}
---- !u!82 &636558713 stripped
-AudioSource:
-  m_CorrespondingSourceObject: {fileID: 7868164143406762018, guid: 4b10bc8181354e7479a1a9c9c36b786d, type: 3}
   m_PrefabInstance: {fileID: 636558711}
   m_PrefabAsset: {fileID: 0}
 --- !u!82 &636558714
@@ -12718,27 +12710,6 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
---- !u!114 &636558715
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 558346635}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2eeea00052a7c434fa324430a5ee8b75, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  CameraMain: {fileID: 636558712}
-  Camera2D: {fileID: 1371590880}
-  Camera3D: {fileID: 832595528}
-  Player: {fileID: 945319215}
-  groundLayer:
-    serializedVersion: 2
-    m_Bits: 0
-  isView2D: 1
-  swapSound: {fileID: 636558713}
 --- !u!1001 &639149285
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -17121,17 +17092,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 2159711127057218997, guid: 52c82de6c4de46446998e8c3c25e9c23, type: 3}
   m_PrefabInstance: {fileID: 827714885}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &832595528 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 3435942006885852537, guid: 4b10bc8181354e7479a1a9c9c36b786d, type: 3}
-  m_PrefabInstance: {fileID: 636558711}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f9dfa5b682dcd46bda6128250e975f58, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!1001 &833957843
 PrefabInstance:
   m_ObjectHideFlags: 0
