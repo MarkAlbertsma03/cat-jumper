@@ -1146,6 +1146,7 @@ GameObject:
   - component: {fileID: 6629219334353496196}
   - component: {fileID: 1464924704866622440}
   - component: {fileID: 5482997818872285615}
+  - component: {fileID: 7370463679394004387}
   m_Layer: 0
   m_Name: UI2
   m_TagString: Untagged
@@ -1218,6 +1219,20 @@ MonoBehaviour:
   LivesCounter: {fileID: 8044843180828570949}
   LACDD: {fileID: 0}
   numLives: 0
+--- !u!114 &7370463679394004387
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 830672298404399191}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 177f8a0a9e9764d48b48e65bb7a933e7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  timerText: {fileID: 185069090172554878}
+  Timer: 0
 --- !u!1 &935301660252404966
 GameObject:
   m_ObjectHideFlags: 0
@@ -7791,7 +7806,6 @@ GameObject:
   - component: {fileID: 7655861999511683988}
   - component: {fileID: 2246973127568621785}
   - component: {fileID: 185069090172554878}
-  - component: {fileID: 807797925901763352}
   m_Layer: 5
   m_Name: Timer (TMP)
   m_TagString: Untagged
@@ -7917,20 +7931,6 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
---- !u!114 &807797925901763352
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7051957573044005744}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 177f8a0a9e9764d48b48e65bb7a933e7, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  timerText: {fileID: 185069090172554878}
-  Timer: 0
 --- !u!1 &7065214842282225362
 GameObject:
   m_ObjectHideFlags: 0

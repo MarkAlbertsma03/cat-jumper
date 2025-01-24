@@ -186,12 +186,20 @@ public class PlayerMovement : MonoBehaviour
 
             TS.StartCoroutine(TS.LevelEnd());
             yield return new WaitForSeconds(waitTime);
-			
-            int currentScene = SceneManager.GetActiveScene().buildIndex;
-            SceneManager.LoadScene(currentScene);
-			
-            speed = 5f;
-            IsDead = false;
+
+            if (LAC.gameOver == false)
+            {
+                int currentScene = SceneManager.GetActiveScene().buildIndex;
+                SceneManager.LoadScene(currentScene);
+                
+                speed = 5f;
+                IsDead = false;
+            }
+            else
+            {
+                SceneManager.LoadScene(0);
+                LAC.gameOver = false;
+            }
         }
     }
 
