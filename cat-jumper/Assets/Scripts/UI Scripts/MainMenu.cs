@@ -6,7 +6,7 @@ public class MainMenu : MonoBehaviour
     public GameObject Main;
     public GameObject Options;
     public GameObject Controls;
-    public GameObject Highscores;
+    public GameObject Statistics;
     public GameObject Levels;
 
 
@@ -21,7 +21,7 @@ public class MainMenu : MonoBehaviour
         Main.SetActive(false);
         Options.SetActive(true);
         Controls.SetActive(false);
-        Highscores.SetActive(false);
+        Statistics.SetActive(false);
         Levels.SetActive(false);
     }
     public void CloseOptions()
@@ -29,7 +29,7 @@ public class MainMenu : MonoBehaviour
         Main.SetActive(true);
         Options.SetActive(false);
         Controls.SetActive(false);
-        Highscores.SetActive(false);
+        Statistics.SetActive(false);
         Levels.SetActive(false);
     }
     public void OpenControls()
@@ -37,7 +37,7 @@ public class MainMenu : MonoBehaviour
         Main.SetActive(false);
         Options.SetActive(false);
         Controls.SetActive(true);
-        Highscores.SetActive(false);
+        Statistics.SetActive(false);
         Levels.SetActive(false);
     }
     public void CloseControls()
@@ -45,7 +45,7 @@ public class MainMenu : MonoBehaviour
         Main.SetActive(false);
         Options.SetActive(true);
         Controls.SetActive(false);
-        Highscores.SetActive(false);
+        Statistics.SetActive(false);
         Levels.SetActive(false);
     }
     public void OpenHighscores()
@@ -53,7 +53,7 @@ public class MainMenu : MonoBehaviour
         Main.SetActive(false);
         Options.SetActive(false);
         Controls.SetActive(false);
-        Highscores.SetActive(true);
+        Statistics.SetActive(true);
         Levels.SetActive(false);
     }
     public void CloseHighscores()
@@ -61,19 +61,19 @@ public class MainMenu : MonoBehaviour
         Main.SetActive(false);
         Options.SetActive(true);
         Controls.SetActive(false);
-        Highscores.SetActive(false);
+        Statistics.SetActive(false);
         Levels.SetActive(false);
 
-        Highscores.transform.GetChild(0).gameObject.SetActive(true);
-        Highscores.transform.GetChild(1).gameObject.SetActive(false);
-        Highscores.transform.GetChild(2).gameObject.SetActive(false);
+        Statistics.transform.GetChild(0).gameObject.SetActive(true);
+        Statistics.transform.GetChild(1).gameObject.SetActive(false);
+        Statistics.transform.GetChild(2).gameObject.SetActive(false);
     }
     public void OpenLevels()
     {
         Main.SetActive(false);
         Options.SetActive(false);
         Controls.SetActive(false);
-        Highscores.SetActive(false);
+        Statistics.SetActive(false);
         Levels.SetActive(true);
     }
     public void CloseLevels()
@@ -81,7 +81,7 @@ public class MainMenu : MonoBehaviour
         Main.SetActive(true);
         Options.SetActive(false);
         Controls.SetActive(false);
-        Highscores.SetActive(false);
+        Statistics.SetActive(false);
         Levels.SetActive(false);
     }
     public void QuitGame()

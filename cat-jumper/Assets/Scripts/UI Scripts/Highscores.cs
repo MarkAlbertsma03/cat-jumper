@@ -37,10 +37,10 @@ public class Highscores : MonoBehaviour
         ADD = GameObject.Find("AnalyticsDD");
         LSDD = ADD.transform.GetChild(1).gameObject;
 
-        UpdateHighscores();
+        UpdateStatistics();
     }
 
-    public void UpdateHighscores()
+    public void UpdateStatistics()
     {
         LevelStorage LS = LSDD.GetComponent<LevelStorage>();
         Dictionary<int, levelDataList> lDD = LS.levelDataDictionary;
@@ -53,41 +53,30 @@ public class Highscores : MonoBehaviour
             {
                 Transform level = world.GetChild(i + 2);
 
-                for (int j = 1; j < 4; j++)
+                for (int j = 1; j < 3; j++)
                 {
                     Transform textcard = level.GetChild(j);
                     TextMeshProUGUI text = textcard.GetChild(0).gameObject.GetComponent<TextMeshProUGUI>();
                     if (j == 1)
                     {
-                        if (lDD[i].clearTime == int.MaxValue)
+                        if (lDD[k*4 + i].clearTime == int.MaxValue)
                         {
                             text.text = "---";
                         }
                         else
                         {
-                            text.text = lDD[i].clearTime.ToString("0");
-                        }
-                    }
-                    else if (j == 2)
-                    {
-                        if (lDD[i].coins == -1)
-                        {
-                            text.text = "---";
-                        }
-                        else
-                        {
-                            text.text = lDD[i].coins.ToString();
+                            text.text = lDD[k*4 + i].clearTime.ToString("0");
                         }
                     }
                     else
                     {
-                        if (lDD[i].deaths == int.MaxValue)
+                        if (lDD[k*4 + i].deaths == -1)
                         {
                             text.text = "---";
                         }
                         else
                         {
-                            text.text = lDD[i].deaths.ToString();
+                            text.text = lDD[k*4 + i].deaths.ToString();
                         }
                     }
                 }

@@ -32,8 +32,7 @@ public class LevelStorage : MonoBehaviour
         {
             levelDataList default_lDL = new levelDataList();
             default_lDL.clearTime = int.MaxValue;
-            default_lDL.coins = -1;
-            default_lDL.deaths = int.MaxValue;
+            default_lDL.deaths = -1;
 
             for (int i = 0; i < 12; i++)
             {

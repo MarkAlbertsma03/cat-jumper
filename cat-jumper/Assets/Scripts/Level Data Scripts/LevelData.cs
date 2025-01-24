@@ -17,14 +17,12 @@ public class LevelData
 public class levelDataList
 {
     public float clearTime {get;set;}
-    public int coins {get;set;}
     public int deaths {get;set;}
 
     public levelDataList Copy()
     {
         levelDataList copy_lDL = new levelDataList();
         copy_lDL.clearTime = clearTime;
-        copy_lDL.coins = coins;
         copy_lDL.deaths = deaths;
         return copy_lDL;
     }
