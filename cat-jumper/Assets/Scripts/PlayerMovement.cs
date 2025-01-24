@@ -50,6 +50,9 @@ public class PlayerMovement : MonoBehaviour
     public TransitionScript TS;
     
     public LayerMask noFallMask;
+	
+	// Sounds
+	public PlayerSounds playerSounds;
 
     // Initialisation
     void Start()
@@ -176,6 +179,7 @@ public class PlayerMovement : MonoBehaviour
     {
         if (IsDead)
         {
+			playerSounds.PlayDeathSound();
             LivesAndCoinsScript LAC = LACDD.GetComponent<LivesAndCoinsScript>();
             LAC.LoseLife();
             speed = 0f;

@@ -38,11 +38,11 @@ public class PlayerSounds : MonoBehaviour
             jumpSound.pitch = UnityEngine.Random.Range(lowestJumpPitch, highestJumpPitch);
             jumpSound.Play();
         }
+    }
 
-        if (playerMovement.IsDead)
-        {
-            deathSound.Play();
-        }
+    public void PlayDeathSound()
+    {
+        deathSound.Play();
     }
 
     public bool IsWalking()
