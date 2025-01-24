@@ -5,6 +5,8 @@ public class KeyCollect : MonoBehaviour
 {
     public GameObject door;
     public AudioSource keySound;
+    public Animator animator;
+    public PlayerMovement mov;
     
     public void OnTriggerEnter(Collider collider)
     {
@@ -19,7 +21,11 @@ public class KeyCollect : MonoBehaviour
     private IEnumerator DestroyAfterSound()
     {
         keySound.Play();
+        
+        animator.SetTrigger("CollectKey");
+        mov.controller.enabled = false;
         yield return new WaitForSeconds(2f);
+        mov.controller.enabled = true;
         gameObject.SetActive(false);
     }
 }

@@ -19158,9 +19158,17 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 302985504954838221, guid: f2a782e1b4f3ddc459ea356d6a23e117, type: 3}
+      propertyPath: mov
+      value: 
+      objectReference: {fileID: 1407668891}
+    - target: {fileID: 302985504954838221, guid: f2a782e1b4f3ddc459ea356d6a23e117, type: 3}
       propertyPath: door
       value: 
       objectReference: {fileID: 1290938313}
+    - target: {fileID: 302985504954838221, guid: f2a782e1b4f3ddc459ea356d6a23e117, type: 3}
+      propertyPath: animator
+      value: 
+      objectReference: {fileID: 1407668892}
     - target: {fileID: 2736486046438557560, guid: f2a782e1b4f3ddc459ea356d6a23e117, type: 3}
       propertyPath: m_Name
       value: key
@@ -27419,6 +27427,22 @@ PrefabInstance:
       insertIndex: 3
       addedObject: {fileID: 945319221}
   m_SourcePrefab: {fileID: 100100000, guid: 8319437e4b0148348b34c260f5098230, type: 3}
+--- !u!114 &1407668891 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3297016209878214092, guid: 8319437e4b0148348b34c260f5098230, type: 3}
+  m_PrefabInstance: {fileID: 1407668890}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 945319215}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: afc6c3b18751cca488f2528b58389e5b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!95 &1407668892 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 3311527104734011661, guid: 8319437e4b0148348b34c260f5098230, type: 3}
+  m_PrefabInstance: {fileID: 1407668890}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1411518741
 PrefabInstance:
   m_ObjectHideFlags: 0
