@@ -20,6 +20,8 @@ public class TimeTravel : MonoBehaviour
     private float max_size;
     public bool canTT = true;
 
+    public AudioSource travelSound;
+
     void Start()
     {
         CurrentVersion.SetActive(true);
@@ -27,6 +29,10 @@ public class TimeTravel : MonoBehaviour
         renderer_snow = shader_snow.GetComponent<MeshRenderer>();
         renderer_grass = shader_grass.GetComponent<MeshRenderer>();
         switch2D3D = CameraManager.GetComponent<Switch2D3D>();
+
+        AudioSource[] sounds = GetComponents<AudioSource>();
+        UnityEngine.Debug.Log(sounds.Length);
+        travelSound = sounds[2];
     }
 
     // Update is called once per frame
@@ -34,6 +40,7 @@ public class TimeTravel : MonoBehaviour
     {
         if (Input.GetKeyDown(KeyCode.F))
         {
+            travelSound.Play();
             if (IsCurrentVersion)
             {
                 CurrentVersion.SetActive(false);
