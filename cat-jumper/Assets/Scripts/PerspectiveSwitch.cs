@@ -19,6 +19,8 @@ public class Switch2D3D : MonoBehaviour
     private float StretchFactor = 20f;  // factor that stretches the colliders
     private List<Vector3> originalPositions = new List<Vector3>(); // list to store original position of tagged obstacles
     
+    public AudioSource swapSound;
+    
     void Start()
     {
 
@@ -59,43 +61,43 @@ public class Switch2D3D : MonoBehaviour
     void SwitchPerspective()
     {
          if (Input.GetKeyDown(KeyCode.E))
-        {
-            if (isView2D)
-            {
-                Camera2D.Priority = 0;
-                Camera3D.Priority = 1;
-                CameraMain.orthographic = false;
-                if(Physics.Raycast(Player.transform.position, new Vector3(0, -1, 0), out RaycastHitObject, 1f)) //is true if player stands on an object
-                {
-                    GameObject hitObject = RaycastHitObject.collider.gameObject;    //return object that is hit   
-                    Debug.Log("Raycast hit: " + hitObject.name);
-                    if(hitObject.CompareTag("Obstacle"))    //if the object is an "Obstacle" teleport the player to their original position in 3D
-                    {
-                        cc = Player.GetComponent<CharacterController>();
-                        cc.enabled = false; //disable the character controller component otherwise the teleport doesn't work apparently
-                        Vector3 playerpos = Player.transform.position;
-                        Player.transform.position = new Vector3(playerpos.x, playerpos.y, hitObject.transform.parent.position.z);
-                        cc.enabled = true;  //enable charactercontroller again
-                    }
-                }
-                foreach (GameObject obstacle in obstacles)  //change obstacles to their original scale
-                {
-                    Vector3 scale = obstacle.transform.localScale;
-                    obstacle.transform.localScale = new Vector3(scale.x, scale.y, scale.z / StretchFactor);
-                }  
-                
-            }
-            else
-            {
-                Camera2D.Priority = 1;
-                Camera3D.Priority = 0;
-                CameraMain.orthographic = true;
-
-                foreach(GameObject obstacle in obstacles)
-                {
-                    Vector3 scale = obstacle.transform.localScale;
-                    obstacle.transform.localScale = new Vector3(scale.x, scale.y, scale.z * StretchFactor);
-                }
+         {
+             swapSound.Play();
+             if (isView2D)
+             {
+                 Camera2D.Priority = 0;
+                 Camera3D.Priority = 1;
+                 CameraMain.orthographic = false;
+                 if(Physics.Raycast(Player.transform.position, new Vector3(0, -1, 0), out RaycastHitObject, 1f)) //is true if player stands on an object
+                 {
+                     GameObject hitObject = RaycastHitObject.collider.gameObject;    //return object that is hit   
+                     Debug.Log("Raycast hit: " + hitObject.name);
+                     if(hitObject.CompareTag("Obstacle"))    //if the object is an "Obstacle" teleport the player to their original position in 3D
+                     {
+                         cc = Player.GetComponent<CharacterController>();
+                         cc.enabled = false; //disable the character controller component otherwise the teleport doesn't work apparently
+                         Vector3 playerpos = Player.transform.position;
+                         Player.transform.position = new Vector3(playerpos.x, playerpos.y, hitObject.transform.parent.position.z);
+                         cc.enabled = true;  //enable charactercontroller again
+                     }
+                 }
+                 foreach (GameObject obstacle in obstacles)  //change obstacles to their original scale
+                 {
+                     Vector3 scale = obstacle.transform.localScale;
+                     obstacle.transform.localScale = new Vector3(scale.x, scale.y, scale.z / StretchFactor);
+                 }
+             }
+             else
+             {
+                 Camera2D.Priority = 1;
+                 Camera3D.Priority = 0;
+                 CameraMain.orthographic = true;
+                 
+                 foreach(GameObject obstacle in obstacles)
+                 {
+                     Vector3 scale = obstacle.transform.localScale;
+                     obstacle.transform.localScale = new Vector3(scale.x, scale.y, scale.z * StretchFactor);
+                 }
             }
             isView2D = !isView2D; //when we switch dimensions, the boolean should be inverted
         }
