@@ -10,15 +10,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 4c65535238050c14b81bf847d8246a7e, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 49
+      value: 31.5
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 4c65535238050c14b81bf847d8246a7e, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 5
+      value: 4.5
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 4c65535238050c14b81bf847d8246a7e, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -0.5
+      value: -5
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 4c65535238050c14b81bf847d8246a7e, type: 3}
       propertyPath: m_LocalRotation.w
@@ -26,7 +26,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 4c65535238050c14b81bf847d8246a7e, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 4c65535238050c14b81bf847d8246a7e, type: 3}
       propertyPath: m_LocalRotation.y
@@ -89,6 +89,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   door: {fileID: 0}
   keySound: {fileID: 816402838861942946}
+  animator: {fileID: 0}
+  mov: {fileID: 0}
 --- !u!65 &652878838240201485
 BoxCollider:
   m_ObjectHideFlags: 0
