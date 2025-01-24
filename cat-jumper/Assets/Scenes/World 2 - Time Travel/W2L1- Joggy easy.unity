@@ -12498,32 +12498,6 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 8484288276850430224, guid: 4b10bc8181354e7479a1a9c9c36b786d, type: 3}
   m_PrefabInstance: {fileID: 636558711}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &558346637
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 558346635}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2eeea00052a7c434fa324430a5ee8b75, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  CameraMain: {fileID: 636558712}
-  Camera2D: {fileID: 1371590880}
-  Camera3D: {fileID: 925592313}
-  Player: {fileID: 1452513988}
-  groundLayer:
-    serializedVersion: 2
-    m_Bits: 0
-  isView2D: 1
-  swapSound: {fileID: 558346638}
---- !u!82 &558346638 stripped
-AudioSource:
-  m_CorrespondingSourceObject: {fileID: 7868164143406762018, guid: 4b10bc8181354e7479a1a9c9c36b786d, type: 3}
-  m_PrefabInstance: {fileID: 636558711}
-  m_PrefabAsset: {fileID: 0}
 --- !u!82 &558346639
 AudioSource:
   m_ObjectHideFlags: 0
@@ -14137,9 +14111,6 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 8484288276850430224, guid: 4b10bc8181354e7479a1a9c9c36b786d, type: 3}
       insertIndex: -1
       addedObject: {fileID: 558346639}
-    - targetCorrespondingSourceObject: {fileID: 8484288276850430224, guid: 4b10bc8181354e7479a1a9c9c36b786d, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 558346637}
   m_SourcePrefab: {fileID: 100100000, guid: 4b10bc8181354e7479a1a9c9c36b786d, type: 3}
 --- !u!20 &636558712 stripped
 Camera:
@@ -31785,27 +31756,6 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 2701643869627121086, guid: 8319437e4b0148348b34c260f5098230, type: 3}
   m_PrefabInstance: {fileID: 1407668890}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1452513991
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1452513988}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2eeea00052a7c434fa324430a5ee8b75, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  CameraMain: {fileID: 636558712}
-  Camera2D: {fileID: 1371590880}
-  Camera3D: {fileID: 925592313}
-  Player: {fileID: 1452513988}
-  groundLayer:
-    serializedVersion: 2
-    m_Bits: 8
-  isView2D: 1
-  swapSound: {fileID: 0}
 --- !u!1001 &1454654622
 PrefabInstance:
   m_ObjectHideFlags: 0
