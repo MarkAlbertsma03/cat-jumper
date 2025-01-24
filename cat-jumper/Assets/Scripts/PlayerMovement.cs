@@ -50,7 +50,10 @@ public class PlayerMovement : MonoBehaviour
     public TransitionScript TS;
     
     public LayerMask noFallMask;
-
+	
+	// Sounds
+	public PlayerSounds playerSounds;
+	
     // Initialisation
     void Start()
     {
@@ -176,34 +179,43 @@ public class PlayerMovement : MonoBehaviour
     {
         if (IsDead)
         {
-        LivesAndCoinsScript LAC = LACDD.GetComponent<LivesAndCoinsScript>();
-        LAC.LoseLife();
-        speed = 0f;
+			playerSounds.PlayDeathSound();
+            LivesAndCoinsScript LAC = LACDD.GetComponent<LivesAndCoinsScript>();
+            LAC.LoseLife();
+            speed = 0f;
 
-        TS.StartCoroutine(TS.LevelEnd());
-        yield return new WaitForSeconds(waitTime);
+            TS.StartCoroutine(TS.LevelEnd());
+            yield return new WaitForSeconds(waitTime);
 
-        int currentScene = SceneManager.GetActiveScene().buildIndex;
-        SceneManager.LoadScene(currentScene);
-
-        speed = 5f;
-        IsDead = false;
+            if (LAC.gameOver == false)
+            {
+                int currentScene = SceneManager.GetActiveScene().buildIndex;
+                SceneManager.LoadScene(currentScene);
+                
+                speed = 5f;
+                IsDead = false;
+            }
+            else
+            {
+                SceneManager.LoadScene(0);
+                LAC.gameOver = false;
+            }
         }
     }
 
     public bool IsGrounded()
     {
-        return Physics.Raycast(groundCheck1.position, Vector3.down, groundDistance, groundMask)  ||
-                Physics.Raycast(groundCheck2.position, Vector3.down, groundDistance, groundMask) ||
-                Physics.Raycast(groundCheck3.position, Vector3.down, groundDistance, groundMask) ||
-                Physics.Raycast(groundCheck4.position, Vector3.down, groundDistance, groundMask);
+        return Physics.Raycast(groundCheck1.position, Vector3.down, groundDistance, groundMask) ||
+               Physics.Raycast(groundCheck2.position, Vector3.down, groundDistance, groundMask) ||
+               Physics.Raycast(groundCheck3.position, Vector3.down, groundDistance, groundMask) ||
+               Physics.Raycast(groundCheck4.position, Vector3.down, groundDistance, groundMask);
     }
     
     public bool IsOnNoFallMask()
     {
         return Physics.Raycast(groundCheck1.position, Vector3.down, groundDistance, noFallMask) ||
-            Physics.Raycast(groundCheck2.position, Vector3.down, groundDistance, noFallMask) ||
-            Physics.Raycast(groundCheck3.position, Vector3.down, groundDistance, noFallMask) ||
-            Physics.Raycast(groundCheck4.position, Vector3.down, groundDistance, noFallMask);
+               Physics.Raycast(groundCheck2.position, Vector3.down, groundDistance, noFallMask) ||
+               Physics.Raycast(groundCheck3.position, Vector3.down, groundDistance, noFallMask) ||
+               Physics.Raycast(groundCheck4.position, Vector3.down, groundDistance, noFallMask);
     }
 }

@@ -1,14 +1,25 @@
 using UnityEngine;
+using System.Collections;
 
 public class KeyCollect : MonoBehaviour
 {
     public GameObject door;
+    public AudioSource keySound;
     
     public void OnTriggerEnter(Collider collider)
     {
         door.tag = "Activated";
         door.transform.GetChild(0).gameObject.SetActive(false);
         door.transform.GetChild(1).gameObject.SetActive(true);
+        gameObject.GetComponent<MeshRenderer>().enabled = false;
+        gameObject.GetComponent<BoxCollider>().enabled = false;
+        StartCoroutine(DestroyAfterSound());
+    }
+    
+    private IEnumerator DestroyAfterSound()
+    {
+        keySound.Play();
+        yield return new WaitForSeconds(2f);
         gameObject.SetActive(false);
     }
 }
