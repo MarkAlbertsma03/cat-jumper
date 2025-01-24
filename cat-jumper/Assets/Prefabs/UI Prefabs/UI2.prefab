@@ -9756,11 +9756,32 @@ PrefabInstance:
       propertyPath: m_Name
       value: UICoin
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1426024207866195338, guid: 5f92a405dac93db418ce777e861e9bb9, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 803002273378986906, guid: 5f92a405dac93db418ce777e861e9bb9, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 9139477869352160271}
   m_SourcePrefab: {fileID: 100100000, guid: 5f92a405dac93db418ce777e861e9bb9, type: 3}
+--- !u!1 &8454226754360253447 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 803002273378986906, guid: 5f92a405dac93db418ce777e861e9bb9, type: 3}
+  m_PrefabInstance: {fileID: 9112932832558905245}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &9139477869352160271
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8454226754360253447}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 87fe79de8fb06224b9c295654a1ae384, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!4 &9086191315247384253 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 31251404771668256, guid: 5f92a405dac93db418ce777e861e9bb9, type: 3}
